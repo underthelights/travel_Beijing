@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f7fa">
+<meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="2026년 12월 13–17일 베이징 여행 가이드">
 <title>베이징 4박 5일 | 베이징 여행</title>
-<link rel="stylesheet" href="style.css?v=20261208-2">
+<link rel="stylesheet" href="style.css?v=20261209-editorial">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script defer src="travel-map.js?v=20261209-1"></script>
@@ -29,36 +29,35 @@
 </header>
 <main class="home-shell" id="main-content">
   <section class="trip-cover" aria-labelledby="hTitle">
-    <img class="trip-cover-image" src="assets/forbidden-city.jpg" alt="경산에서 바라본 베이징 자금성" fetchpriority="high">
     <div class="trip-cover-copy">
       <p class="trip-date">2026년 12월 13일–17일</p>
-      <h1 id="hTitle">겨울의 베이징</h1>
+      <h1 id="hTitle"><span>겨울의</span> <span>베이징</span></h1>
       <p class="trip-intro">선월드 왕푸징에 머물며 만리장성과 베이징 중앙축을 걷는 4박 5일.</p>
       <div class="cover-actions">
         <a class="button primary" href="#trip-days">일정 보기 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a>
         <button class="button cover-share" type="button" id="shareBtn" aria-live="polite"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg> 공유</button>
       </div>
     </div>
+    <figure class="trip-cover-figure">
+      <img class="trip-cover-image" src="assets/temple.jpg" width="1600" height="1187" alt="푸른 하늘 아래 천단공원 기년전과 흰 돌계단" fetchpriority="high">
+      <figcaption>천단공원 기년전 <a href="day-16.html">12월 16일 일정 ↗</a></figcaption>
+    </figure>
   </section>
 
   <section class="quick-grid" aria-label="여행 정보 바로가기">
     <a class="quick-card" href="flights.html">
-      <span class="quick-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10l7 3 3 8 8-18ZM10 13l5-5"/></svg></span>
       <span class="quick-copy"><span>항공편</span><strong>OZ333 / OZ334</strong><small>인천 ↔ 베이징 서우두</small></span>
       <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
     </a>
     <a class="quick-card" href="stay.html#confirmed-stay">
-      <span class="quick-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7m18 11v-4a3 3 0 0 0-3-3h-6m-9 5h18M7 11V9h5v7H3v-5h4Z"/></svg></span>
       <span class="quick-copy"><span>숙소</span><strong>선월드 호텔 왕푸징</strong><small>12월 13일 체크인 · 17일 체크아웃</small></span>
       <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
     </a>
     <a class="quick-card" href="booking.html#wall-tour">
-      <span class="quick-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 10 1.5-3.6A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.4L19 10M3 17h18v-4a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v4Zm2 0v2m14-2v2M7 14h1m8 0h1"/></svg></span>
       <span class="quick-copy"><span>근교 투어</span><strong>만리장성 · 이화원</strong><small>SUNNYTOUR · 08:30 왕징 출발</small></span>
       <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
     </a>
     <a class="quick-card" href="prep.html#apps">
-      <span class="quick-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1m-6 9 2 2 4-4"/></svg></span>
       <span class="quick-copy"><span>현지 앱</span><strong>지도 · 결제 · 배달</strong><small>고덕지도 · 알리페이 · 위챗 · 메이투안</small></span>
       <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
     </a>
