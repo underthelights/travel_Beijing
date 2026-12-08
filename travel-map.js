@@ -4,7 +4,7 @@ const points = {
   airport: ['서우두공항 T2', 40.07892, 116.58890],
   sunworld: ['선월드 호텔 왕푸징', 39.91698, 116.40705],
   wangfujing: ['왕푸징 보행거리', 39.91501, 116.40561],
-  wangjing: ['왕징역 · SUNNY 집결권', 39.99657, 116.46243],
+  wangjing: ['왕징역 · SUNNY 집결권 (대략)', 39.99657, 116.46243],
   wall: ['무톈위 매표소', 40.41643, 116.53790],
   summer: ['이화원 북문권', 40.00119, 116.27137],
   square: ['천안문 광장', 39.90309, 116.39158],
@@ -15,7 +15,7 @@ const points = {
 };
 const routes = {
   13: ['#356c65', ['airport', 'sunworld', 'wangfujing']],
-  14: ['#985b43', ['sunworld', 'wall', 'summer']],
+  14: ['#985b43', ['sunworld', 'wangjing', 'wall', 'summer']],
   15: ['#846a37', ['square', 'palace', 'jingshan']],
   16: ['#435d83', ['temple', 'qianmen']],
   17: ['#705978', ['sunworld', 'airport']],
@@ -61,11 +61,10 @@ function initializeMap() {
         color, weight: 3, opacity: .75, dashArray: '6 7',
       }).addTo(routeLayer);
 
-      const markerIds = selectedDay === 14 ? [...ids, 'wangjing'] : ids;
-      for (const [index, id] of markerIds.entries()) {
+      for (const [index, id] of ids.entries()) {
         if (!stops.has(id)) {
           const number = selectedDay ? index + 1 : routeDay - 12;
-          stops.set(id, { color, number: id === 'wangjing' ? '+' : number, days: [] });
+          stops.set(id, { color, number, days: [] });
         }
         stops.get(id).days.push(routeDay);
       }
@@ -117,7 +116,7 @@ if (mapFilters && showRoutes) {
   }
 }
 if (mapElement && !map) {
-  const ids = day === 14 ? [...routes[day][1], 'wangjing'] : day ? routes[day][1] : [...new Set(Object.values(routes).flatMap(([, locations]) => locations))];
+  const ids = day ? routes[day][1] : [...new Set(Object.values(routes).flatMap(([, locations]) => locations))];
   const list = newNode('ul', '');
   for (const id of ids) {
     const item = newNode('li', '');
