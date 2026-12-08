@@ -41,9 +41,12 @@ if (checkboxes.length) {
 const dates = [...document.querySelectorAll('[data-plan-link]')];
 const panels = [...document.querySelectorAll('[data-plan-day]')];
 if (dates.length) {
+  const firstDate = dates[0].dataset.planLink;
+  let active = firstDate;
   function showDate() {
     const requested = location.hash.match(/^#plan-(\d+)$/)?.[1];
-    const active = dates.some((date) => date.dataset.planLink === requested) ? requested : dates[0].dataset.planLink;
+    if (dates.some((date) => date.dataset.planLink === requested)) active = requested;
+    else if (!location.hash) active = firstDate;
     for (const date of dates) {
       if (date.dataset.planLink === active) date.setAttribute('aria-current', 'date');
       else date.removeAttribute('aria-current');

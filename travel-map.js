@@ -45,39 +45,79 @@ function initializeMap() {
     attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
   tile.on('tileerror', () => mapElement.classList.add('tile-unavailable'));
+  const routeLayer = L.featureGroup().addTo(map);
   const markers = new Map();
-  const selectedDays = day ? [day] : Object.keys(routes).map(Number);
-  for (const selectedDay of selectedDays) {
-    const [color, ids] = routes[selectedDay];
-    const markerIds = day === 14 ? [...ids, 'wangjing'] : ids;
-    const coordinates = ids.map((id) => points[id].slice(1));
-    L.polyline(coordinates, { color, weight: 2, opacity: .65, dashArray: '6 8' }).addTo(map);
-    for (const [i, id] of markerIds.entries()) {
+  const allDays = Object.keys(routes).map(Number);
+
+  function showRoutes(selectedDay) {
+    routeLayer.clearLayers();
+    markers.clear();
+    const visibleDays = selectedDay ? [selectedDay] : allDays;
+    const stops = new Map();
+
+    for (const routeDay of visibleDays) {
+      const [color, ids] = routes[routeDay];
+      L.polyline(ids.map((id) => points[id].slice(1)), {
+        color, weight: 3, opacity: .75, dashArray: '6 7',
+      }).addTo(routeLayer);
+
+      const markerIds = selectedDay === 14 ? [...ids, 'wangjing'] : ids;
+      for (const [index, id] of markerIds.entries()) {
+        if (!stops.has(id)) {
+          const number = selectedDay ? index + 1 : routeDay - 12;
+          stops.set(id, { color, number: id === 'wangjing' ? '+' : number, days: [] });
+        }
+        stops.get(id).days.push(routeDay);
+      }
+    }
+
+    for (const [id, stop] of stops) {
       const [name, lat, lng] = points[id];
-      if (markers.has(id)) continue;
-      const pin = newNode('div', String(day ? i + 1 : selectedDay - 12));
-      pin.className = 'marker-pin beijing-pin';
-      pin.style.backgroundColor = color;
+      const pin = newNode('div', String(stop.number));
+      pin.className = 'beijing-pin';
+      pin.style.backgroundColor = stop.color;
       const marker = L.marker([lat, lng], {
         title: name,
-        icon: L.divIcon({ className: 'route-pin-icon', html: pin, iconSize: [26, 26], iconAnchor: [13, 26], popupAnchor: [0, -26] }),
-      }).addTo(map);
+        icon: L.divIcon({ className: 'route-pin-icon', html: pin, iconSize: [28, 28], popupAnchor: [0, -12] }),
+      }).addTo(routeLayer);
       const popup = newNode('div', '');
-      popup.append(newNode('strong', name), newNode('br', ''));
-      const link = day ? pointLink('지도에서 열기', lat, lng) : newNode('a', '일차별 일정');
-      if (!day) link.href = `day-${selectedDay}.html`;
-      popup.append(link);
+      popup.append(newNode('strong', name));
+
+      if (day) {
+        popup.append(newNode('br', ''), pointLink('지도에서 열기', lat, lng));
+      } else {
+        for (const routeDay of stop.days) {
+          const link = newNode('a', `12월 ${routeDay}일 일정`);
+          link.href = `day-${routeDay}.html`;
+          popup.append(newNode('br', ''), link);
+        }
+      }
+
       marker.bindPopup(popup);
       markers.set(id, marker);
     }
+    map.fitBounds(routeLayer.getBounds().pad(.12), { maxZoom: 14, animate: false });
   }
-  map.fitBounds(L.featureGroup([...markers.values()]).getBounds().pad(.16), { maxZoom: 14 });
-  return { map, markers };
+
+  showRoutes(day);
+  return { map, markers, showRoutes };
 }
 
-const { map, markers } = initializeMap();
+const { map, markers, showRoutes } = initializeMap();
+const mapFilters = document.querySelector('.map-filters');
+if (mapFilters && showRoutes) {
+  const dates = [...mapFilters.querySelectorAll('[data-map-day]')];
+  mapFilters.hidden = false;
+  for (const date of dates) {
+    date.addEventListener('click', () => {
+      if (date.getAttribute('aria-pressed') === 'true') return;
+      for (const button of dates) button.setAttribute('aria-pressed', String(button === date));
+      showRoutes(Number(date.dataset.mapDay));
+    });
+  }
+}
 if (mapElement && !map) {
-  const ids = day ? routes[day][1] : [...new Set(Object.values(routes).flatMap(([, locations]) => locations))];
+  const ids = day === 14 ? [...routes[day][1], 'wangjing'] : day ? routes[day][1] : [...new Set(Object.values(routes).flatMap(([, locations]) => locations))];
   const list = newNode('ul', '');
   for (const id of ids) {
     const item = newNode('li', '');
@@ -127,7 +167,7 @@ const share = document.getElementById('shareBtn');
 share?.addEventListener('click', async () => {
   const url = new URL('index.html', location.href).href;
   try {
-    if (navigator.share) await navigator.share({ title: 'Winter in Beijing', url });
+    if (navigator.share) await navigator.share({ title: '겨울의 베이징', url });
     else {
       await navigator.clipboard.writeText(url);
       share.textContent = '링크 복사됨';
