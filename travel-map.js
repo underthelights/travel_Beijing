@@ -161,17 +161,3 @@ for (const item of routeItems) {
     for (const other of routeItems) other.classList.toggle('sel', other === item);
   });
 }
-
-const share = document.getElementById('shareBtn');
-share?.addEventListener('click', async () => {
-  const url = new URL('index.html', location.href).href;
-  try {
-    if (navigator.share) await navigator.share({ title: '겨울의 베이징', url });
-    else {
-      await navigator.clipboard.writeText(url);
-      share.textContent = '링크 복사됨';
-    }
-  } catch (error) {
-    if (error.name !== 'AbortError') share.textContent = '주소창에서 링크 복사';
-  }
-});
