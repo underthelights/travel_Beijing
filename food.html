@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f1e8">
+<meta name="description" content="길거리 간식은 여유 있을 때, 식사와 카페는 앉아서 천천히. 날짜별 추천을 모았어요.">
+<title>베이징 맛집 | 베이징 여행</title>
+<link rel="stylesheet" href="style.css?v=20261209-paper">
+<script defer src="beijing-nav.js?v=20261209-photo-nav"></script>
+<link rel="stylesheet" href="field-guide.css?v=20261209-comfort">
+<script defer src="field-guide.js?v=20261209-compact"></script>
+<link rel="stylesheet" href="compact-nav.css?v=20261209-transparent-food">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="food-route.css">
+<link rel="stylesheet" href="food-gallery.css?v=20261209-dining">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="food-route.js?v=2"></script>
+<script defer src="food-export.js?v=20261209-dining-2"></script>
+</head>
+<body class="beijing-secondary magazine-issue review-page" data-page="food">
+<a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+<header class="site-header site-header--compact">
+  <div class="compact-nav-layout">
+    <nav class="compact-primary" aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="itinerary.html">일정</a>
+      <a href="attractions.html">명소</a>
+      <a href="food.html" aria-current="page">맛집</a>
+      <a href="stay.html">숙소</a>
+      <a href="shopping.html">쇼핑</a>
+      <a href="weather.html">날씨</a>
+      <a href="prep.html">출국 준비</a>
+    </nav>
+    <details class="site-more compact-more">
+      <summary>더보기 <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+      <nav class="compact-more-panel" aria-label="추가 여행 정보">
+      <a href="flights.html">항공편</a>
+
+      <a href="booking.html">교통·투어</a>
+      <a href="guide.html#events">겨울 행사</a>
+      <a href="references.html">참고 자료</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main-content" class="wrap magazine-page review-shell field-shell">
+<section class="briefing" aria-labelledby="topic-title">
+  <div class="briefing-copy">
+    <div class="briefing-meta"><span lang="zh-Hans">北京</span><span>왕푸징 · 첸먼</span></div>
+    <h1 id="topic-title">베이징 맛집</h1>
+    <p class="briefing-summary">15일 저녁은 오리구이, 16일 점심은 베이징식 자장면. 명소에서 식당까지 이어지는 동선으로 골랐습니다.</p>
+  </div>
+  <figure class="briefing-photo"><img src="assets/wangfujing-cover-desktop.webp" alt="왕푸징 보행거리" decoding="async"></figure>
+</section>
+<section class="field-section food-routes" id="food-plan" aria-labelledby="food-plan-title">
+  <div class="field-links"><a href="#beijing-dishes">사진으로 고르는 먹거리 10가지</a><a href="attractions.html?view=video#route-map">영상 속 식당과 카페 · 지도 ↗</a></div>
+  <div class="field-heading">
+    <h2 id="food-plan-title">베이징에서 뭘 먹을까?</h2>
+    <p>대표 메뉴, 예약 저녁, 현지 간식을 실제 일정에 맞춰 골랐습니다.</p>
+  </div>
+  <div class="food-route-tabs" role="group" aria-label="식사 동선 고르기" hidden>
+    <button type="button" data-food-route="arrival" aria-pressed="false">12.13 저녁 · 왕푸징 도착</button>
+    <button type="button" data-food-route="palace" aria-pressed="true">12.15 저녁 · 자금성·경산공원</button>
+    <button type="button" data-food-route="temple" aria-pressed="false">12.16 점심 · 천단·충원먼·첸먼</button>
+    <button type="button" data-food-route="hutong" aria-pressed="false">15일 선택 · 경산공원에서 북쪽 후퉁으로</button>
+  </div>
+  <div class="food-route-layout">
+    <div class="food-route-choices">
+      <section class="food-route-group" data-food-group="arrival" aria-labelledby="food-route-arrival">
+        <h3 id="food-route-arrival">12.13 저녁 · 왕푸징 도착</h3>
+        <p class="food-route-context">호텔 체크인 → 왕푸징 APM. 공항에서 늦게 나오면 식당 한 곳만 들르세요.</p>
+        <article class="food-route-option" id="food-pick-waipojia" data-food-option data-source="39.916980,116.407050" data-destination="39.913742,116.405983" data-origin="선월드 왕푸징 호텔">
+          <p class="food-route-badge">도착일 식사</p>
+          <h4>중국 가정식</h4>
+          <p class="food-restaurant">외파가 왕푸징 APM점</p>
+          <p>홍소육(红烧肉)과 흰밥, 채소 요리로 첫 끼. 같은 층에 양꼬치집도 있어 대안이 쉽습니다.</p>
+          <div class="food-option-links"><button type="button" data-food-show hidden>지도에서 보기</button><a href="https://uri.amap.com/navigation?from=116.413294%2C39.918384%2C%EC%84%A0%EC%9B%94%EB%93%9C+%EC%99%95%ED%91%B8%EC%A7%95+%ED%98%B8%ED%85%94&amp;to=116.412227%2C39.915146%2C%EC%99%B8%ED%8C%8C%EA%B0%80+%EC%99%95%ED%91%B8%EC%A7%95+APM%EC%A0%90&amp;mode=walk&amp;src=beijing-trip&amp;callnative=0">고덕 도보 길찾기 ↗</a><a href="https://www.amap.com/place/B000A8WXY0">식당 위치 ↗</a> <a href="#waipojia">식당 상세 ↗</a></div>
+        </article>
+      </section>
+      <section class="food-route-group" data-food-group="palace" aria-labelledby="food-route-palace">
+        <h3 id="food-route-palace">12.15 저녁 · 자금성·경산공원</h3>
+        <p class="food-route-context">신무문 → 경산공원 → 왕푸징 숙소에서 휴식 → 오리구이. 두 식당 중 한 곳만 고르세요.</p>
+        <article class="food-route-option" id="food-pick-siji" data-food-option data-source="39.916980,116.407050" data-destination="39.917010,116.402622" data-origin="선월드 왕푸징 호텔">
+          <p class="food-route-badge">숙소 근처 추천</p>
+          <h4>베이징 오리구이</h4>
+          <p class="food-restaurant">사계민복 덩스커우점</p>
+          <p>오리구이를 전병에 싸서 먹는 기본 주문. 두 분이면 반 마리 주문 가능 여부와 전병·곁들임 포함 여부를 먼저 물어보세요.</p>
+          <div class="food-option-links"><button type="button" data-food-show hidden>지도에서 보기</button><a href="https://uri.amap.com/navigation?from=116.413294%2C39.918384%2C%EC%84%A0%EC%9B%94%EB%93%9C+%EC%99%95%ED%91%B8%EC%A7%95+%ED%98%B8%ED%85%94&amp;to=116.408867%2C39.918414%2C%EC%82%AC%EA%B3%84%EB%AF%BC%EB%B3%B5+%EB%8D%A9%EC%8A%A4%EC%BB%A4%EC%9A%B0%EC%A0%90&amp;mode=walk&amp;src=beijing-trip&amp;callnative=0">고덕 도보 길찾기 ↗</a><a href="https://amap.com/place/B000A87HTT">식당 위치 ↗</a> <a href="#siji-minfu">식당 상세 ↗</a></div>
+        </article>
+        <article class="food-route-option" id="food-pick-sheng" data-food-option data-source="39.916980,116.407050" data-destination="39.939252,116.443780" data-origin="선월드 왕푸징 호텔">
+          <p class="food-route-badge">미쉐린 1스타</p>
+          <h4>대추나무 화덕 오리구이</h4>
+          <p class="food-restaurant">성융싱 싼리툰점</p>
+          <p>예약이 잡히면 15일 저녁을 이곳으로 교체. 바삭한 껍질과 대추나무 화덕 오리가 포인트입니다. 캐비아 추가는 선택하세요.</p>
+          <div class="food-option-links"><button type="button" data-food-show hidden>지도에서 보기</button><a href="https://uri.amap.com/navigation?from=116.413294%2C39.918384%2C%EC%84%A0%EC%9B%94%EB%93%9C+%EC%99%95%ED%91%B8%EC%A7%95+%ED%98%B8%ED%85%94&amp;to=116.449977%2C39.940620%2C%EC%84%B1%EC%9C%B5%EC%8B%B1+%EC%8B%BC%EB%A6%AC%ED%88%B0%EC%A0%90&amp;mode=car&amp;src=beijing-trip&amp;callnative=0">고덕 차량 길찾기 ↗</a><a href="https://www.amap.com/place/B0FFHK25UV">식당 위치 ↗</a> <a href="https://guide.michelin.com/gb/en/beijing-municipality/beijing/restaurant/sheng-yong-xing-chaoyang">미쉐린 상세 ↗</a></div>
+        </article>
+      </section>
+      <section class="food-route-group" data-food-group="temple" aria-labelledby="food-route-temple">
+        <h3 id="food-route-temple">12.16 점심 · 천단·충원먼·첸먼</h3>
+        <p class="food-route-context">천단 관람 → 충원먼 자장면 → 첸먼·다스란. 북문으로 나오는 날에는 더우즈를 선택지로 두세요.</p>
+        <article class="food-route-option" id="food-pick-fortune" data-food-option data-source="39.882260,116.414480" data-destination="39.895697,116.408934" data-origin="천단 동문">
+          <p class="food-route-badge">미쉐린 셀렉티드</p>
+          <h4>베이징식 자장면</h4>
+          <p class="food-restaurant">라오베이징 자장몐 다왕 충원먼 본점</p>
+          <p>동싱룽제 56번지. 면에 고기 된장을 조금씩 섞고 오이 고명을 곁들여 보세요. 천단 동문에서 충원먼 쪽으로 이동하는 날 점심으로 맞습니다.</p>
+          <div class="food-option-links"><button type="button" data-food-show hidden>지도에서 보기</button><a href="https://uri.amap.com/navigation?from=116.420716%2C39.883660%2C%EC%B2%9C%EB%8B%A8+%EB%8F%99%EB%AC%B8&amp;to=116.415175%2C39.897100%2C%EB%9D%BC%EC%98%A4%EB%B2%A0%EC%9D%B4%EC%A7%95+%EC%9E%90%EC%9E%A5%EB%AA%90+%EB%8B%A4%EC%99%95+%EC%B6%A9%EC%9B%90%EB%A8%BC+%EB%B3%B8%EC%A0%90&amp;mode=walk&amp;src=beijing-trip&amp;callnative=0">고덕 도보 길찾기 ↗</a><a href="https://www.amap.com/place/B0FFF34IQU">식당 위치 ↗</a> <a href="https://guide.michelin.com/gb/en/beijing-municipality/beijing/restaurant/fortune-long-beijing-bean-sauce-noodles-east-xinglong-street">미쉐린 상세 ↗</a></div>
+        </article>
+        <article class="food-route-option" id="food-pick-douzhi" data-food-option data-source="39.886748,116.406353" data-destination="39.887243,116.406615" data-origin="천단공원 북문">
+          <p class="food-route-badge">베이징 전통 아침</p>
+          <h4>더우즈와 자오취안</h4>
+          <p class="food-restaurant">라오츠치커우 더우즈 천단 북문점</p>
+          <p>새콤한 발효 녹두 음료(豆汁)에 바삭한 튀김 고리(焦圈)를 곁들여 보세요. 처음이면 한 그릇만 나눠 마시고, 북문 동선일 때 들르세요.</p>
+          <div class="food-option-links"><button type="button" data-food-show hidden>지도에서 보기</button><a href="https://uri.amap.com/navigation?from=116.412593%2C39.888151%2C%EC%B2%9C%EB%8B%A8%EA%B3%B5%EC%9B%90+%EB%B6%81%EB%AC%B8&amp;to=116.412855%2C39.888646%2C%EB%9D%BC%EC%98%A4%EC%B8%A0%EC%B9%98%EC%BB%A4%EC%9A%B0+%EB%8D%94%EC%9A%B0%EC%A6%88+%EC%B2%9C%EB%8B%A8+%EB%B6%81%EB%AC%B8%EC%A0%90&amp;mode=walk&amp;src=beijing-trip&amp;callnative=0">고덕 도보 길찾기 ↗</a><a href="https://gaode.com/place/B0FFKNN07P">식당 위치 ↗</a> <a href="https://www.visitbeijing.com.cn/article/4K3P38CzeCb?device=amp">베이징 관광 안내 ↗</a></div>
+        </article>
+      </section>
+      <section class="food-route-group" data-food-group="hutong" aria-labelledby="food-route-hutong">
+        <h3 id="food-route-hutong">15일 선택 · 경산공원에서 북쪽 후퉁으로</h3>
+        <p class="food-route-context">경산공원 뒤 왕푸징 대신 북쪽으로 갈 때만. 후퉁 자장면은 간단한 식사, 징옌은 예약 저녁 대안입니다.</p>
+        <article class="food-route-option" id="food-pick-fang" data-food-option data-source="39.922076,116.390518" data-destination="39.936669,116.393583" data-origin="경산공원 남문">
+          <p class="food-route-badge">미쉐린 빕 구르망</p>
+          <h4>베이징식 자장면</h4>
+          <p class="food-restaurant">팡좐창 69호 자장면 후퉁 본점</p>
+          <p>난뤄구샹 인근 팡좐창후퉁 1호. 지도 핀은 본점 앞 골목을 가리킵니다. 돼지고기 된장에 채소 고명을 섞는 자장면 한 그릇을 먹으러 가는 곳입니다.</p>
+          <div class="food-option-links"><button type="button" data-food-show hidden>지도에서 보기</button><a href="https://uri.amap.com/navigation?from=116.396761%2C39.923478%2C%EA%B2%BD%EC%82%B0%EA%B3%B5%EC%9B%90+%EB%82%A8%EB%AC%B8&amp;to=116.399829%2C39.938072%2C%ED%8C%A1%EC%A2%90%EC%B0%BD+69%ED%98%B8+%EC%9E%90%EC%9E%A5%EB%A9%B4+%ED%9B%84%ED%89%81+%EB%B3%B8%EC%A0%90&amp;mode=walk&amp;src=beijing-trip&amp;callnative=0">고덕 도보 길찾기 ↗</a><a href="https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%82%E8%83%A1%E5%90%8C1%E5%8F%B7&amp;city=beijing">식당 위치 ↗</a> <a href="https://guide.michelin.com/en/beijing-municipality/beijing/restaurant/no-69-fangzhuanchang-zhajiangmian">미쉐린 상세 ↗</a></div>
+        </article>
+        <article class="food-route-option" id="food-pick-jingyan" data-food-option data-source="39.922076,116.390518" data-destination="39.946110,116.405960" data-origin="경산공원 남문">
+          <p class="food-route-badge">미쉐린 1스타</p>
+          <h4>베이징 요리와 대추나무 오리구이</h4>
+          <p class="food-restaurant">징옌 한린수위안</p>
+          <p>우다오잉 근처 젠창후퉁 22호. 개조한 사합원에서 오리구이를 여러 방식으로 내는 곳입니다. 15일 저녁을 북쪽 후퉁에서 보내고 싶을 때 예약 후보로 두세요.</p>
+          <div class="food-option-links"><button type="button" data-food-show hidden>지도에서 보기</button><a href="https://uri.amap.com/navigation?from=116.396761%2C39.923478%2C%EA%B2%BD%EC%82%B0%EA%B3%B5%EC%9B%90+%EB%82%A8%EB%AC%B8&amp;to=116.412208%2C39.947515%2C%EC%A7%95%EC%98%8C+%ED%95%9C%EB%A6%B0%EC%88%98%EC%9C%84%EC%95%88&amp;mode=car&amp;src=beijing-trip&amp;callnative=0">고덕 차량 길찾기 ↗</a><a href="https://uri.amap.com/search?keyword=%E4%BA%AC%E8%89%B3%E7%BF%B0%E6%9E%97%E4%B9%A6%E9%99%A2&amp;city=beijing">식당 위치 ↗</a> <a href="https://guide.michelin.com/en/beijing-municipality/beijing/restaurant/mansion-cuisine-by-jingyan">미쉐린 상세 ↗</a></div>
+        </article>
+      </section>
+    </div>
+    <div class="food-route-map-frame" data-food-map-frame hidden>
+      <div id="food-route-map" aria-label="베이징 식당과 출발지 지도"></div>
+      <p id="food-map-route" aria-live="polite"></p>
+      <small>점선은 출발지와 식당의 위치 관계를 표시합니다. 실제 도보·차량 경로는 고덕 길찾기에서 확인하세요.</small>
+    </div>
+  </div>
+  <p class="food-route-quiet"><a href="itinerary.html?day=14#day-14-stop-5">14일 장성 투어</a>는 현장 점심, <a href="itinerary.html?day=17#day-17-stop-1">17일 출국일</a>은 호텔 근처 아침을 기준으로 잡으세요.</p>
+  <p class="food-route-quiet">등재 구분과 지점 확인 · <a href="https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-beijing-tianjin-2027">미쉐린 베이징·톈진 2027 발표</a> · <a href="https://guide.michelin.com/is/en/beijing-municipality/beijing/restaurants/1-star-michelin">베이징 1스타 목록</a> · <a href="https://guide.michelin.com/ca/en/beijing-municipality/beijing/restaurants/bib-gourmand">베이징 빕 구르망 목록</a> · <a href="https://guide.michelin.com/gb/en/beijing-municipality/beijing/restaurants/the-plate-michelin">베이징 셀렉티드 목록</a></p>
+  <details class="story-fold"><summary><span>두 분이 식당에서 알아둘 점</span></summary>
+    <div class="story-content">
+    <aside aria-labelledby="food-tips-title"><h3 id="food-tips-title">식당에서 알아두면 좋은 팁</h3>
+      <ol>
+      <li><strong>한 끼에 한 곳이면 충분해요.</strong> 현지 음식은 15일 오리구이와 16일 자장면이나 샤오마이 정도로도 맛볼 수 있어요. 젠빙이나 탕후루는 지나가다 먹고 싶을 때만 골라요.</li>
+      <li><strong>줄이 길면 먼저 앉을 곳부터 찾아요.</strong> 일행 한 명이 대기 시간을 물어보는 동안 다른 사람은 실내에서 쉬어요. 서서 기다려야 하면 같은 건물이나 숙소 쪽으로 바꾸세요.</li>
+      <li><strong>두 명이면 양을 먼저 물어보세요.</strong> 오리구이 반 마리가 가능한지, 전병과 소스가 포함되는지 확인하면 주문하기 쉬워요. 가정식은 밥과 함께 나눠 먹을 요리부터 고르세요.</li>
+      <li><strong>아침에 카페 한 곳을 정해 두세요.</strong> 12월 15일과 16일은 구경을 하나 줄이고 쉬어도 될 만큼 여유를 둬요. 카페가 만석이면 가까운 실내 좌석이나 호텔을 이용하세요.</li>
+      </ol>
+      <div class="field-links"><a href="#cafe-breaks">쉬어가기 좋은 카페</a><a href="#places">지역·메뉴별 식당</a><a href="#beijing-dishes">베이징 먹거리 10가지</a><a href="#drinks">현지 음료</a></div>
+    </aside>
+    </div>
+  </details>
+</section>
+<section class="field-section" id="cafe-breaks" aria-labelledby="cafe-breaks-title">
+  <div class="field-heading"><h2 id="cafe-breaks-title">앉아서 쉬어가기 좋은 곳</h2><p>그날 있는 동네에서 한 곳만 골라도 충분해요. 자리가 없거나 이동이 길어지면 호텔에서 쉬세요.</p></div>
+  <div class="travel-stops">
+    <article id="cafe-wangfujing"><h3>스타벅스 왕푸징 시웨점</h3><p><span class="trip-phrase"><span class="phrase-names">스타벅스 왕푸징 시웨점 <span lang="en">Starbucks Wangfujing Joy Mall</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">星巴克(北京王府井喜悦店)</span>) <button class="phrase-copy" type="button" aria-label="스타벅스 왕푸징 시웨점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p><strong>13일 저녁이나 15일 왕푸징 복귀 후.</strong> 시웨 쇼핑센터 지하 1층. 식사 전후에 잠깐 따뜻한 곳에 앉고 싶을 때 골라요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E6%98%9F%E5%B7%B4%E5%85%8B+%E5%8C%97%E4%BA%AC%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%96%9C%E6%82%A6%E5%BA%97&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 ↗</a><a href="https://web-staging-sbux.starbucks.com.cn/stores/">공식 매장 검색 ↗</a></div></article>
+    <article id="cafe-qianmen"><h3>스타벅스 리저브 첸먼다제점</h3><p><span class="trip-phrase"><span class="phrase-names">스타벅스 리저브 첸먼다제점 <span lang="en">Starbucks Reserve Qianmen Street</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">星巴克臻选(北京前门大街店)</span>) <button class="phrase-copy" type="button" aria-label="스타벅스 리저브 첸먼다제점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p><strong>16일 첸먼 점심 후 또는 지하철에서 나오자마자.</strong> 전문대가 1-1번지. 골목에 더 들어가기 전에 쉬기 편한 위치예요.</p><div class="field-links"><a href="https://ditu.amap.com/place/B000A84Z9S">고덕지도 ↗</a><a href="itinerary.html?day=16#day-16-qianmen-lunch">첸먼 점심 시간표 ↗</a></div></article>
+    <article id="maple-lounge"><h3>메이플 라운지</h3><p><span class="trip-phrase"><span class="phrase-names">메이플 라운지 <span lang="en">Maple Lounge, Mandarin Oriental Qianmen</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京前门文华东方酒店枫香廊</span>) <button class="phrase-copy" type="button" aria-label="메이플 라운지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p><strong>16일 여유 있는 오후 선택.</strong> 첸먼 문화동방호텔에서 전통 차나 애프터눈 티를 앉아서 즐길 수 있어요. 좌석이 적으니 메뉴와 자리부터 확인하고, 이곳을 고르면 다른 카페나 쇼핑 한 곳은 빼도 좋아요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%E5%89%8D%E9%97%A8%E6%96%87%E5%8D%8E%E4%B8%9C%E6%96%B9%E9%85%92%E5%BA%97%E6%9E%AB%E9%A6%99%E5%BB%8A&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 ↗</a><a href="https://www.mandarinoriental.com/en/beijing/qianmen/dine/maple-lounge">호텔 메뉴·예약 ↗</a></div></article>
+  </div>
+</section>
+<section class="field-section" id="places" aria-labelledby="places-title">
+  <div class="field-heading"><h2 id="places-title">지역·메뉴별 식당</h2><p>지역과 메뉴를 고르면 당일 일정에 맞는 식당을 찾을 수 있어요. 이름을 누르면 중국어 복사 아이콘과 고덕지도가 나와요.</p></div>
+  <div class="field-controls" id="place-controls" data-fixed-category="food" hidden>
+    <div class="field-chips" role="group" aria-label="지역 선택"><button type="button" data-area-filter="all" aria-pressed="true">전체</button><button type="button" data-area-filter="wangfujing" aria-pressed="false">왕푸징 <span lang="zh-Hans">王府井</span></button><button type="button" data-area-filter="qianmen" aria-pressed="false">첸먼·다스란 <span lang="zh-Hans">前门・大栅栏</span></button></div>
+    <div class="field-filters"><div class="field-search"><input type="search" id="place-search" aria-label="장소 검색" placeholder="한국어 · 中文 · English"><button type="button" id="saved-toggle" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>저장한 장소 <span id="saved-count">0</span></span></button></div></div>
+    <div class="field-chips field-dishes" id="dish-filters" role="group" aria-label="음식 종류" hidden><button type="button" data-dish-filter="all" aria-pressed="true">모든 메뉴</button><button type="button" data-dish-filter="duck" aria-pressed="false">오리구이</button><button type="button" data-dish-filter="skewer" aria-pressed="false">양꼬치</button><button type="button" data-dish-filter="shumai" aria-pressed="false">샤오마이</button><button type="button" data-dish-filter="hotpot" aria-pressed="false">훠궈</button><button type="button" data-dish-filter="noodles" aria-pressed="false">자장면</button><button type="button" data-dish-filter="homestyle" aria-pressed="false">가정식</button></div>
+    <p class="field-count" id="place-count" role="status"></p>
+  </div>
+  <div class="field-directory">
+    <article class="field-place" id="waipojia" data-place data-dish="homestyle" data-area="wangfujing" data-category="food">
+      <details>
+        <summary><span class="place-meta">맛집 · 왕푸징</span><strong>외파가 왕푸징 APM점</strong><span class="place-lead">13일 첫날 저녁 · 저장성 가정식</span></summary>
+        <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">외파가 왕푸징 APM점 <span lang="en">Grandma’s Home, Wangfujing APM</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">外婆家(北京王府井apm店)</span>) <button class="phrase-copy" type="button" aria-label="외파가 왕푸징 APM점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>왕푸징 대가 138번지 APM 6층. 밥에 곁들일 홍소육, 새콤달콤한 돼지고기나 차향 닭요리를 메뉴에서 골라보세요. 양꼬치집과 같은 층이라 한쪽 대기가 길 때 움직이기 편해요.</p>
+          <div class="field-links"><a href="https://www.amap.com/place/B000A8WXY0">고덕지도 ↗</a><a href="itinerary.html?day=13#day-13-stop-4">당일 시간표 ↗</a><a href="https://you.ctrip.com/food/beijing1/120814968.html">메뉴 참고 ↗</a></div>
+        </div>
+      </details>
+      <button class="field-bookmark" type="button" data-save aria-label="외파가 왕푸징 APM점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+    </article>
+    <article class="field-place" id="fangzhuan" data-place data-dish="noodles" data-area="qianmen" data-category="food">
+      <details>
+        <summary><span class="place-meta">맛집 · 첸먼·다스란</span><strong>팡좐창 69호 자장면 첸먼점</strong><span class="place-lead">16일 첸먼 점심 · 베이징식 자장면</span></summary>
+        <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">팡좐창 69호 자장면 첸먼점 <span lang="en">Fang Zhuan Chang No. 69 Zhajiangmian, Qianmen Dashilan</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">方砖厂69号炸酱面(前门大栅栏1796店)</span>) <button class="phrase-copy" type="button" aria-label="팡좐창 69호 자장면 첸먼점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>콩으로 만든 짠 장과 채소 고명을 면에 섞어 먹는 베이징식 자장면이에요. 간을 맞추려면 장을 조금씩 섞어 보세요. 다스란 지점을 찍고, 대기 줄이 길면 두이추와 비교하세요.</p>
+          <div class="field-links"><a href="https://ditu.amap.com/place/B0KAX59VAX">고덕지도 ↗</a><a href="itinerary.html?day=16#day-16-qianmen-lunch">당일 시간표 ↗</a><a href="https://www.bjdch.gov.cn/ywdt/xdcb/202602/P020260228400126966545.pdf#page=4">베이징 둥청구 먹거리 안내 ↗</a></div>
+        </div>
+      </details>
+      <button class="field-bookmark" type="button" data-save aria-label="팡좐창 69호 자장면 첸먼점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+    </article>
+    <article class="field-place" id="dadong" data-place data-dish="duck" data-area="wangfujing" data-category="food">
+      <details>
+        <summary><span class="place-meta">맛집 · 왕푸징</span><strong>다둥 왕푸징 시웨점</strong><span class="place-lead">15일 특별 저녁 대안 · 오리구이</span></summary>
+        <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">다둥 왕푸징 시웨점 <span lang="en">Da Dong Roast Duck, Wangfujing Joy Mall</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">大董(王府井喜悦购物中心店)</span>) <button class="phrase-copy" type="button" aria-label="다둥 왕푸징 시웨점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>왕푸징 대가 301번지 시웨 쇼핑센터. 층수는 자료에 따라 달라서 고덕지도와 현장 층별 안내를 확인하세요. 방문 전 두 명 좌석과 오리구이 주문 단위를 확인하면 좋아요.</p>
+          <div class="field-links"><a href="https://amap.com/place/B000A9P8XG">고덕지도 ↗</a><a href="itinerary.html?day=15#day-15-stop-7">당일 시간표 ↗</a><a href="https://www.visitbeijing.com.cn/article/4JB9n5SFRzd">베이징 관광 식당 소개 ↗</a></div>
+        </div>
+      </details>
+      <button class="field-bookmark" type="button" data-save aria-label="다둥 왕푸징 시웨점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+    </article>
+    <article class="field-place" id="siji-minfu" data-place data-dish="duck" data-area="wangfujing" data-category="food">
+  <details>
+    <summary><span class="place-meta">맛집 · 왕푸징</span><strong>사계민복 덩스커우점</strong><span class="place-lead">13일 또는 15일 저녁 · 베이징 오리구이</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">사계민복 덩스커우점 <span lang="en">Siji Minfu Dengshikou</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">四季民福烤鸭店(灯市口店)</span>) <button class="phrase-copy" type="button" aria-label="사계민복 덩스커우점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>덩스커우 서가 32번지 지점을 검색하세요. 두 사람이면 반 마리 주문 가능 여부와 대기 시간을 먼저 확인하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%83%A4%E9%B8%AD%E5%BA%97%28%E7%81%AF%E5%B8%82%E5%8F%A3%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=13#day-13-stop-4">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://thebeijinger.com/directory/siji-minfu">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="사계민복 덩스커우점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="lamb-skewers" data-place data-dish="skewer" data-area="wangfujing" data-category="food">
+  <details>
+    <summary><span class="place-meta">맛집 · 왕푸징</span><strong>헌지우이치엔 양꼬치 왕푸징 APM점</strong><span class="place-lead">왕푸징 APM 6층 · 양꼬치</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">헌지우이치엔 양꼬치 왕푸징 APM점 <span lang="en">Long Time Ago Lamb Skewers, Wangfujing APM</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">很久以前羊肉串(王府井apm店)</span>) <button class="phrase-copy" type="button" aria-label="헌지우이치엔 양꼬치 왕푸징 APM점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>왕푸징 대가 138번지. 날이 춥거나 오리구이집 대기가 길 때 첫날 대안으로 쓰기 좋습니다.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2%28%E7%8E%8B%E5%BA%9C%E4%BA%95apm%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="booking.html#meal-wangfujing">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://www.longtimeago.cn/page/10956/">정보 출처 <span aria-hidden="true">↗</span></a><a href="https://polle.com/place/1IPse4">한국어 후기 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="헌지우이치엔 양꼬치 왕푸징 APM점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="quanjude" data-place data-dish="duck" data-area="qianmen" data-category="food">
+  <details>
+    <summary><span class="place-meta">맛집 · 첸먼·다스란</span><strong>취안쥐더 첸먼점</strong><span class="place-lead">16일 점심 후보 · 베이징 오리구이</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">취안쥐더 첸먼점 <span lang="en">Quanjude Qianmen</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">全聚德(前门店)</span>) <button class="phrase-copy" type="button" aria-label="취안쥐더 첸먼점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>13일에 이미 오리구이를 먹었다면 첸먼에서는 샤오마이나 동라이는 어떨지 비교해 보세요. 주문 단위·가격은 매장 메뉴에서 확인하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7%28%E5%89%8D%E9%97%A8%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=16#day-16-qianmen-lunch">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://english.beijing.gov.cn/beijinginfo/culture/202005/t20200525_1908295.html">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="취안쥐더 첸먼점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="duyichu" data-place data-dish="shumai" data-area="qianmen" data-category="food">
+  <details>
+    <summary><span class="place-meta">맛집 · 첸먼·다스란</span><strong>두이추 첸먼점</strong><span class="place-lead">16일 점심 후보 · 샤오마이</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">두이추 첸먼점 <span lang="en">Du Yi Chu Qianmen</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">都一处烧麦馆(前门店)</span>) <button class="phrase-copy" type="button" aria-label="두이추 첸먼점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>오리구이보다 가볍게 먹고 다스란을 걷기 좋은 선택지입니다. 샤오마이 속재료와 주문 단위를 확인하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E9%83%BD%E4%B8%80%E5%A4%84%E7%83%A7%E9%BA%A6%E9%A6%86%28%E5%89%8D%E9%97%A8%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=16#day-16-qianmen-lunch">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://english.beijing.gov.cn/beijinginfo/culture/beijingfolklore/traditionalfood/202312/t20231210_3494422.html">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="두이추 첸먼점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="donglaishun" data-place data-dish="hotpot" data-area="qianmen" data-category="food">
+  <details>
+    <summary><span class="place-meta">맛집 · 첸먼·다스란</span><strong>둥라이순 첸먼점</strong><span class="place-lead">16일 점심 후보 · 구리 냄비 양고기 훠궈</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">둥라이순 첸먼점 <span lang="en">Donglaishun Qianmen</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">东来顺(前门店)</span>) <button class="phrase-copy" type="button" aria-label="둥라이순 첸먼점 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>추운 날 따뜻하게 쉬어갈 식사 후보입니다. 양고기, 채소, 소스를 주문하고 맵기와 인원별 세트를 확인하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E4%B8%9C%E6%9D%A5%E9%A1%BA%28%E5%89%8D%E9%97%A8%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=16#day-16-qianmen-lunch">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://english.beijing.gov.cn/specials/beijingmagazine/list/202507/P020250730383852971264.pdf#page=7">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="둥라이순 첸먼점 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+  </div>
+  <p class="field-empty" id="no-places" hidden></p>
+  <noscript><p>검색과 장소 저장은 자바스크립트가 켜져 있을 때 사용할 수 있습니다.</p></noscript>
+</section>
+<section class="field-section" id="beijing-dishes" aria-labelledby="beijing-dishes-title">
+  <div class="field-heading"><h2 id="beijing-dishes-title">사진으로 고르는 베이징 먹거리 10가지</h2><p>먹고 싶은 메뉴를 고르면 우리 동선의 식당과 고덕지도까지. 음식과 식당의 중국어 이름을 복사해 보여주세요.</p></div>
+  <p class="food-gallery-source">추천 목록 · <a href="https://www.youtube.com/@highbubu_travel">@highbubu_travel</a></p>
+  <section id="food-export-controls" aria-labelledby="food-export-title" hidden>
+    <h3 id="food-export-title">우리 동선에 맞춰 고르고 저장하기</h3>
+    <p>날짜를 고른 뒤 원하는 음식만 체크하세요. 식당명·중국어·주소·고덕지도·일정 링크가 날짜와 식사 순서대로 CSV 또는 텍스트 파일에 저장돼요.</p>
+    <div class="food-export-choice"><label for="food-export-day">방문 후보 날짜</label><select id="food-export-day"><option value="all">전체 동선 · 10가지</option><option value="13">12.13 · 왕푸징 APM 저녁</option><option value="15">12.15 · 자금성·경산공원 뒤 왕푸징</option><option value="16">12.16 · 천단·첸먼·왕푸징</option></select></div>
+    <div class="food-export-actions"><button type="button" data-food-export-select="all">표시된 음식 모두 선택</button><button type="button" data-food-export-select="none">표시된 음식 선택 해제</button><button type="button" data-food-export="csv">선택한 고덕 링크 CSV 저장</button><button type="button" data-food-export="txt">선택한 고덕 링크 텍스트 저장</button></div>
+    <p id="food-export-count" role="status"></p><p id="food-export-status" role="status" aria-live="polite"></p>
+  </section>
+  <div class="food-route-summary"><p><strong>동선에 넣는 방법</strong> 13일은 APM에서 저녁 한 곳, 15일은 오리구이와 궁바오지딩을 한 식당에서, 16일은 첸먼 자장면 또는 충원먼 새우훠궈 중 한 곳을 고르세요. 간식은 선택 사항이에요.</p><p>14일 투어와 17일 출국 아침은 그대로 두었어요. 아래 날짜는 방문 후보이며 예약이 아니에요. 고덕지도에서 지점을 연 뒤 길찾기를 선택하세요.</p><p class="food-stop-status">자료 확인: 2026.12.09 · 현재 영업·메뉴는 방문 전 확인하세요. 새우훠궈 지점의 현재 영업과 따뜻한 마라꼬치 제공 여부는 확인되지 않았어요.</p></div>
+  <div class="food-gallery">
+    <article class="food-card" id="dish-hongshaorou" aria-labelledby="dish-hongshaorou-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/hongshaorou.jpg" alt="홍소육 요리" width="960" height="717" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">가정식 · 돼지고기</p>
+        <h3 id="dish-hongshaorou-title">홍소육</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">红烧肉</span><button class="phrase-copy" type="button" aria-label="홍소육 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">돼지고기를 소스에 조려 먹는 요리예요. 소스를 흰밥에 곁들여 보세요.</p>
+        <a class="food-card-link" href="#waipojia">외파가 식당 보기</a>
+        <section class="food-dining-pick" data-export-order="1301" data-day="13" data-date="2026-12-13" data-meal="저녁 후보" aria-label="외파가 왕푸징 APM점 방문 후보">
+          <span class="food-stop-date">12.13 · 저녁 후보</span>
+          <strong class="food-stop-name">외파가 왕푸징 APM점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">外婆家(北京王府井APM店)</span><button class="phrase-copy" type="button" aria-label="외파가 왕푸징 APM점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">王府井大街138号 北京apm 6层</p>
+          <p class="food-stop-route">13일 호텔 체크인 → 왕푸징 APM 저녁. 양꼬치와 같은 건물의 대안이므로 한 곳만 고르세요.</p>
+          <p class="food-stop-status">메뉴 자료에 鲍鱼红烧肉가 기재되어 있어요. 전복이 들어간 홍소육으로, 기본 홍소육과 구성이 다를 수 있어요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://www.amap.com/place/B000A8WXY0">고덕지도 지점 보기</a><a class="food-stop-schedule" href="itinerary.html?day=13#day-13-stop-4">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://you.ctrip.com/food/beijing1/120814968.html">메뉴·지점 확인</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="홍소육 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-tanghulu" aria-labelledby="dish-tanghulu-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/tanghulu.jpg" alt="여러 과일로 만든 탕후루 꼬치" width="800" height="771" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">길거리 간식 · 과일</p>
+        <h3 id="dish-tanghulu-title">탕후루</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">糖葫芦</span><button class="phrase-copy" type="button" aria-label="탕후루 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">과일에 설탕을 입힌 꼬치 간식이에요. 딸기·포도 등 진열된 과일을 보고 골라보세요.</p>
+        <section class="food-dining-pick" data-export-order="1603" data-day="16" data-date="2026-12-16" data-meal="점심 후 간식" aria-label="위스위안 첸먼 플래그십점 방문 후보">
+          <span class="food-stop-date">12.16 · 점심 후 간식</span>
+          <strong class="food-stop-name">위스위안 첸먼 플래그십점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">御食园(前门旗舰店)</span><button class="phrase-copy" type="button" aria-label="위스위안 첸먼 플래그십점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">前门大街3号</p>
+          <p class="food-stop-route">16일 천단 → 첸먼 점심 → 전문대가 산책 중 간식. 탕후루 때문에 다른 동네로 이동하지 않아요.</p>
+          <p class="food-stop-status">메뉴에 糖葫芦가 기재돼요. 주소가 자료에 따라 전문대가 3번지와 다스란 18번지로 달라, 고덕지도에서 실제 지점을 확인하세요. 생과일 꼬치 판매는 당일 진열을 확인하세요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://uri.amap.com/search?keyword=%E5%BE%A1%E9%A3%9F%E5%9B%AD%28%E5%89%8D%E9%97%A8%E6%97%97%E8%88%B0%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 지점 검색</a><a class="food-stop-schedule" href="itinerary.html?day=16#day-16-qianmen-lunch">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://you.ctrip.com/food/1/7047934.html">메뉴·주소 확인</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="탕후루 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-lamb-skewers" aria-labelledby="dish-lamb-skewers-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/lamb-skewers.jpg" alt="나무 꼬치에 구운 양고기" width="960" height="1280" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">저녁 · 꼬치구이</p>
+        <h3 id="dish-lamb-skewers-title">양꼬치와 맥주</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">羊肉串 / 啤酒</span><button class="phrase-copy" type="button" aria-label="양꼬치와 맥주 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">양꼬치에 맥주를 곁들이는 조합이에요. 채소 꼬치도 함께 주문해 보세요.</p>
+        <a class="food-card-link" href="#lamb-skewers">왕푸징 양꼬치 식당 보기</a>
+        <section class="food-dining-pick" data-export-order="1302" data-day="13" data-date="2026-12-13" data-meal="저녁 대안" aria-label="헌지우이치엔 양꼬치 왕푸징 APM점 방문 후보">
+          <span class="food-stop-date">12.13 · 저녁 대안</span>
+          <strong class="food-stop-name">헌지우이치엔 양꼬치 왕푸징 APM점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">很久以前羊肉串(王府井apm店)</span><button class="phrase-copy" type="button" aria-label="헌지우이치엔 양꼬치 왕푸징 APM점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">王府井大街138号 北京apm 6层</p>
+          <p class="food-stop-route">13일 왕푸징 APM에서 홍소육 대신 고를 저녁. 한 번의 이동으로 저녁 식당을 정하세요.</p>
+          <p class="food-stop-status">브랜드 공식 매장 목록에서 APM 6층 지점을 확인했어요. 맥주와 채소 꼬치는 당일 메뉴에서 골라보세요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2%28%E7%8E%8B%E5%BA%9C%E4%BA%95apm%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 지점 검색</a><a class="food-stop-schedule" href="itinerary.html?day=13#day-13-stop-4">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://www.longtimeago.cn/page/10956/">공식 지점·주소</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="양꼬치와 맥주 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-disanxian" aria-labelledby="dish-disanxian-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/disanxian.jpg" alt="지삼선 요리" width="960" height="720" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">채소 요리 · 밥과 함께</p>
+        <h3 id="dish-disanxian-title">지삼선</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">地三鲜</span><button class="phrase-copy" type="button" aria-label="지삼선 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">가지·감자·피망으로 만든 요리예요. 흰밥에 곁들일 채소 메뉴를 찾을 때 골라보세요.</p>
+        <section class="food-dining-pick" data-export-order="1604" data-day="16" data-date="2026-12-16" data-meal="저녁 후보" aria-label="진장샤오 왕푸징점 방문 후보">
+          <span class="food-stop-date">12.16 · 저녁 후보</span>
+          <strong class="food-stop-name">진장샤오 왕푸징점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">金掌勺·锅包肉(王府井店)</span><button class="phrase-copy" type="button" aria-label="진장샤오 왕푸징점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">王府井大街253号 王府井百货大楼6层610号</p>
+          <p class="food-stop-route">16일 천단·첸먼 구경 뒤 왕푸징으로 돌아와 저녁. 같은 날 싼리툰 저녁을 선택하면 이 후보는 빼세요.</p>
+          <p class="food-stop-status">왕푸징 지점 메뉴에 地三鲜가 기재되어 있어요. 밥과 함께 주문할 채소 요리 후보예요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://www.amap.com/place/B0FFJ8GR9A">고덕지도 지점 보기</a><a class="food-stop-schedule" href="itinerary.html?day=16#day-16-day16-dinner">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://you.ctrip.com/food/beijing1/62200081.html">지삼선·지점 메뉴</a><a class="food-stop-source" href="https://www.amap.com/place/B0FFJ8GR9A">지도·주소 확인</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="지삼선 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-kung-pao-chicken" aria-labelledby="dish-kung-pao-chicken-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/kung-pao-chicken.jpg" alt="궁바오지딩 요리" width="960" height="640" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">볶음 요리 · 닭고기</p>
+        <h3 id="dish-kung-pao-chicken-title">궁바오지딩</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">宫保鸡丁</span><button class="phrase-copy" type="button" aria-label="궁바오지딩 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">닭고기·견과류·고추를 볶은 요리예요. 달짝지근한 소스를 밥에 곁들여 먹어요.</p>
+        <section class="food-dining-pick" data-export-order="1503" data-day="15" data-date="2026-12-15" data-meal="저녁 곁들임" aria-label="사계민복 왕푸징 덩스커우점 방문 후보">
+          <span class="food-stop-date">12.15 · 저녁 곁들임</span>
+          <strong class="food-stop-name">사계민복 왕푸징 덩스커우점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">四季民福烤鸭店(王府井灯市口店)</span><button class="phrase-copy" type="button" aria-label="사계민복 왕푸징 덩스커우점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">灯市口西街32号 东华饭店1楼</p>
+          <p class="food-stop-route">15일 경산공원 → 왕푸징 숙소 휴식 → 오리구이 저녁에 함께 주문. 별도의 식당 이동을 추가하지 않아요.</p>
+          <p class="food-stop-status">이 지점 메뉴에 宫保鸡丁가 기재되어 있어요. 오리구이와 함께 주문할 때는 양을 먼저 확인하세요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://www.amap.com/place/B000A87HTT">고덕지도 지점 보기</a><a class="food-stop-schedule" href="itinerary.html?day=15#day-15-stop-7">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://you.ctrip.com/food/1/245592.html">궁바오지딩·지점 메뉴</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="궁바오지딩 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-peking-duck" aria-labelledby="dish-peking-duck-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/peking-duck.jpg" alt="베이징 카오야 요리" width="960" height="721" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">대표 메뉴 · 오리구이</p>
+        <h3 id="dish-peking-duck-title">베이징 카오야</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">北京烤鸭</span><button class="phrase-copy" type="button" aria-label="베이징 카오야 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">오리고기를 채소와 함께 전병에 싸서 소스를 곁들여 먹어요. 15일 저녁 후보로 잡아두었어요.</p>
+        <a class="food-card-link" href="#siji-minfu">사계민복 식당 보기</a>
+        <section class="food-dining-pick" data-export-order="1502" data-day="15" data-date="2026-12-15" data-meal="저녁 우선" aria-label="사계민복 왕푸징 덩스커우점 방문 후보">
+          <span class="food-stop-date">12.15 · 저녁 우선</span>
+          <strong class="food-stop-name">사계민복 왕푸징 덩스커우점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">四季民福烤鸭店(王府井灯市口店)</span><button class="phrase-copy" type="button" aria-label="사계민복 왕푸징 덩스커우점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">灯市口西街32号 东华饭店1楼</p>
+          <p class="food-stop-route">15일 자금성·경산공원 관람 후 숙소에서 쉬고 저녁. 기존 오리구이 후보와 같은 지점이에요.</p>
+          <p class="food-stop-status">酥香嫩烤鸭 메뉴와 지점 주소를 확인했어요. 반 마리 주문 가능 여부와 당일 대기는 매장에 확인하세요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://www.amap.com/place/B000A87HTT">고덕지도 지점 보기</a><a class="food-stop-schedule" href="itinerary.html?day=15#day-15-stop-7">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://you.ctrip.com/food/1/245592.html">오리구이·지점 메뉴</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="베이징 카오야 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-zhajiangmian" aria-labelledby="dish-zhajiangmian-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/zhajiangmian.jpg" alt="북경 자장미엔 요리" width="960" height="640" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">면 요리 · 베이징식 자장면</p>
+        <h3 id="dish-zhajiangmian-title">북경 자장미엔</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">炸酱面</span><button class="phrase-copy" type="button" aria-label="북경 자장미엔 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">한국 짜장면과 다른 짭짤한 장을 면에 비벼 먹어요. 장을 조금씩 넣어 간을 맞추세요.</p>
+        <a class="food-card-link" href="#fangzhuan">첸먼 자장면 식당 보기</a>
+        <section class="food-dining-pick" data-export-order="1601" data-day="16" data-date="2026-12-16" data-meal="점심 우선" aria-label="팡좐창 69호 자장면 첸먼 다스란1796점 방문 후보">
+          <span class="food-stop-date">12.16 · 점심 우선</span>
+          <strong class="food-stop-name">팡좐창 69호 자장면 첸먼 다스란1796점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">方砖厂69号炸酱面(前门大栅栏1796店)</span><button class="phrase-copy" type="button" aria-label="팡좐창 69호 자장면 첸먼 다스란1796점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">大栅栏街18号 1796商场内一层最里侧</p>
+          <p class="food-stop-route">16일 천단 관람 → 첸먼·다스란 점심 → 쇼핑. 새우훠궈를 고르면 이 점심은 대체하세요.</p>
+          <p class="food-stop-status">고덕지도에서 지점과 1796몰 1층 안쪽 주소를 확인했어요. 인근의 다른 팡좐창 지점과 구분하세요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://ditu.amap.com/place/B0KAX59VAX">고덕지도 지점 보기</a><a class="food-stop-schedule" href="itinerary.html?day=16#day-16-qianmen-lunch">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://www.visitbeijing.or.kr/article/4Sxj24MLAXV">관광 안내·입점 확인</a><a class="food-stop-source" href="https://ditu.amap.com/place/B0KAX59VAX">고덕 지점·주소</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="북경 자장미엔 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-shrimp-hotpot" aria-labelledby="dish-shrimp-hotpot-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/shrimp-hotpot.jpg" alt="마라새우볶음 참고 사진" width="960" height="895" loading="lazy" decoding="async">
+        <figcaption>마라새우볶음 참고 사진</figcaption>
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">새우 요리 · 볶음 뒤 훠궈</p>
+        <h3 id="dish-shrimp-hotpot-title">새우훠궈</h3>
+        <p class="food-card-chinese food-card-menu-note">매장 메뉴판에서 이름과 조리 방식을 확인하세요.</p>
+        <p class="food-card-description">제공해주신 소개에서는 마라새우볶음을 먹은 뒤 육수를 부어 훠궈로 즐기는 메뉴예요. 식당에서 이 방식으로 주문 가능한지 확인하세요.</p>
+        <section class="food-dining-pick" data-export-order="1602" data-day="16" data-date="2026-12-16" data-meal="점심 대안 · 충원먼 경유" aria-label="샤츠샤솬 궈루이 쇼핑센터점 방문 후보">
+          <span class="food-stop-date">12.16 · 점심 대안 · 충원먼 경유</span>
+          <strong class="food-stop-name">샤츠샤솬 궈루이 쇼핑센터점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">虾吃虾涮(国瑞购物中心店)</span><button class="phrase-copy" type="button" aria-label="샤츠샤솬 궈루이 쇼핑센터점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">崇文门外大街18号 国瑞购物中心G楼（2020年资料）</p>
+          <p class="food-stop-route">16일 천단 → 충원먼 궈루이 쇼핑센터에서 점심 → 첸먼. 첸먼 직행보다 우회하므로 자장면 점심을 대체할 때만 고르세요.</p>
+          <p class="food-stop-status">2020년 관광 소개에서 새우볶음 후 육수를 넣는 방식을 확인했어요. 이 지점의 현재 영업은 확인되지 않았습니다. 고덕 검색에서 영업 중인지 확인한 뒤 선택하세요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://uri.amap.com/search?keyword=%E8%99%BE%E5%90%83%E8%99%BE%E6%B6%AE%28%E5%9B%BD%E7%91%9E%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 지점 검색</a><a class="food-stop-schedule" href="itinerary.html?day=16#day-16-qianmen-lunch">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://www.visitbeijing.com.cn/article/47Qn8zO4BtT">먹는 방식·과거 지점 자료</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="새우훠궈 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-jianbing" aria-labelledby="dish-jianbing-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/jianbing.jpg" alt="찌엔삥 요리" width="960" height="652" loading="lazy" decoding="async">
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">아침 · 길거리 음식</p>
+        <h3 id="dish-jianbing-title">찌엔삥</h3>
+        <p class="food-card-chinese"><span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">煎饼</span><button class="phrase-copy" type="button" aria-label="찌엔삥 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></p>
+        <p class="food-card-description">달걀과 바삭한 속을 넣은 부침이에요. 아침에 간단히 먹을 메뉴로 골라보세요.</p>
+        <section class="food-dining-pick" data-export-order="1501" data-day="15" data-date="2026-12-15" data-meal="오후 간식 후보" aria-label="바이마오 찌엔삥왕 · 허핑궈쥐 방문 후보">
+          <span class="food-stop-date">12.15 · 오후 간식 후보</span>
+          <strong class="food-stop-name">바이마오 찌엔삥왕 · 허핑궈쥐</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">白毛煎饼王(和平菓局)</span><button class="phrase-copy" type="button" aria-label="바이마오 찌엔삥왕 · 허핑궈쥐 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">王府井百货大楼负二层 和平菓局</p>
+          <p class="food-stop-route">15일 왕푸징 복귀 후 간식이 필요할 때만 선택. 기존 숙소·카페 휴식 시간에 들를 후보예요.</p>
+          <p class="food-stop-status">2025년 관광 안내에 매장과 10시 개점이 기재돼요. 17일 08시 출국 아침 후보에는 넣지 않았어요. 고덕지도에서 현재 매장 위치를 확인하세요.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://uri.amap.com/search?keyword=%E7%99%BD%E6%AF%9B%E7%85%8E%E9%A5%BC%E7%8E%8B%28%E5%92%8C%E5%B9%B3%E8%8F%93%E5%B1%80%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 지점 검색</a><a class="food-stop-schedule" href="itinerary.html?day=15#day-15-wangfujing-break">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://www.visitbeijing.com.cn/article/4Myz8MOH7La">매장 위치·영업 안내</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="찌엔삥 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+    <article class="food-card" id="dish-mala-skewers" aria-labelledby="dish-mala-skewers-title">
+      <figure class="food-card-photo">
+        <img src="assets/food/mala-skewers.jpg" alt="매운 국물에 담긴 청두 보보지 꼬치 참고 사진" width="960" height="432" loading="lazy" decoding="async">
+        <figcaption>마라 양념 꼬치 참고 · 청두 보보지</figcaption>
+      </figure>
+      <div class="food-card-copy">
+        <p class="food-card-category">매운 간식 · 꼬치</p>
+        <h3 id="dish-mala-skewers-title">마라꼬치</h3>
+        <p class="food-card-chinese food-card-menu-note">매장 메뉴판에서 이름과 조리 방식을 확인하세요.</p>
+        <p class="food-card-description">마라탕 대신 꼬치로 골라 먹는 메뉴예요. 따뜻하게 먹고 싶다면 주문 전에 조리 방식을 확인하세요.</p>
+        <section class="food-dining-pick" data-export-order="1605" data-day="16" data-date="2026-12-16" data-meal="왕푸징 복귀 후 간식 대안" aria-label="완얼촨촨 왕푸징 다V샤오샹점 방문 후보">
+          <span class="food-stop-date">12.16 · 왕푸징 복귀 후 간식 대안</span>
+          <strong class="food-stop-name">완얼촨촨 왕푸징 다V샤오샹점</strong>
+          <span class="trip-phrase food-stop-phrase"><span class="food-stop-chinese phrase-text" lang="zh-Hans">玩儿串串(王府井大V小巷美食街店)</span><button class="phrase-copy" type="button" aria-label="완얼촨촨 왕푸징 다V샤오샹점 중국어 복사" title="식당 중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span>
+          <p class="food-stop-address" lang="zh-Hans">王府井大街200号 工美大厦B1层 大V小巷美食街</p>
+          <p class="food-stop-route">16일 왕푸징에서 저녁을 먹는 경우에만 간식 후보로 보세요. 싼리툰에 남는 날은 이곳까지 되돌아오지 않아요.</p>
+          <p class="food-stop-status">지점·주소는 여행 플랫폼에서 확인했지만, 소개 자료는 냉꼬치를 설명해요. 영상과 같은 따뜻한 마라꼬치인지는 확인되지 않았습니다.</p>
+          <div class="food-stop-links"><a class="food-stop-amap" href="https://uri.amap.com/search?keyword=%E7%8E%A9%E5%84%BF%E4%B8%B2%E4%B8%B2%28%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%A4%A7V%E5%B0%8F%E5%B7%B7%E7%BE%8E%E9%A3%9F%E8%A1%97%E5%BA%97%29&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 지점 검색</a><a class="food-stop-schedule" href="itinerary.html?day=16#day-16-day16-dinner">당일 일정</a></div>
+          <details class="food-stop-evidence"><summary>식당·메뉴 출처</summary><div class="food-stop-links"><a class="food-stop-source" href="https://hk.trip.com/restaurant/china/beijing/detail/restaurant-122775446/">지점·주소 확인</a><a class="food-stop-source" href="https://www.bilibili.com/opus/449939871993474989">냉꼬치 방식 참고</a></div></details>
+          <label><input type="checkbox" data-food-export-pick checked aria-label="마라꼬치 식당과 고덕지도 링크 내보내기에 포함">이 음식·식당을 내보내기에 포함</label>
+        </section>
+      </div>
+    </article>
+  </div>
+  <div class="food-gallery-notes"><p>사진은 음식의 모습을 참고하기 위한 자료이며, 소개된 특정 식당이나 영상의 메뉴 사진은 아니에요.</p><a href="#food-photo-credits">사진 출처·이용 조건</a></div>
+  <details class="story-fold food-photo-credits" id="food-photo-credits"><summary><span>사진 출처와 이용 조건</span><small>Wikimedia Commons · 작가·라이선스</small></summary><div class="story-content"><p>사진 원본은 수정하지 않았으며, 화면 비율에 맞춰 일부가 잘려 보일 수 있습니다. 각 사진의 작가와 라이선스는 아래 링크에서 확인할 수 있습니다.</p><ul class="food-credit-list"><li><a href="https://commons.wikimedia.org/wiki/File:Red_braised_pork_(20141106191221).JPG">홍소육</a><span>N509FZ</span><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Tanghulu-shanghai.jpg">탕후루</a><span>Zhu Jian / Flickr user: zhu4905jian ( https://www.flickr.com/photos/7672101@N06/ )</span><a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Freshippo_red_willow_twig_lamb_skewers.jpg">양꼬치</a><span>Fumikas Sagisavas</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Disanxian.jpg">지삼선</a><span>Riverhugger</span><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Kung_Pao_Chicken,_La_Table_de_Chine,_Paris_002.jpg">궁바오지딩</a><span>Guilhem Vellut from Paris, France</span><a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Peking_duck_by_Mr_Wabu_in_Beijing.jpg">베이징 카오야</a><span>Mr Wabu</span><a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Zhajiangmian_@_L%27Empire_du_Ravioli_@_Paris_13_(33646934226).jpg">북경 자장미엔</a><span>Guilhem Vellut from Paris, France</span><a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Dry_pot_shrimp.jpg">새우볶음 참고 사진</a><span>Zhou Yuji1028</span><a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Jianbing_1.jpg">찌엔삥</a><span>Ernie from beijing, china</span><a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Chengdu_bobo_chicken_skewers.jpg">마라 양념 꼬치 참고 사진</a><span>Fumikas Sagisavas</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li></ul></div></details>
+  <details class="story-fold food-more-dishes"><summary><span>함께 알아둘 메뉴</span><small>바오쯔 · 기본 훠궈</small></summary><div class="story-content"><dl class="field-key-values">
+    <div><dt>바오쯔 <span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">包子</span><button class="phrase-copy" type="button" aria-label="바오쯔 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></dt><dd>아침에 보이면 속재료를 확인하고 간단히 먹기 좋아요.</dd></div>
+    <div><dt>훠궈 <span class="trip-phrase"><span class="phrase-text" lang="zh-Hans">火锅</span><button class="phrase-copy" type="button" aria-label="훠궈 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></dt><dd>양고기와 채소를 뜨거운 육수에 익혀 먹는 식사예요. <a href="#donglaishun">둥라이순 첸먼점 안내</a>를 확인하세요.</dd></div>
+  </dl><div class="field-links"><a href="https://english.beijing.gov.cn/beijinginfo/videos/202606/t20260608_4691225.html">베이징시 음식 가이드</a></div></div></details>
+  <details class="story-fold" id="special-dinner"><summary><span>왕푸징에서 특별한 저녁 한 끼</span><small>다둥 · 카페 쯔 · 황팅 · 브라세리 1893</small></summary>
+    <div class="story-content">
+      <p>하루를 골라 15일이나 16일 저녁으로 잡으면 편해요. 오리구이 위주라면 <a href="#dadong">다둥</a>, 전망이나 분위기를 원하면 아래 호텔 식당을 비교해 보세요. 예약 전에 두 명 좌석, 메뉴 가격을 확인하세요.</p>
+      <dl class="field-key-values">
+        <div><dt><span class="trip-phrase"><span class="phrase-names">카페 쯔 <span lang="en">Café Zi, Mandarin Oriental Wangfujing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府井文华东方酒店紫膳</span>) <button class="phrase-copy" type="button" aria-label="카페 쯔 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></dt><dd>자리 예약이 가능한 날 광둥식 해산물과 자금성 방향 전망을 함께 즐기는 선택이에요. 전망 좌석은 예약할 때 따로 물어보세요. <a href="https://www.mandarinoriental.com/en/beijing/wangfujing/dine/cafe-zi">공식 메뉴·예약 ↗</a></dd></div>
+        <div><dt><span class="trip-phrase"><span class="phrase-names">황팅 <span lang="en">Huang Ting, The Peninsula Beijing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府半岛酒店凰庭</span>) <button class="phrase-copy" type="button" aria-label="황팅 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></dt><dd>베이징 전통 가옥을 모티프로 한 공간에서 광둥 요리를 먹고 싶을 때 고르세요. <a href="https://www.peninsula.com.cn/en/beijing/hotel-fine-dining/huang-ting-chinese-restaurant">공식 메뉴·예약 ↗</a></dd></div>
+        <div><dt><span class="trip-phrase"><span class="phrase-names">브라세리 1893 <span lang="en">Brasserie 1893, Waldorf Astoria Beijing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京华尔道夫酒店Brasserie 1893</span>) <button class="phrase-copy" type="button" aria-label="브라세리 1893 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></dt><dd>중식이 이어져 마지막 저녁에 프랑스 요리를 먹고 싶다면 후보예요. <a href="https://www.hilton.com/en/hotels/bjswawa-waldorf-astoria-beijing/dining/brasserie-1893/">공식 메뉴·예약 ↗</a></dd></div>
+      </dl>
+    </div>
+  </details>
+</section>
+<section class="field-section" id="drinks" aria-labelledby="drinks-title">
+  <div class="field-heading"><h2 id="drinks-title">베이징에서 마셔볼 것</h2><p>왕푸징 저녁이나 첸먼 점심에 곁들일 만한 현지 음료입니다.</p></div>
+  <dl class="field-key-values">
+    <div><dt><span class="trip-phrase"><span class="phrase-names">옌징 맥주 <span lang="en">Yanjing Beer</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">燕京啤酒</span>) <button class="phrase-copy" type="button" aria-label="옌징 맥주 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></dt><dd>오리구이·양꼬치와 함께 차갑게 마시기 좋은 현지 맥주.</dd></div>
+    <div><dt><span class="trip-phrase"><span class="phrase-names">얼궈터우 <span lang="en">Erguotou</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">二锅头</span>) <button class="phrase-copy" type="button" aria-label="얼궈터우 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></dt><dd>베이징 증류주. 병마다 도수가 다르므로 라벨과 소용량 판매 여부를 확인하세요.</dd></div>
+    <div><dt><span class="trip-phrase"><span class="phrase-names">베이빙양 탄산음료 <span lang="en">Beibingyang Soda</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北冰洋汽水</span>) <button class="phrase-copy" type="button" aria-label="베이빙양 탄산음료 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></dt><dd>술 없이 곁들일 때 고르기 좋은 베이징 탄산음료.</dd></div>
+    <div><dt><span class="trip-phrase"><span class="phrase-names">재스민차 <span lang="en">Jasmine Tea</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">茉莉花茶</span>) <button class="phrase-copy" type="button" aria-label="재스민차 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></dt><dd>따뜻한 식후 차 또는 다스란에서 살 수 있는 기념품.</dd></div>
+  </dl>
+  <div class="field-links"><a href="https://english.beijing.gov.cn/beijinginfo/videos/202606/t20260608_4691225.html">베이징시 현지 음식·음료 안내 <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+<footer class="beijing-footer"><a href="index.html">베이징 여행</a><span>2026.12.13–17 · 4박 5일</span></footer>
+</body>
+</html>

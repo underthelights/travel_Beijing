@@ -1,0 +1,78 @@
+{
+  "verified_on": "2026-12-09",
+  "reservation_source": "Agoda confirmation email dated 2026-11-21",
+  "room": "Annex Twin Room",
+  "check_in": "2026-12-13T14:00:00+08:00",
+  "check_out": "2026-12-17T12:00:00+08:00",
+  "phone": "+861058168999",
+  "photo_source": "https://www.agoda.com/sunworld-hotel-wangfujing/hotel/beijing-cn.html",
+  "photos": [
+    {
+      "file": "annex-twin-bed.jpg",
+      "label": "Annex Twin Room - Bed",
+      "url": "https://pix8.agoda.net/hotelImages/2004/6007412/c5c9d57f6b9f152a874dfe7d7de9b56c.jpeg?va=1&ce=2&s=512x384"
+    },
+    {
+      "file": "annex-twin-view.jpg",
+      "label": "Annex Twin Room - View",
+      "url": "https://pix8.agoda.net/hotelImages/2004/6007412/6cc4d3f3cb48ec6c15ee6449e46f9c18.jpeg?va=1&ce=2&s=512x384"
+    }
+  ],
+  "breakfast": {
+    "status": "unverified",
+    "evidence": "No breakfast inclusion statement in confirmation email or attached voucher; booking management requires sign-in.",
+    "hours_local": "06:30–10:00 daily",
+    "type": "buffet",
+    "adult_fee_cny_approx": 88,
+    "child_fee_cny_approx": 34,
+    "two_adults_per_meal_cny_approx": 176,
+    "public_source": "https://www.expedia.ca/Beijing-Hotels-Sunworld-Hotel-Beijing-Wangfujing.h1167471.Hotel-Information",
+    "source_checked_on": "2026-12-09",
+    "inclusion_status": "Cannot be verified from the reservation email/voucher; Agoda management requires sign-in."
+  },
+  "included_services": [
+    "Fitness center",
+    "Free Wi-Fi"
+  ],
+  "extra_beds": 0,
+  "special_requests": [
+    "NonSmoke",
+    "TwinBeds"
+  ],
+  "special_request_guaranteed": false,
+  "total_paid_krw": 464200,
+  "cancellation": "Non-refundable and no changes; no-show penalty 100%",
+  "review_summary": {
+    "source": "https://kr.trip.com/hotels/beijing-hotel-detail-443694/sunworld-beijing-wangfujing-hotel/review.html",
+    "checked_on": "2026-12-09",
+    "annex_twin": [
+      "July 2026 guest praised cleanliness, service, location",
+      "August 2026 guest reported small room, smell, basin/drain issues"
+    ],
+    "breakfast": [
+      "Several guests praised variety",
+      "Korean guest found few items to personal taste"
+    ],
+    "caveat": "Reviews do not establish meal inclusion for this reservation."
+  },
+  "nearby_breakfast": [
+    {
+      "name": "麦当劳(灯市口店)",
+      "address": "灯市口大街33号",
+      "hours": "Google business listing shows opening at 05:00; other listings conflict",
+      "source": "https://www.google.com/maps/search/?api=1&query=%E9%BA%A6%E5%BD%93%E5%8A%B3%20%E7%81%AF%E5%B8%82%E5%8F%A3%E5%A4%A7%E8%A1%9733%E5%8F%B7%20%E5%8C%97%E4%BA%AC"
+    },
+    {
+      "name": "星巴克(灯市口天客隆店)",
+      "address": "灯市口大街33号",
+      "listed_hours": "07:00–20:00",
+      "source": "https://tw.trip.com/restaurant/china/beijing/detail/restaurant-57198441/",
+      "evidence": "Trip.com search listing; detailed page blocked"
+    },
+    {
+      "name": "金凤成祥(灯市口店)",
+      "address": "灯市口大街33号",
+      "hours": "unverified; evening takeaway candidate only"
+    }
+  ]
+}

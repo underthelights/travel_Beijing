@@ -3,44 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f1e8">
+<meta name="theme-color" content="#101817">
 <meta name="description" content="2026년 12월 13–17일 베이징 여행 가이드">
-<title>숙소 비교 | 베이징 여행</title>
+<title>우리 숙소 | 베이징 여행</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script defer src="stay.js?v=1"></script>
-<link rel="stylesheet" href="style.css?v=20261209-clean-cover">
-<script defer src="beijing-nav.js?v=20261208-1"></script>
+<script defer src="stay.js?v=20261209-board"></script>
+<link rel="stylesheet" href="style.css?v=20261209-paper">
+<script defer src="beijing-nav.js?v=20261209-photo-nav"></script>
+<link rel="stylesheet" href="field-guide.css?v=20261209-paper">
+<link rel="stylesheet" href="compact-nav.css?v=20261209-photo-nav">
+<link rel="stylesheet" href="schedule-theme.css">
+<link rel="stylesheet" href="stay-quick.css?v=20261209-reviews-breakfast-stay">
 </head>
-<body class="beijing-secondary" data-page="stay">
+<body class="beijing-secondary magazine-issue review-page itinerary-page stay-page" data-page="stay">
 <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
-<header class="site-header">
-  <div class="header-inner">
-    <nav class="site-nav" aria-label="주 메뉴">
-      <a href="index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg><span>홈</span></a><a href="itinerary.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2"/></svg><span>일정</span></a><a href="attractions.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>명소·예약</span></a><a href="prep.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1m-6 9 2 2 4-4"/></svg><span>출국 준비</span></a>
-      <details class="site-more">
-        <summary class="section-active"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>더보기</span></summary>
-        <div class="more-links"><a href="flights.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10l7 3 3 8 8-18ZM10 13l5-5"/></svg><span>항공편</span></a><a href="stay.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7m18 11v-4a3 3 0 0 0-3-3h-6m-9 5h18M7 11V9h5v7H3v-5h4Z"/></svg><span>숙소</span></a><a href="booking.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 10 1.5-3.6A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.4L19 10M3 17h18v-4a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v4Zm2 0v2m14-2v2M7 14h1m8 0h1"/></svg><span>교통·투어</span></a><a href="references.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>베이징 노트</span></a></div>
-      </details>
+<header class="site-header site-header--compact">
+  <div class="compact-nav-layout">
+    <nav class="compact-primary" aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="itinerary.html">일정</a>
+      <a href="attractions.html">명소</a>
+      <a href="food.html">맛집</a>
+      <a href="stay.html" aria-current="page">숙소</a>
+      <a href="shopping.html">쇼핑</a>
+      <a href="weather.html">날씨</a>
+      <a href="prep.html">출국 준비</a>
     </nav>
+    <details class="site-more compact-more">
+      <summary>더보기 <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+      <nav class="compact-more-panel" aria-label="추가 여행 정보">
+      <a href="flights.html">항공편</a>
+
+      <a href="booking.html">교통·투어</a>
+      <a href="guide.html#events">겨울 행사</a>
+      <a href="references.html">참고 자료</a>
+      </nav>
+    </details>
   </div>
 </header>
-<main id="main-content" class="wrap">
-<div class="intro stay-hero"><div class="cover-copy"><p class="kicker">12월 13~17일 숙박</p><h1>베이징 숙소 비교</h1><p class="lede">2026년 12월 13일~17일 · 4박 · 성인 2명으로 조회 · 객실 1개</p></div></div>
-<section class="research-section panel" id="confirmed-stay" aria-labelledby="confirmed-title">
-<p class="kicker">예약 숙소 · AGODA</p><h2 id="confirmed-title">선월드 호텔 왕푸징</h2>
-<p>12월 13일 체크인 · 12월 17일 체크아웃 · 4박</p>
-<p>北京王府井天伦松鹤大饭店 · 北京市东城区灯市口大街88号</p>
-<p>예약 확인 메일에서 객실 이름, 본관·별관, 결제 상태와 무료취소 기한을 확인하고 바우처를 저장하세요.</p>
-<div class="hotel-actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sunworld+Hotel+Beijing+88+Dengshikou">숙소 지도</a><a href="https://www.agoda.com/info/contact.html">아고다 예약 관리 안내</a></div></section>
+<main id="main-content" class="wrap magazine-page review-shell stay-shell">
+<section class="stay-overview" id="confirmed-stay" aria-labelledby="chapter-title">
+<header class="stay-heading"><div><p class="kicker">12.13–17 · 베이징 왕푸징</p><h1 id="chapter-title">우리 숙소</h1></div><p>아고다 예약 확정 · 결제 완료</p></header>
+<div class="stay-overview-grid">
+<section id="our-room" class="stay-room" aria-labelledby="our-room-title">
+<h2 id="our-room-title">선월드 호텔 왕푸징</h2><p class="stay-room-subtitle">아넥스 트윈룸 · 별관 · 성인 2명 · 4박</p>
+<div class="stay-room-gallery">
+<figure><a href="assets/stay/annex-twin-bed.jpg" target="_blank" rel="noopener"><img src="assets/stay/annex-twin-bed.jpg" alt="아고다 아넥스 트윈룸의 침대 두 개와 창가 공간" width="512" height="341" decoding="async"></a><figcaption>예약 객실 유형 · 아넥스 트윈룸</figcaption></figure>
+<figure><a href="assets/stay/annex-twin-view.jpg" target="_blank" rel="noopener"><img src="assets/stay/annex-twin-view.jpg" alt="아고다 아넥스 트윈룸의 객실 전경" width="512" height="341" decoding="async"></a><figcaption>객실 전경</figcaption></figure>
+</div>
+<p class="stay-source-note">아고다의 해당 객실 유형 등록 사진입니다. 실제 배정 객실의 구조·전망은 다를 수 있습니다. <a href="https://www.agoda.com/sunworld-hotel-wangfujing/hotel/beijing-cn.html">사진 출처</a></p>
+</section>
+<section class="stay-booking schedule-map-card" aria-labelledby="confirmed-title">
+<h2 id="confirmed-title">예약 정보</h2>
+<dl class="stay-dates"><div><dt>체크인</dt><dd><time datetime="2026-12-13T14:00:00+08:00">12월 13일 일요일<strong>14:00부터</strong></time></dd></div><div><dt>체크아웃</dt><dd><time datetime="2026-12-17T12:00:00+08:00">12월 17일 목요일<strong>12:00까지</strong></time></dd></div></dl>
+<p class="stay-source-note">베이징 현지 시각 · 한국보다 1시간 느립니다.</p>
+<dl class="stay-details">
+<div><dt>예약 조식</dt><dd id="stay-breakfast"><strong>포함 여부 확인 불가</strong><span>예약 확정서·메일에 조식 포함 표기가 없습니다. 아고다 예약 상세는 로그인이 필요해 포함 여부를 확정하지 못했습니다.</span></dd></div>
+<div><dt>조식 시간</dt><dd id="stay-breakfast-hours"><strong>매일 06:30–10:00</strong><span>뷔페 · 베이징 현지 시각</span></dd></div>
+<div><dt>조식 추가요금</dt><dd id="stay-breakfast-price"><strong>성인 1인 1회 약 88위안</strong><span>성인 2명 1회 약 176위안 · 아동 1인 약 34위안. 조식 미포함 시 적용되는 판매처 안내 요금이며 현장 요금은 달라질 수 있습니다.</span><span><a href="https://www.expedia.ca/Beijing-Hotels-Sunworld-Hotel-Beijing-Wangfujing.h1167471.Hotel-Information">조식 시간·요금 출처: Expedia</a> · 2026.12.09 확인</span></dd></div>
+<div><dt>포함 서비스</dt><dd>무료 Wi-Fi · 피트니스 센터</dd></div>
+<div><dt>예약 인원</dt><dd>성인 2명 · 아동 0명 · 객실 1개</dd></div>
+<div><dt>침대·객실 요청</dt><dd>트윈 침대 · 금연 객실 요청<span>특별 요청 반영 여부는 체크인 시 숙소 여건에 따라 달라집니다. 간이침대 예약 0개.</span></dd></div>
+<div><dt>결제</dt><dd>총 464,200원 · 결제 완료<span>4박 · 세금 및 제반요금 포함</span></dd></div>
+<div><dt>취소·변경</dt><dd>환불 불가 · 수정·변경 불가<span>노쇼 시 예약 요금의 100% 부과</span></dd></div>
+</dl>
+<p class="stay-contact"><span>호텔 전화</span><a href="tel:+861058168999">+86 10 5816 8999</a></p>
+<p class="stay-source-note">2026.11.21 아고다 예약 확정서·메일 기준</p>
+</section>
+</div>
+<section class="stay-address" aria-label="호텔 주소와 이동 안내">
+<p class="stay-address-label">택시 기사에게 보여줄 호텔명·주소</p>
+<p><span class="trip-phrase"><span class="phrase-names">선월드 호텔 왕푸징 · 덩스커우 대가 88번지 <span lang="en">Sunworld Hotel Wangfujing, 88 Dengshikou Street, Dongcheng, Beijing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府井天伦松鹤大饭店 · 北京市东城区灯市口大街88号</span>) <button class="phrase-copy" type="button" aria-label="선월드 호텔 왕푸징 · 덩스커우 대가 88번지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span class="stay-copy-label">중국어 주소 복사</span></button></span></span></p>
+<div class="hotel-actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=Sunworld+Hotel+Beijing+88+Dengshikou">호텔 지도</a><a href="https://www.agoda.com/info/contact.html">아고다 예약 관리 안내</a></div>
+</section>
+</section>
+<nav class="field-context" aria-label="관련 여행 정보"><a href="food.html?area=wangfujing#places">숙소 주변 맛집<span aria-hidden="true">↗</span></a><a href="itinerary.html?day=13#day-13-airport-to-hotel">공항에서 호텔까지<span aria-hidden="true">↗</span></a><a href="prep.html#hotel-delivery">호텔 배달<span aria-hidden="true">↗</span></a></nav>
+<section class="stay-notes" id="stay-reviews" aria-labelledby="stay-reviews-title">
+<h2 id="stay-reviews-title">객실과 조식 후기</h2>
+<div class="stay-notes-grid">
+<article><h3>우리 객실 유형 · 별관 트윈룸</h3><p class="stay-note-label">별관 스탠다드 2베드 표기 후기만 구분</p><ul><li><strong>긍정:</strong> 2026년 7월 투숙 후기에서는 객실 청결·서비스·왕푸징 접근성을 좋게 평가했습니다.</li><li><strong>주의:</strong> 2026년 8월 투숙 후기에서는 좁은 객실, 냄새와 세면대·배수 불편을 지적했습니다.</li></ul><p>별관 후기의 평가는 엇갈립니다. 본관 수페리어룸·패밀리 스위트의 후기를 예약 객실의 평가로 섞지 않았습니다.</p></article>
+<article><h3>조식 후기</h3><p class="stay-note-label">호텔 전체 조식 이용 경험 · 객실 요금제와 별개</p><ul><li><strong>긍정:</strong> 여러 투숙객이 메뉴가 다양하고 아침 식사에 만족했다고 평가했습니다.</li><li><strong>아쉬움:</strong> 한국인 후기에는 메뉴 수는 많지만 취향에 맞는 음식은 적었다는 평가도 있습니다.</li></ul><p>개인별 식사 경험의 요약입니다. 조식 후기로 우리 예약의 조식 포함 여부를 확인할 수는 없습니다.</p></article>
+</div><p class="stay-source-note"><a href="https://kr.trip.com/hotels/beijing-hotel-detail-443694/sunworld-beijing-wangfujing-hotel/review.html">Trip.com 투숙 후기 원문</a> · 2026.12.09 확인 · 한국어 자동 번역 후기 포함</p>
+</section>
+<section class="stay-notes" id="nearby-breakfast" aria-labelledby="nearby-breakfast-title">
+<h2 id="nearby-breakfast-title">숙소 주변에서 아침 먹기</h2><p class="stay-note-label">호텔은 등시구 대가 88번지 · 아래 매장은 같은 거리 33번지 일대입니다. 도보 소요시간은 지도 경로에서 확인하세요.</p>
+<div class="stay-breakfast-grid">
+<article><h3>맥도날드 등시구점</h3><p lang="zh-Hans">麦当劳(灯市口店)</p><dl><dt>위치</dt><dd>灯市口大街33号 · 国中商业大厦 1층</dd><dt>아침 이용</dt><dd>Google 매장 정보에 05:00 개점 표시. 24시간 영업이라는 과거 안내도 있어 현재 시간은 재확인하세요.</dd><dt>먹을 것</dt><dd>아침 메뉴와 커피를 매장에서 확인하고 주문. 메뉴별 판매시간·가격은 미확인입니다.</dd></dl><p>이른 출발일의 간단한 식사 후보입니다.</p><div class="hotel-actions"><a href="https://uri.amap.com/search?keyword=%E9%BA%A6%E5%BD%93%E5%8A%B3%20%E7%81%AF%E5%B8%82%E5%8F%A3%E5%BA%97%20%E7%81%AF%E5%B8%82%E5%8F%A3%E5%A4%A7%E8%A1%9733%E5%8F%B7&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%BA%A6%E5%BD%93%E5%8A%B3%20%E7%81%AF%E5%B8%82%E5%8F%A3%E5%A4%A7%E8%A1%9733%E5%8F%B7%20%E5%8C%97%E4%BA%AC">매장 정보·영업시간</a></div></article>
+<article><h3>스타벅스 등시구 톈커룽점</h3><p lang="zh-Hans">星巴克(灯市口天客隆店)</p><dl><dt>위치</dt><dd>灯市口大街33号 · 天客隆 1층</dd><dt>아침 이용</dt><dd>Trip.com 표시 07:00–20:00. 방문 당일 영업시간은 지도·공식 매장 검색에서 확인하세요.</dd><dt>먹을 것</dt><dd>커피와 진열된 베이커리로 간단히 식사. 당일 빵 종류·재고·가격은 미확인입니다.</dd></dl><p>07시 이후 커피를 마시며 가볍게 먹을 때 고르세요.</p><div class="hotel-actions"><a href="https://uri.amap.com/search?keyword=%E6%98%9F%E5%B7%B4%E5%85%8B%20%E7%81%AF%E5%B8%82%E5%8F%A3%E5%A4%A9%E5%AE%A2%E9%9A%86%E5%BA%97&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도</a><a href="https://tw.trip.com/restaurant/china/beijing/detail/restaurant-57198441/">매장 안내</a><a href="https://www.starbucks.com.cn/stores/">공식 매장 검색</a></div></article>
+<article><h3>진펑청샹 등시구점</h3><p lang="zh-Hans">金凤成祥(灯市口店)</p><dl><dt>위치</dt><dd>지도 등록 주소 灯市口大街33号</dd><dt>아침 이용</dt><dd>현재 영업시간을 확인하지 못했습니다. 이른 아침 방문 계획에는 넣지 마세요.</dd><dt>이용 방법</dt><dd>전날 매장이 영업 중이면 다음 날 먹을 빵을 포장하는 후보입니다. 판매 품목·가격은 현장 확인.</dd></dl><p>당일 아침 영업이 확인된 식당과 구분한 포장 후보입니다.</p><div class="hotel-actions"><a href="https://uri.amap.com/search?keyword=%E9%87%91%E5%87%A4%E6%88%90%E7%A5%A5%20%E7%81%AF%E5%B8%82%E5%8F%A3%E5%BA%97&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%87%91%E5%87%A4%E6%88%90%E7%A5%A5%20%E7%81%AF%E5%B8%82%E5%8F%A3%E5%A4%A7%E8%A1%9733%E5%8F%B7%20%E5%8C%97%E4%BA%AC">매장 등록 정보</a></div></article>
+</div><p class="stay-source-note">2026.12.09 자료 확인 · 시간은 베이징 현지 시각. 폐업 표시가 확인된 칭펑바오쯔 등시구점은 제외했습니다. 식사 가격과 실제 도보시간은 확인되지 않았습니다.</p>
+</section>
+<details class="stay-archive story-fold" id="booking-archive"><summary><span>예약 전 비교 자료</span><small>다른 호텔·과거 가격·여행기 메모</small></summary>
+<div class="story-content">
+<div class="story-list" aria-label="상세 정보">
+
+<details class="story-fold">
+  <summary><span>비교 가격 확인 기준</span><small>조회 당시 가격과 취소 조건</small></summary>
+  <div class="story-content">
 <p class="notice">아래는 예약 전 비교 기록입니다. 11월 21일 표시 요금 기준. Booking.com 회원가 표시 금액은 로그인·결제 화면에서 다시 확인하세요. 무료취소 시각은 판매처 표기이며, 날짜만 표시된 상품은 마감 시각을 확인하세요. 객실과 요금은 변동될 수 있습니다.</p>
-<details class="panel research-section"><summary>첨부 여행기의 숙소 메모 · 둥스티아오와 국립미술관</summary>
+  </div>
+</details>
+<details class="story-fold panel research-section"><summary>첨부 여행기의 숙소 메모 · 둥스티아오와 국립미술관</summary>
 <p>둥스티아오의 수퍼 8 프리미어는 작성자가 주변 식당과 상점 이용을 편하게 느꼈지만, 묵었던 방의 조명이 어둡고 창이 작았다고 기록했습니다. CY 저널리스츠홈은 방이 밝고 넓었으나 역까지 걷는 거리가 부담이었다고 합니다. 킹 파크뷰는 창이 큰 방을 이용했지만 호텔 입구를 찾는 길과 객실 냄새가 불편했다고 기록했습니다.</p>
 <p>한 여행자의 객실 경험입니다. 이번 4박 숙소를 고를 때는 실제 객실 사진, 창문, 가장 가까운 지하철 출구에서의 도보 동선을 확인하세요.</p></details>
+<details class="story-fold">
+  <summary><span>추천 3곳 위치</span><small>지도에서 왕푸징 숙소 비교</small></summary>
+  <div class="story-content">
 <section class="research-section"><h2>추천 3곳 위치</h2>
 <div id="stay-map" aria-label="추천 호텔 3곳 지도"></div>
 <p class="map-caption">지도 핀은 대략적인 호텔 위치입니다. 정확한 출입구와 길찾기는 객실 카드의 지도 링크를 이용하세요.</p>
 </section>
+  </div>
+</details>
+<details class="story-fold">
+  <summary><span>예약 전 객실·가격 비교 기록</span><small>가격·침대·무료취소 필터</small></summary>
+  <div class="story-content">
 <section class="research-section" aria-labelledby="compare-title"><h2 id="compare-title">객실과 4박 결제금액 비교</h2>
 <form id="stay-filters" class="stay-filters">
 <label>범위<select name="scope"><option value="top">추천 3곳</option><option value="all">전체 9곳 · 객실 옵션 포함</option></select></label>
@@ -113,7 +191,12 @@
 <div class="quote-price"><strong>1,417,029원</strong><small>1,215,291원 + 세금·기타 201,738원 · 1박 환산 354,257원</small></div>
 <dl class="quote-facts"><dt>객실</dt><dd>킹룸</dd><dt>침대</dt><dd>초대형 더블 1개</dd><dt>무료취소</dt><dd>12/13 전</dd><dt>조회 상태</dt><dd>선택 가능</dd></dl>
 <div class="hotel-actions"><a class="hotel-rate" href="https://www.booking.com/hotel/cn/grand-hyatt-beijing.ko.html?checkin=2026-12-13&amp;checkout=2026-12-17&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;selected_currency=KRW#availability_target">4박 요금 조회</a><a href="https://www.hyatt.com/grand-hyatt/en-US/beigh-grand-hyatt-beijing">공식 안내</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Hyatt+Beijing">지도</a></div></article>
-</div></section></main>
+</div></section>
+  </div>
+</details>
+</div>
+</div></details>
+</main>
 <footer class="beijing-footer"><a href="index.html">베이징 여행</a><span>2026.12.13–17 · 4박 5일</span></footer>
 </body>
 </html>

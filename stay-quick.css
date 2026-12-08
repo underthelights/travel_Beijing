@@ -1,0 +1,86 @@
+.stay-page {
+  background: var(--paper);
+  color: var(--ink);
+}
+.stay-page .site-header--compact {
+  background: #101817ed;
+  backdrop-filter: blur(14px);
+  text-shadow: none;
+  margin-bottom: 0;
+}
+.stay-page .compact-primary a[aria-current] { background: var(--wash); }
+.review-page .stay-shell > :not(.briefing) { width: var(--itinerary-width); }
+.stay-page main.stay-shell { padding-block: 1.15rem 2rem; }
+.stay-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.2rem; }
+.stay-heading h1 { margin: .2rem 0 0; font: var(--itinerary-bold) var(--itinerary-title)/1.2 var(--itinerary-type); letter-spacing: -.03em; }
+.stay-heading .kicker { font-size: var(--itinerary-label); color: var(--muted); }
+.stay-heading > p { font-size: var(--itinerary-ui); color: var(--muted); }
+.stay-overview-grid { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 1.25rem; align-items: start; }
+.stay-overview-grid > * { min-width: 0; }
+.stay-room h2 { margin: 0; font-size: var(--itinerary-section); font-weight: var(--itinerary-bold); }
+.stay-room-subtitle { color: var(--muted); font-size: var(--itinerary-detail); margin: .35rem 0 .9rem; }
+.stay-room-gallery { display: grid; gap: .8rem; }
+.stay-room-gallery figure { margin: 0; min-width: 0; }
+.stay-room-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: .6rem; border: 1px solid var(--schedule-edge); }
+.stay-room-gallery figure:nth-child(2) img { max-height: 180px; object-position: center 55%; }
+.stay-room-gallery figcaption { margin-top: .25rem; color: var(--muted); font-size: var(--itinerary-label); }
+.stay-booking { padding: clamp(.9rem,2vw,1.3rem); border: 1px solid var(--schedule-edge); border-radius: .85rem; background: var(--schedule-card); }
+.stay-booking h2 { font-size: var(--itinerary-subtitle); font-weight: var(--itinerary-bold); margin: 0 0 .9rem; }
+.stay-dates { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .8rem; margin: 0; }
+.stay-dates dt, .stay-details dt { color: var(--muted); font-size: var(--itinerary-ui); }
+.stay-dates dd { margin: .3rem 0 0; font-size: var(--itinerary-detail); }
+.stay-dates strong { display: block; font-size: 1.25rem; color: var(--ink); margin-top: .15rem; font-weight: var(--itinerary-bold); }
+.stay-details { margin: .8rem 0 0; }
+.stay-details > div { display: grid; grid-template-columns: 6.1rem minmax(0,1fr); gap: .6rem; border-top: 1px solid var(--line); padding-block: .72rem; }
+.stay-details dd { margin: 0; font-size: var(--itinerary-detail); overflow-wrap: anywhere; }
+.stay-details dd strong { font-weight: var(--itinerary-bold); }
+.stay-details dd span { display: block; color: var(--muted); font-size: var(--itinerary-ui); line-height: 1.55; margin-top: .2rem; }
+.stay-contact { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; padding-top: .65rem; border-top: 1px solid var(--line); margin: .2rem 0 0; font-size: var(--itinerary-ui); }
+.stay-contact a { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--itinerary-subtitle); font-weight: var(--itinerary-semibold); color: var(--accent-dark); }
+.stay-source-note { color: var(--muted); font-size: var(--itinerary-label); line-height: 1.6; margin: .5rem 0 0; }
+.stay-source-note a { color: inherit; text-underline-offset: .2em; }
+.stay-address { margin-top: 1.2rem; padding: 1rem 1.2rem; background: var(--schedule-metrics); border: 1px solid var(--schedule-edge); border-radius: .85rem; }
+.stay-address-label { font-size: var(--itinerary-subtitle); font-weight: var(--itinerary-semibold); margin: 0 0 .5rem; }
+.stay-address .trip-phrase { display: grid; gap: .4rem; }
+.stay-address .phrase-names { color: var(--muted); font-size: var(--itinerary-ui); }
+.stay-address .phrase-chinese { color: var(--ink); font-size: var(--itinerary-detail); line-height: 1.7; overflow-wrap: anywhere; }
+.stay-address .phrase-copy { display: inline-flex; align-items: center; gap: .4rem; width: auto; height: auto; min-height: 44px; margin-left: .4rem; padding: .35rem .6rem; border: 1px solid var(--line); border-radius: .45rem; background: var(--surface); color: var(--accent-dark); font: inherit; font-size: var(--itinerary-ui); }
+.stay-address .phrase-copy svg { width: 1rem; height: 1rem; }
+.stay-page .hotel-actions { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .5rem; }
+.stay-page .hotel-actions a, .stay-page .field-context a { color: var(--accent-dark); font-size: var(--itinerary-ui); min-height: 40px; align-items: center; display: inline-flex; }
+.stay-page .field-context { margin-top: .8rem; }
+.stay-archive { margin-top: 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: .6rem; }
+.stay-page .story-fold > summary { color: var(--ink); }
+.stay-page .story-content, .stay-page .hotel-card { background: var(--surface); color: var(--ink); }
+.stay-page .story-fold, .stay-page .hotel-card, .stay-page .notice, .stay-page .panel { border-color: var(--line); }
+.stay-page .beijing-footer { color: var(--muted); background: var(--paper); border-color: var(--line); }
+@media (max-width: 800px) {
+  .stay-overview-grid { grid-template-columns: minmax(0,1fr); }
+  .stay-heading { align-items: start; }
+  .stay-heading > p { max-width: 9rem; text-align: right; }
+  .stay-room-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .stay-room-gallery figure:nth-child(2) img { max-height: none; }
+  .stay-details > div { grid-template-columns: 5.5rem minmax(0,1fr); }
+}
+@media (max-width: 420px) {
+  .stay-heading { display: block; }
+  .stay-heading > p { max-width: none; text-align: left; margin-top: .45rem; }
+  .stay-address { padding: .85rem; }
+  .stay-address .phrase-copy { margin-left: 0; margin-top: .4rem; }
+}
+
+.stay-notes { margin-block: 1.5rem; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.stay-notes h2 { margin: 0 0 .85rem; font-size: var(--itinerary-section); }
+.stay-notes h3 { margin: 0 0 .45rem; font-size: var(--itinerary-subtitle); }
+.stay-notes-grid, .stay-breakfast-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.stay-breakfast-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.stay-notes article { min-width: 0; padding: 1rem; border: 1px solid var(--schedule-edge); border-radius: var(--radius); background: var(--schedule-card); font-size: var(--itinerary-detail); }
+.stay-notes article p, .stay-notes li { line-height: 1.65; }
+.stay-note-label, .stay-notes article > p[lang] { color: var(--muted); font-size: var(--itinerary-ui); }
+.stay-notes ul { margin: .7rem 0; padding-left: 1.2rem; }
+.stay-notes li + li { margin-top: .6rem; }
+.stay-breakfast-grid dl { margin-block: .7rem; }
+.stay-breakfast-grid dt { margin-top: .7rem; color: var(--muted); font-size: var(--itinerary-ui); }
+.stay-breakfast-grid dd { margin: .2rem 0 0; overflow-wrap: anywhere; }
+@media(max-width:900px) { .stay-breakfast-grid { grid-template-columns: minmax(0,1fr); } }
+@media(max-width:650px) { .stay-notes-grid { grid-template-columns: minmax(0,1fr); } }

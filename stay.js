@@ -41,7 +41,7 @@ filterForm.addEventListener('reset', () => requestAnimationFrame(filterStays));
 filterStays();
 
 const mapTarget = document.querySelector('#stay-map');
-if (window.L) {
+function buildStayMap() {
   const hotels = [
     ['파크 플라자 왕푸징', [39.91290, 116.41120]],
     ['선월드 호텔 왕푸징', [39.91698, 116.40705]],
@@ -63,6 +63,17 @@ if (window.L) {
     L.marker(coordinates, { title: name }).addTo(map).bindPopup(label);
   });
   map.fitBounds(hotels.map(([, coordinates]) => coordinates), { padding: [45, 45], maxZoom: 16 });
+  return map;
+}
+
+if (window.L) {
+  let map;
+  const sizeObserver = new ResizeObserver(([entry]) => {
+    if (!entry.contentRect.width) return;
+    if (map) map.invalidateSize({ pan: false });
+    else map = buildStayMap();
+  });
+  sizeObserver.observe(mapTarget);
 } else {
   mapTarget.hidden = true;
 }

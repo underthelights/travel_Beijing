@@ -1,0 +1,60 @@
+.food-route-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .9rem; }
+.food-route-tabs button, .food-option-links button {
+  padding: .4rem .72rem;
+  min-height: 38px;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 650;
+}
+.food-route-tabs button[aria-pressed="true"],
+.food-option-links button[aria-pressed="true"] { border-color: var(--accent-dark); background: var(--wash); color: var(--accent-dark); }
+.food-route-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.15fr); gap: 1rem; align-items: start; }
+.food-route-group h3 { font-size: 1.1rem; }
+.food-route-context, .food-route-quiet { color: var(--muted); font-size: .88rem; }
+.food-route-context { margin: .25rem 0 .65rem; }
+.food-route-option {
+  margin-bottom: .5rem;
+  padding: .75rem .85rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+}
+.food-route-option.is-selected { border-inline-start: 3px solid var(--accent-dark); }
+.food-route-option h4 { margin: .1rem 0 0; line-height: 1.3; font-size: 1.1rem; }
+.food-route-badge { font-size: .76rem; color: var(--accent-dark); font-weight: 720; }
+.food-restaurant { font-size: .95rem; font-weight: 720; }
+.food-route-option > p:not(.food-route-badge, .food-restaurant) { color: var(--muted); font-size: .86rem; }
+.food-option-links { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .65rem; margin-top: .42rem; }
+.food-option-links a, .food-popup-title + a { font-size: .81rem; font-weight: 670; }
+.food-route-map-frame {
+  padding: .6rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--surface);
+}
+#food-route-map { height: clamp(300px, 36vw, 440px); border-radius: .4rem; isolation: isolate; }
+#food-map-route { margin: .35rem 0 .15rem; font-weight: 720; font-size: .91rem; }
+.food-route-map-frame small { color: var(--muted); }
+.food-route-quiet { margin-top: .7rem; }
+.food-pin {
+  display: grid;
+  place-items: center;
+  min-height: 24px;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  background: #735e50;
+  color: #fff;
+  box-shadow: 0 2px 6px #0004;
+  font-weight: 720;
+}
+.food-pin.is-active { background: #823b2c; }
+.food-pin-origin { background: #34584e; }
+.food-popup-title { display: block; font-weight: 760; }
+@media (max-width: 760px) {
+  .food-route-layout { grid-template-columns: minmax(0, 1fr); }
+  .food-route-map-frame { order: -1; }
+  #food-route-map { height: 300px; }
+}

@@ -6,119 +6,254 @@
 <meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="2026년 12월 13–17일 베이징 여행 가이드">
 <title>출국 준비 | 베이징 여행</title>
-<script defer src="planner.js?v=20261208-2"></script>
-<link rel="stylesheet" href="style.css?v=20261209-clean-cover">
-<script defer src="beijing-nav.js?v=20261208-1"></script>
+<script defer src="planner.js?v=20261209-prep-drag"></script>
+<link rel="stylesheet" href="style.css?v=20261209-paper">
+<script defer src="beijing-nav.js?v=20261209-photo-nav"></script>
+<link rel="stylesheet" href="field-guide.css?v=20261209-paper">
+<link rel="stylesheet" href="compact-nav.css?v=20261209-photo-nav">
+<link rel="stylesheet" href="prep-board.css?v=20261209-drag">
 </head>
-<body class="beijing-secondary">
+<body class="beijing-secondary magazine-issue review-page prep-page">
 <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
-<header class="site-header">
-  <div class="header-inner">
-    <nav class="site-nav" aria-label="주 메뉴">
-      <a href="index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg><span>홈</span></a><a href="itinerary.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2"/></svg><span>일정</span></a><a href="attractions.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>명소·예약</span></a><a href="prep.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1m-6 9 2 2 4-4"/></svg><span>출국 준비</span></a>
-      <details class="site-more">
-        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>더보기</span></summary>
-        <div class="more-links"><a href="flights.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10l7 3 3 8 8-18ZM10 13l5-5"/></svg><span>항공편</span></a><a href="stay.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7m18 11v-4a3 3 0 0 0-3-3h-6m-9 5h18M7 11V9h5v7H3v-5h4Z"/></svg><span>숙소</span></a><a href="booking.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 10 1.5-3.6A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.4L19 10M3 17h18v-4a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v4Zm2 0v2m14-2v2M7 14h1m8 0h1"/></svg><span>교통·투어</span></a><a href="references.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>베이징 노트</span></a></div>
-      </details>
+<header class="site-header site-header--compact">
+  <div class="compact-nav-layout">
+    <nav class="compact-primary" aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="itinerary.html">일정</a>
+      <a href="attractions.html">명소</a>
+      <a href="food.html">맛집</a>
+      <a href="stay.html">숙소</a>
+      <a href="shopping.html">쇼핑</a>
+      <a href="weather.html">날씨</a>
+      <a href="prep.html" aria-current="page">출국 준비</a>
     </nav>
+    <details class="site-more compact-more">
+      <summary>더보기 <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+      <nav class="compact-more-panel" aria-label="추가 여행 정보">
+      <a href="flights.html">항공편</a>
+
+      <a href="booking.html">교통·투어</a>
+      <a href="guide.html#events">겨울 행사</a>
+      <a href="references.html">참고 자료</a>
+      </nav>
+    </details>
   </div>
 </header>
-<main id="main-content" class="wrap">
-<section class="ready-hero"><div class="cover-copy"><span class="ready-kicker">12월 13일 출국</span><h1>중국 출국 준비</h1><p>12월 8일 자금성 예매, 12월 12일 전날 점검. 결제와 지도 앱까지 날짜순으로 확인하세요.</p>
-<div class="prep-progress"><strong id="prep-count" role="status">0 / 14 완료</strong><progress id="prep-progress" value="0" max="14" aria-label="여행 준비와 도착 체크리스트 완료율"></progress><span>체크 상태는 현재 브라우저에 저장됩니다.</span></div></div></section>
-<nav class="prep-nav" aria-label="준비 항목 바로가기">
-  <a href="#first">지금부터</a><a href="#reservations">12/8–11 예약</a><a href="#departure">12/12 전날 체크</a><a href="#on-arrival">13일 출국·도착</a>
-  <a href="#apps">앱 설정</a><a href="#payment-fees">결제 수수료</a><a href="booking.html#taxi-guide">택시 타는 법</a><a href="#help">긴급 연락처</a>
-</nav>
-<section id="first" class="prep-stage" aria-labelledby="prep-first-title">
-  <h2 id="prep-first-title">지금부터 · 12월 7일까지</h2>
-  <ul class="prep-list">
-    <li id="prep-passports">
-      <label><input type="checkbox" data-check="passport"><span><strong>두 사람 여권과 무비자 조건 확인</strong><span>여권 원본의 영문 이름·만료일을 확인하고 항공권 이름과 대조하세요. 대한민국 일반여권으로 30일 이내 관광 시 2026년 12월 31일까지 무비자 대상입니다. 만료가 임박했거나 여권 종류가 다르면 항공사와 대사관에 먼저 확인하세요.</span></span></label>
-      <a class="prep-source" href="https://kr.china-embassy.gov.cn/kor/lsfw/lszj/202511/t20251106_11748002.htm">주한중국대사관 공지</a>
-    </li>
-    <li id="prep-payments">
-      <label><input type="checkbox" data-check="payment"><span><strong>한국에서 결제 앱 설치·문자 인증·카드 등록</strong><span>알리페이와 위챗에 로그인하고, 본인 명의 해외겸용 카드가 목록에 뜨는지 확인하세요. 트래블로그를 새로 발급한다면 유니온페이(UPI)로 신청하고 카드 수령·앱 등록까지 마치세요. 메이투안은 사용할 경우 한국 번호 인증과 주소 저장까지 시험해 보세요.</span></span></label>
-      <a class="prep-source" href="#apps">앱별 설정 방법</a> · <a href="#payment-fees">카드 선택과 수수료</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="data"><span><strong>로밍·eSIM을 정하고 인증 문자 수신 준비</strong><span>두 휴대폰의 중국 데이터 사용 가능 여부, 활성화 시점, 용량을 확인하세요. 데이터 전용 eSIM을 선택하면 한국 번호의 문자 수신 방법과 요금을 통신사에 확인하세요. 설치 가이드나 QR은 오프라인으로 저장하고, 설치·활성화 순서는 판매처 안내를 따르세요.</span></span></label>
-      <a class="prep-source" href="https://english.beijing.gov.cn/latest/news/202605/t20260507_4639364.html">서우두공항 통신 지원</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="pku"><span><strong>12월 16일 북경대 방문 가능 여부 이메일 문의</strong><span>수요일 평일 방문이 가능한지 학교에 지금 문의하세요. 외국 여권 방문객은 공식 메일로 신청합니다. 회신을 받으면 입장 시각과 준비 서류를 저장하고, 승인 확인이 안 되면 16일 대체 동선을 이용하세요.</span></span></label>
-      <a class="prep-source" href="attractions.html#pku">북경대 규정과 문의 문안</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="documents"><span><strong>항공권·아고다 바우처를 두 휴대폰에 저장</strong><span>OZ333·OZ334 여정, 선월드 호텔 왕푸징 체크인·체크아웃 날짜, 투숙객 이름, 중문 주소와 전화번호를 오프라인으로 보관하세요. 결제 상태와 취소 기한은 아고다 확인 메일이나 바우처에서 확인합니다.</span></span></label>
-      <a class="prep-source" href="flights.html">항공편</a> · <a href="stay.html#confirmed-stay">확정 숙소 주소</a>
-    </li>
-  </ul>
+<main id="main-content" class="wrap magazine-page review-shell">
+<section class="briefing" aria-labelledby="chapter-title">
+  <div class="briefing-copy">
+    <div class="briefing-meta"><span>TL;DR</span><span>12월 13일 출국</span></div>
+    <h1 id="chapter-title">중국 출국 준비</h1>
+    <p class="briefing-summary">지금은 여권·예약과 결제 앱, 12일 밤에는 온라인 체크인과 입국카드, 13일에는 당산에서 인천 T2로 이동하세요.</p>
+  </div>
+  <figure class="briefing-photo"><img src="assets/hutong-chapter.webp" alt="자금성 인근 후퉁의 붉은 문과 처마" decoding="async"></figure>
 </section>
-<section id="reservations" class="prep-stage" aria-labelledby="prep-reservations-title">
-  <h2 id="prep-reservations-title">12월 8–11일 · 예매와 투어 확정</h2>
-  <ul class="prep-list">
-    <li>
-      <label><input type="checkbox" data-check="square"><span><strong>12월 8일부터 · 15일 천안문 광장 예약</strong><span>두 사람의 실명과 여권번호로 위챗에서 <span lang="zh-Hans">天安门广场预约参观</span>을 검색해 개인예약(<span lang="zh-Hans">个人预约</span>)을 선택하세요. 공식 안내 기준 방문 1~7일 전 예약입니다. 15일 방문 시간과 지정 입구를 저장하세요.</span></span></label>
-      <a class="prep-source" href="attractions.html#square-guide">위챗 천안문 예약 따라 하기</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="palace"><span><strong>12월 8일 21:00 한국 시간 · 자금성 오전권 두 장</strong><span>12월 15일분 오픈은 베이징 20:00입니다. 당일 저녁 두 여권과 카드, 공식 예매 화면을 미리 준비하세요. 여권 영문명·번호를 입력하고 예약 확인을 저장하세요. 입장일에는 같은 여권 원본을 가지고 오문(<span lang="zh-Hans">午门</span>)으로 갑니다.</span></span></label>
-      <a class="prep-source" href="attractions.html#palace-guide">자금성 예매 순서</a> · <a href="https://intl.dpm.org.cn/">자금성 공식 예매 열기</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="wall"><span><strong>출발 전 · SUNNYTOUR 바우처와 여권 준비</strong><span>판매처가 12월 14일 출발을 공지했습니다. 두 사람의 개별 예약 상태와 탑승 옵션을 확인하세요. 파트너가 요청하는 여권상 영문명·여권번호·생년월일은 바우처에서 확인한 공식 카카오톡 또는 위챗 1:1 채널로 전달하세요. 당일 여권 원본을 지참합니다.</span></span></label>
-      <a class="prep-source" href="booking.html#sunny-tour">왕징 집결과 바우처 안내</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="temple"><span><strong>12월 16일 천단공원 · 기년전 포함권 확인</strong><span>구매 시 기년전이 포함된 연표(<span lang="zh-Hans">联票</span>)인지 확인하세요. 현장 구매로 정했다면 구매 장소와 입장 마감 시간을 저장하세요.</span></span></label>
-      <a class="prep-source" href="attractions.html#park-guide">천단·경산공원 표 사는 법</a>
-    </li>
-  </ul>
+<section class="prep-board" data-prep-board aria-labelledby="prep-board-title">
+  <header class="prep-board-heading">
+    <div><h2 id="prep-board-title">준비 체크리스트</h2><p>카드를 끌거나 이동 버튼을 눌러 상태를 바꾸세요. 카드 제목을 누르면 옆에 상세가 열립니다.</p></div>
+    <div class="prep-board-progress"><strong id="prep-count" role="status">0 / 18 완료</strong><progress id="prep-progress" value="0" max="18" aria-label="여행 준비 완료율"></progress></div>
+  </header>
+  <div class="prep-board-filters" role="group" aria-label="준비 시점">
+    <button type="button" data-prep-filter="all" aria-pressed="true">전체</button>
+    <button type="button" id="first" data-prep-filter="now" aria-pressed="false">지금</button>
+    <button type="button" id="reservations" data-prep-filter="booking" aria-pressed="false">예약</button>
+    <button type="button" id="departure" data-prep-filter="eve" aria-pressed="false">출국 전날</button>
+    <button type="button" id="on-arrival" data-prep-filter="trip" aria-pressed="false">여행 중</button>
+  </div>
+  <div class="prep-workspace">
+  <div class="prep-board-columns">
+    <section class="prep-board-lane" data-prep-lane="todo" aria-labelledby="prep-todo-title">
+      <h3 id="prep-todo-title">할 일 <span data-prep-lane-count>18</span></h3>
+      <ul class="prep-board-cards">
+      <li class="prep-task" id="prep-passports" data-prep-task="passport" data-prep-phase="now">
+        <div class="prep-task-top"><span class="prep-task-date">지금</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">두 사람 여권과 무비자 조건 확인</button></h4>
+        <template data-prep-task-body><p>여권 원본의 영문 이름·만료일을 확인하고 항공권 이름과 대조하세요. 대한민국 일반여권으로 30일 이내 관광 시 2028년 12월 31일까지 무비자 대상입니다. 만료가 임박했거나 여권 종류가 다르면 항공사와 대사관에 먼저 확인하세요.</p><p class="prep-task-links"><a class="prep-source" href="https://kr.china-embassy.gov.cn/kor/lsfw/lszj/202612/t20261202_12071714.htm">주한중국대사관 공지</a></p></template>
+      </li>
+      <li class="prep-task" id="prep-payments" data-prep-task="payment" data-prep-for="payment-fees" data-prep-phase="now">
+        <div class="prep-task-top"><span class="prep-task-date">지금</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">한국에서 결제 앱 설치·문자 인증·카드 등록</button></h4>
+      </li>
+      <li class="prep-task" data-prep-task="taxi-app" data-prep-for="prep-taxi" data-prep-phase="now">
+        <div class="prep-task-top"><span class="prep-task-date">지금</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">디디 메뉴 열고 중문 목적지 저장</button></h4>
+      </li>
+      <li class="prep-task" data-prep-task="data" data-prep-for="apps" data-prep-phase="now">
+        <div class="prep-task-top"><span class="prep-task-date">지금</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">로밍·eSIM을 정하고 인증 문자 수신 준비</button></h4>
+        <template data-prep-task-body><p>데이터 전용 eSIM이면 한국 번호 문자 수신 방법과 요금을 통신사에 확인하세요. 설치 QR과 설명서는 오프라인으로 저장하고 활성화 시점은 판매처 안내를 따릅니다.</p></template>
+      </li>
+      <li class="prep-task" data-prep-task="pku" data-prep-phase="now">
+        <div class="prep-task-top"><span class="prep-task-date">지금</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">12월 16일 북경대 방문 가능 여부 이메일 문의</button></h4>
+        <template data-prep-task-body><p>수요일 평일 방문이 가능한지 학교에 지금 문의하세요. 외국 여권 방문객은 공식 메일로 신청합니다. 회신을 받으면 입장 시각과 준비 서류를 저장하고, 승인 확인이 안 되면 16일 대체 동선을 이용하세요.</p><p class="prep-task-links"><a class="prep-source" href="attractions.html#pku">북경대 규정과 문의 문안</a></p></template>
+      </li>
+      <li class="prep-task" data-prep-task="documents" data-prep-for="prep-travel" data-prep-phase="now">
+        <div class="prep-task-top"><span class="prep-task-date">지금</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">항공권·아고다 바우처를 두 휴대폰에 저장</button></h4>
+        <template data-prep-task-body><p>두 휴대폰에 항공권과 아고다 바우처, 숙소 중문 주소와 연락처를 저장하세요. 결제 상태와 취소 기한은 아고다 확인 메일이나 바우처에서 확인합니다.</p></template>
+      </li>
+      <li class="prep-task" data-prep-task="square" data-prep-phase="booking">
+        <div class="prep-task-top"><span class="prep-task-date">12월 14일까지</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">천안문 광장 예약 확인</button></h4>
+        <template data-prep-task-body><p>두 사람의 실명과 여권번호로 위챗에서 <span class="trip-phrase"><span class="phrase-names">천안문 광장 관람 예약 <span lang="en">Tiananmen Square Visit Reservation</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">天安门广场预约参观</span>) <button class="phrase-copy" type="button" aria-label="천안문 광장 관람 예약 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>을 검색해 개인예약(<span class="trip-phrase"><span class="phrase-names">개인 예약 <span lang="en">Individual Reservation</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">个人预约</span>) <button class="phrase-copy" type="button" aria-label="개인 예약 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>)을 선택하세요. 공식 안내 기준 방문 1~7일 전 예약입니다. 15일 방문 시간과 지정 입구를 저장하세요.</p><p class="prep-task-links"><a class="prep-source" href="attractions.html#square-guide">위챗 천안문 예약 따라 하기</a></p></template>
+      </li>
+      <li class="prep-task" data-prep-task="palace" data-prep-phase="booking">
+        <div class="prep-task-top"><span class="prep-task-date">출국 전 주문 확인</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">자금성 오전권·보물관 확인</button></h4>
+        <template data-prep-task-body><p>12월 15일 오전권 두 장에 보물관이 포함됐는지 공식 <strong>View order</strong>에서 확인하고, 주문을 오프라인으로 저장하세요. 현지 12:00까지 오문에서 검표합니다. 두 사람 모두 예약에 사용한 여권 원본을 챙기세요.</p><p class="prep-task-links"><a href="attractions.html#palace-reservation-result">주문 확인 방법</a> · <a href="https://intl.dpm.org.cn/">고궁박물원</a></p></template>
+      </li>
+      <li class="prep-task" data-prep-task="wall" data-prep-phase="booking">
+        <div class="prep-task-top"><span class="prep-task-date">12월 14일 08:30 출발</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">왕징 집결·왕복 케이블카 확인</button></h4>
+        <template data-prep-task-body><p>판매처가 12월 14일 출발을 공지했습니다. 두 사람의 개별 예약 상태와 탑승 옵션을 확인하세요. 파트너가 요청하는 여권상 영문명·여권번호·생년월일은 바우처에서 확인한 공식 카카오톡 또는 위챗 1:1 채널로 전달하세요. 당일 여권 원본을 지참합니다.</p><p class="prep-task-links"><a class="prep-source" href="booking.html#sunny-tour">왕징 집결과 바우처 안내</a></p></template>
+      </li>
+      <li class="prep-task" data-prep-task="temple" data-prep-phase="booking">
+        <div class="prep-task-top"><span class="prep-task-date">12월 16일 관람</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">천단공원 통합권 확인</button></h4>
+        <template data-prep-task-body><p>구매 시 기년전이 포함된 연표(<span class="trip-phrase"><span class="phrase-names">통합권 <span lang="en">Combined Ticket</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">联票</span>) <button class="phrase-copy" type="button" aria-label="통합권 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>)인지 확인하세요. 현장 구매로 정했다면 구매 장소와 입장 마감 시간을 저장하세요.</p><p class="prep-task-links"><a class="prep-source" href="attractions.html#park-guide">천단·경산공원 표 사는 법</a></p></template>
+      </li>
+      <li class="prep-task" data-prep-task="check-in" data-prep-for="prep-travel" data-prep-phase="eve">
+        <div class="prep-task-top"><span class="prep-task-date">12월 12일</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">OZ333 온라인 체크인과 인천 T2 재확인</button></h4>
+        <template data-prep-task-body><p>12일 저녁 아시아나 온라인 체크인을 시도하고 두 사람의 좌석과 터미널, 수하물 위탁 여부를 확인하세요. 아시아나 국제선의 일반 체크인 가능 시점은 출발 48시간 전부터입니다.</p></template>
+      </li>
+      <li class="prep-task" data-prep-task="arrival" data-prep-for="arrival-guide" data-prep-phase="eve">
+        <div class="prep-task-top"><span class="prep-task-date">12월 12일</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">두 사람 중국 입국카드 작성</button></h4>
+      </li>
+      <li class="prep-task" data-prep-task="downloads" data-prep-for="apps" data-prep-phase="eve">
+        <div class="prep-task-top"><span class="prep-task-date">12월 12일</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">최종 화면 테스트와 예약·주소 저장</button></h4>
+        <template data-prep-task-body><p>인터넷을 끈 상태에서도 투어 바우처, 자금성·광장 예약, 호텔 주소와 입국카드 저장 화면이 열리는지 확인하세요. 트래블로그를 쓴다면 위안 잔액도 확인합니다.</p></template>
+      </li>
+      <li class="prep-task" data-prep-task="carry" data-prep-phase="eve">
+        <div class="prep-task-top"><span class="prep-task-date">12월 12일</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">기내 가방과 겨울 짐 마무리</button></h4>
+        <template data-prep-task-body><p>두 사람 여권 원본, 실물 카드, 소액 위안화, 충전기와 케이블을 바로 꺼낼 수 있게 넣으세요. 보조배터리는 항공사 용량·개수·리콜 기준을 확인하고 단자를 절연해 기내 휴대하세요. 무톈위용 방풍 겉옷, 장갑과 미끄럼에 강한 신발도 챙기세요.</p><p class="prep-task-links"><a class="prep-source" href="https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202604100002528761">아시아나 보조배터리 기준</a> · <a href="https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202610120002530837">리콜 확인</a></p></template>
+      </li>
+      <li class="prep-task" data-prep-task="outbound-route" data-prep-for="prep-travel" data-prep-phase="eve">
+        <div class="prep-task-top"><span class="prep-task-date">12월 12일</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">당산에서 인천 T2 가는 방법 확정</button></h4>
+      </li>
+      <li class="prep-task" data-prep-task="hotel" data-prep-for="prep-arrival-flow" data-prep-phase="trip">
+        <div class="prep-task-top"><span class="prep-task-date">12월 13일</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">13일 서우두 T2 도착 → 선월드 체크인</button></h4>
+      </li>
+      <li class="prep-task" data-prep-task="return-check-in" data-prep-for="prep-travel" data-prep-phase="trip">
+        <div class="prep-task-top"><span class="prep-task-date">12월 16일 밤</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">OZ334 체크인하고 호텔 출발 준비</button></h4>
+        <template data-prep-task-body><p>16일 밤 OZ334 탑승권과 터미널을 확인하세요. 세금 환급이나 맡긴 짐을 찾는 데 필요한 시간도 17일 호텔 출발에 반영합니다.</p></template>
+      </li>
+      <li class="prep-task" data-prep-task="return-route" data-prep-for="prep-taxi" data-prep-phase="trip">
+        <div class="prep-task-top"><span class="prep-task-date">12월 17일</span><span class="prep-task-grip" title="카드를 끌어 옮기기" aria-hidden="true"></span></div>
+        <h4><button type="button" data-prep-open aria-controls="prep-inspector" aria-pressed="false">11:15 호텔에서 서우두 T2로 이동</button></h4>
+        <template data-prep-task-body><p>17일 11:15 호텔 로비에서 출발하고, 12:35까지 서우두 T2에 도착하는 것이 목표입니다. 공항 T2 국제선 출발층을 목적지로 지정하세요.</p></template>
+      </li>
+      </ul>
+      <p class="prep-board-empty" hidden>이 상태의 항목이 없습니다.</p>
+    </section>
+    <section class="prep-board-lane" data-prep-lane="doing" aria-labelledby="prep-doing-title">
+      <h3 id="prep-doing-title">진행 중 <span data-prep-lane-count>0</span></h3>
+      <ul class="prep-board-cards"></ul>
+      <p class="prep-board-empty">진행 중인 항목이 여기에 표시됩니다.</p>
+    </section>
+    <section class="prep-board-lane" data-prep-lane="done" aria-labelledby="prep-done-title">
+      <h3 id="prep-done-title">완료 <span data-prep-lane-count>0</span></h3>
+      <ul class="prep-board-cards"></ul>
+      <p class="prep-board-empty">완료한 항목이 여기에 표시됩니다.</p>
+    </section>
+  </div>
+  <aside class="prep-inspector" id="prep-inspector" aria-labelledby="prep-inspector-title">
+    <nav class="prep-inspector-nav" aria-label="이동·결제 안내">
+      <a href="#prep-arrival-flow">13일 도착</a><a href="#prep-travel">항공편</a><a href="#prep-taxi">택시</a><a href="#payment-fees">결제</a>
+    </nav>
+    <h3 id="prep-inspector-title" aria-live="polite">13일 공항 도착</h3>
+    <div class="prep-inspector-body" tabindex="0" role="region" aria-labelledby="prep-inspector-title">
+      <div class="prep-task-copy" hidden></div>
+<section id="prep-arrival-flow" data-prep-guide="13일 공항 도착" aria-label="13일 공항 도착 교통" hidden>
+  <p class="prep-inspector-lead"><strong>15:20 도착 예정</strong> · OZ333 · 베이징 서우두공항 T2</p>
+  <div class="prep-arrival-address">
+    <p>기사에게 보여줄 호텔 주소</p>
+    <span class="trip-phrase"><span class="phrase-names">선월드 호텔 왕푸징 · 덩스커우 대가 88번지 <span lang="en">Sunworld Hotel Wangfujing, 88 Dengshikou Street, Dongcheng, Beijing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府井天伦松鹤大饭店，北京市东城区灯市口大街88号</span>) <button class="phrase-copy" type="button" aria-label="선월드 호텔 왕푸징 · 덩스커우 대가 88번지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>
+  </div>
+  <div class="prep-arrival-tabs" role="tablist" aria-label="서우두공항 T2에서 호텔까지">
+    <button type="button" id="prep-arrival-tab-taxi" role="tab" aria-selected="true" aria-controls="prep-arrival-taxi">일반 택시</button>
+    <button type="button" id="prep-arrival-tab-didi" role="tab" aria-selected="false" aria-controls="prep-arrival-didi" tabindex="-1">디디</button>
+  </div>
+  <div id="prep-arrival-taxi" class="prep-arrival-panel" role="tabpanel" aria-labelledby="prep-arrival-tab-taxi" tabindex="0">
+    <ol class="prep-arrival-steps">
+      <li><h4>승차장</h4><p>짐을 찾고 세관을 지나 <strong>T2 도착층 1층 5~9번 문 밖 가운데 차로</strong>의 공식 택시 줄로 갑니다.</p></li>
+      <li><h4>탑승</h4><p>현장 줄에서 차례대로 타고 위에 있는 호텔 중문 주소를 기사에게 보여주세요.</p></li>
+      <li><h4>요금 결제</h4><p>도착 후 미터기 금액을 확인합니다. 기사가 QR을 보여주면 알리페이 <strong>Scan(스캔)</strong>을 눌러 읽고, 위안 금액과 수취인을 확인한 뒤 승인하세요. QR 결제가 안 되면 위안 현금으로 결제하세요.</p></li>
+    </ol>
+    <p class="prep-guide-links"><a href="https://www.bcia.com.cn/wljc.html">공항 공식 일반 택시 안내</a></p>
+  </div>
+  <div id="prep-arrival-didi" class="prep-arrival-panel" role="tabpanel" aria-labelledby="prep-arrival-tab-didi" tabindex="0" hidden>
+    <ol class="prep-arrival-steps">
+      <li><h4>승차장</h4><p>T2 도착층에서 <span lang="zh-Hans">网约车</span>(앱 호출 차량) 표지를 따라 <strong>2번 주차장 1층 남동쪽</strong> 지정 승차장으로 갑니다.</p></li>
+      <li><h4>앱에서 호출</h4><p>알리페이 <strong>이동(Transport) → 택시(Taxi)</strong>를 누릅니다. 승차 핀을 지정 구역에 맞추고 위 호텔 중문 주소를 목적지에 붙여넣습니다. 예상 요금을 보고 호출한 뒤 차량 번호판을 대조하세요.</p></li>
+      <li><h4>앱에서 결제</h4><p>도착 후 디디 <strong>주문 내역</strong>에서 결제 상태를 봅니다. 미결제인 경우 주문의 <strong>결제</strong> 버튼을 눌러 최종 위안 금액과 등록 카드를 확인한 뒤 승인하세요.</p></li>
+    </ol>
+    <p class="prep-guide-links"><a href="https://zdzqgw.beijing.gov.cn/zqfw/bjsdgjjc/bjsdgjjcjb/202410/t20241012_3917840.html">T2 디디 승차장</a> · <a href="https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html">베이징시 호출·결제 안내</a></p>
+  </div>
 </section>
-<section id="departure" class="prep-stage" aria-labelledby="prep-departure-title">
-  <h2 id="prep-departure-title">12월 12일 토요일 · 전날 밤에 끝내기</h2>
-  <ul class="prep-list">
-    <li>
-      <label><input type="checkbox" data-check="check-in"><span><strong>OZ333 온라인 체크인과 인천 T2 재확인</strong><span>아시아나 국제선 일반 기준 출발 48시간 전부터 체크인할 수 있어, 이번 편은 12일에 시도할 수 있습니다. 두 사람 좌석·터미널·수하물 위탁을 확인하고 탑승권이 발급되면 저장하세요. 모바일 탑승권이 발급되지 않으면 공항 카운터에서 수속하세요.</span></span></label>
-      <a class="prep-source" href="https://flyasiana.com/C/KR/KO/contents/online-check-in">아시아나 온라인 체크인</a> · <a href="flights.html">항공편과 터미널</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="arrival"><span><strong>두 사람 중국 입국카드 작성</strong><span>중국 이민관리국 공식 페이지에서 각각 무료로 작성하세요. 여권, 12월 13일 도착편 OZ333, 선월드 왕푸징의 주소와 연락처를 준비하고 제출 완료 화면을 각자 저장합니다. 사전 입력이 어려우면 도착 후 현장 단말기나 종이 입국카드를 이용할 수 있습니다.</span></span></label>
-      <a class="prep-source" href="#arrival-guide">입국카드 한국어 작성 도움</a> · <a href="https://s.nia.gov.cn/ArrivalCardFillingPC/">공식 작성 화면 열기</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="downloads"><span><strong>최종 화면 테스트와 예약·주소 저장</strong><span>알리페이와 위챗 카드 목록, 고덕지도 저장 장소, 디디 메뉴를 다시 열어 보세요. 두 휴대폰에 투어 바우처·자금성/광장 예약 화면·호텔 중문 주소와 공항 승차장을 저장한 뒤, 인터넷 연결을 끄고도 캡처나 PDF가 열리는지 확인하세요. 트래블로그를 쓴다면 위안 잔액도 확인합니다.</span></span></label>
-      <a class="prep-source" href="#apps">앱별 확인법</a> · <a href="booking.html#taxi-airport">공항 택시와 호텔 주소</a>
-    </li>
-    <li>
-      <label><input type="checkbox" data-check="carry"><span><strong>기내 가방과 겨울 짐 마무리</strong><span>두 사람 여권 원본, 실물 카드, 소액 위안화, 충전기와 케이블을 바로 꺼낼 수 있게 넣으세요. 보조배터리는 항공사 용량·개수·리콜 기준을 확인하고 단자를 절연해 기내 휴대하세요. 무톈위용 방풍 겉옷, 장갑과 미끄럼에 강한 신발도 챙기세요.</span></span></label>
-      <a class="prep-source" href="https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202604100002528761">아시아나 보조배터리 기준</a> · <a href="https://flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202610120002530837">리콜 확인</a>
-    </li>
-  </ul>
-</section>
-<section class="prep-stage guide-reservation" id="arrival-guide" aria-labelledby="arrival-guide-title">
+<section class="prep-stage" id="prep-travel" data-prep-guide="항공편·공항 이동" hidden aria-labelledby="prep-travel-title">
+      <h3 id="prep-travel-title">두 사람의 왕복 항공편</h3>
+      <p>항공편 시간은 각 공항의 현지 시각입니다. 베이징은 한국보다 한 시간 느립니다. 공항 도착 목표는 이번 여행 계획입니다.</p>
+      <div class="prep-flight-grid">
+        <article class="panel">
+          <h4>12월 13일 일요일 · OZ333</h4>
+          <p class="prep-flight-time"><strong>14:00</strong> 인천 ICN T2 <span aria-hidden="true">→</span> <strong>15:20</strong> 서우두 PEK T2</p>
+          <ol><li><strong>09:00 당산 출발 목표.</strong> 당산에서 9호선 급행으로 김포공항역까지 간 뒤 공항철도 일반열차로 인천공항 제2터미널까지 갑니다.</li><li><strong>11:00 인천 T2 도착 목표.</strong> 위탁 짐, 보안검색, 탑승구 이동 시간을 확보합니다. 모바일 탑승권이 발급되지 않으면 카운터에서 수속하세요.</li><li><strong>서우두 입국 후.</strong> 짐을 찾고 T2 공식 택시 줄에서 선월드 왕푸징으로 갑니다.</li></ol>
+          <a href="itinerary.html?day=13#day-13-airport-outbound">당산부터 도착일까지 시간표</a>
+        </article>
+        <article class="panel">
+          <h4>12월 17일 목요일 · OZ334</h4>
+          <p class="prep-flight-time"><strong>15:35</strong> 서우두 PEK T2 <span aria-hidden="true">→</span> <strong>18:35</strong> 인천 ICN T2</p>
+          <ol><li><strong>11:15 호텔 출발 목표.</strong> 프런트에서 맡긴 짐을 찾고 로비에서 차량을 탑니다.</li><li><strong>12:35 서우두 T2 도착 목표.</strong> 카운터는 전자항공권과 공항 전광판을 확인하고 위탁 짐을 부칩니다.</li><li><strong>인천 입국 후.</strong> 짐을 찾고 공항철도나 택시 승차장으로 이동합니다.</li></ol>
+          <a href="itinerary.html?day=17#day-17-stop-4">호텔부터 귀국일까지 시간표</a>
+        </article>
+      </div>
+      <p class="prep-guide-links"><a href="https://flyasiana.com/C/KR/KO/contents/online-check-in">아시아나 온라인 체크인</a> · <a href="https://flyasiana.com/C/KR/KO/travel/airport?airportCd=PEK">아시아나 서우두공항 안내</a> · <a href="flights.html#terminals">터미널·수속 정보</a></p>
+    </section>
+<section class="prep-stage" id="prep-taxi" data-prep-guide="택시·디디" hidden aria-labelledby="prep-taxi-title">
+      <h3 id="prep-taxi-title">짐이 있을 때는 공항 공식 택시, 시내는 알리페이 디디</h3>
+      <div class="prep-flight-grid">
+        <article class="panel">
+          <h4>알리페이에서 호출</h4>
+          <ol><li>출국 전에 해외겸용 카드를 연결하고, <strong>이동(Transport) → 택시(Taxi)</strong> 또는 디디(DiDi · 滴滴出行)를 엽니다.</li><li>현재 위치 핀을 실제 승차 지점에 맞추고 중국어 목적지를 붙여넣습니다. 일반 호출차(Express · 快车) 등의 예상 요금과 대기 시간을 비교하세요.</li><li>앱에 나온 번호판과 차량을 확인하고 탑승합니다. 도착하면 앱 주문 내역에서 결제 여부를 확인하세요. 미결제면 앱의 결제 버튼으로 마칩니다.</li></ol>
+          <p>알리페이에서 호출이 안 되면 위챗의 <strong>나 → 서비스 → 이동·차량 호출</strong>이나 DiDi China 앱을 이용하세요. 택시나 호텔 프런트에 요청하는 방법도 있습니다.</p>
+          <div class="prep-guide-links"><a href="https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635102.html">베이징시 앱별 호출법</a> · <a href="https://apps.apple.com/kr/app/didi-china-ride-hailing/id554499054">DiDi China 앱</a></div>
+        </article>
+        <article class="panel">
+          <h4>13일 도착 · 서우두 T2에서 선월드로</h4>
+          <p><strong>일반 택시.</strong> 도착층 1층 5~9번 문 밖 가운데 차로의 공식 줄로 가세요. <span class="trip-phrase"><span class="phrase-names">선월드 호텔 왕푸징 · 덩스커우 대가 88번지 <span lang="en">Sunworld Hotel Wangfujing, 88 Dengshikou Street, Dongcheng, Beijing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府井天伦松鹤大饭店，北京市东城区灯市口大街88号</span>) <button class="phrase-copy" type="button" aria-label="선월드 호텔 왕푸징 · 덩스커우 대가 88번지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>를 보여주고 도착 후 미터기 금액을 확인합니다. 기사 QR이 결제되면 앱을 쓰고, 안 되면 소액 위안 현금으로 결제하세요.</p>
+          <p><strong>디디.</strong> 앱 호출 차량(网约车)은 2번 주차장 1층 남동쪽 지정 승차장입니다. 표지와 앱에 표시된 실제 승차 위치를 따르세요.</p>
+          <div class="prep-guide-links"><a href="https://www.bcia.com.cn/czc.html">공항 공식 일반 택시 안내</a> · <a href="https://www.bcia.com.cn/wljc.html">공항 앱 호출 승차장</a> · <a href="stay.html#confirmed-stay">호텔 중문 주소 복사</a></div>
+        </article>
+      </div>
+      <h4>날짜별 목적지</h4>
+      <dl class="prep-ride-days">
+        <div><dt>14일 · 07:25</dt><dd>호텔 로비에서 <span class="trip-phrase"><span class="phrase-names">왕징항여빌딩 <span lang="en">Wangjing Ganglv Mansion</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">望京港旅大厦</span>) <button class="phrase-copy" type="button" aria-label="왕징항여빌딩 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>으로. 08:15 지하 1층 SUNNY COFFEE 도착 목표, 08:30 투어 출발입니다.</dd></div>
+        <div><dt>15일 · 천안문</dt><dd>호텔에 보안검색 입구에서 가까운 하차 지점을 물어보세요. 검색대 이후 오문까지 걷는 구간은 남습니다.</dd></div>
+        <div><dt>16일 · 천단·첸먼</dt><dd>지하철 환승이 부담되면 천단 동문 인근에서 첸먼으로 차량을 부르고, 귀환할 때도 큰길의 지정 승차 지점을 이용하세요.</dd></div>
+        <div><dt>17일 · 11:15</dt><dd>호텔 로비에서 <span class="trip-phrase"><span class="phrase-names">베이징 서우두공항 제2터미널 <span lang="en">Beijing Capital International Airport Terminal 2</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京首都国际机场2号航站楼</span>) <button class="phrase-copy" type="button" aria-label="베이징 서우두공항 제2터미널 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span> 출발층로. 기사에게 공항 T2 출발층을 보여주세요.</dd></div>
+      </dl>
+      <p class="prep-guide-links"><a href="booking.html#taxi-hotel">왕징·공항 목적지 복사</a> · <a href="booking.html#travel-times">이동 구간별 거리·시간</a> · <a href="booking.html#light-luggage">짐 보관과 이동 지원</a></p>
+    </section>
+<section class="prep-stage guide-reservation" id="arrival-guide" data-prep-guide="중국 입국카드" hidden aria-labelledby="arrival-guide-title">
   <h2 id="arrival-guide-title">중국 입국카드 작성에 필요한 정보</h2>
   <p class="guide-meta">12월 12일 전날 작성 · 두 사람 각각 제출 · 무료</p>
   <ol>
     <li>중국 이민관리국 공식 작성 화면을 열고 여행자 한 명씩 여권 원본의 영문 이름과 여권번호를 입력하세요.</li>
     <li>입국 목적은 관광을 선택하세요. 도착 날짜는 12월 13일, 도착 항공편은 <strong>OZ333</strong>, 도착 공항은 베이징 서우두(PEK)입니다.</li>
-    <li>중국 체류 숙소는 <strong>Sunworld Hotel Wangfujing</strong>입니다. 중문으로 입력하는 경우 <span lang="zh-Hans">北京市东城区灯市口大街88号</span>를 사용하고 전화번호는 아고다 바우처에서 확인하세요.</li>
+    <li>중국 체류 숙소는 <strong>Sunworld Hotel Wangfujing</strong>입니다. 중문으로 입력하는 경우 <span class="trip-phrase"><span class="phrase-names">베이징 둥청구 덩스커우 대가 88번지 <span lang="en">88 Dengshikou Street, Dongcheng, Beijing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京市东城区灯市口大街88号</span>) <button class="phrase-copy" type="button" aria-label="베이징 둥청구 덩스커우 대가 88번지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>를 사용하고 전화번호는 아고다 바우처에서 확인하세요.</li>
     <li>두 사람 제출 결과를 각각 저장하세요. 사전 제출이 어려우면 서우두 도착 후 현장 단말기 또는 종이 입국카드를 이용하세요.</li>
   </ol>
   <div class="app-links guide-sources"><a href="https://s.nia.gov.cn/ArrivalCardFillingPC/">공식 입국카드 작성 화면</a><a href="https://en.nia.gov.cn/n147418/n147463/c191530/content.html">중국 이민관리국 안내 원문(영문)</a></div>
 </section>
-<section id="on-arrival" class="prep-stage" aria-labelledby="prep-arrival-title">
-  <h2 id="prep-arrival-title">12월 13일 일요일 · 출국과 도착</h2>
-  <p>한국 시간 11:00 인천공항 T2 도착 목표 · OZ333 14:00 출발 · 베이징 현지 시간 15:20 서우두 도착</p>
-  <ul class="prep-list">
-    <li>
-      <label><input type="checkbox" data-check="hotel"><span><strong>서우두에서 선월드로 이동하고 체크인</strong><span>공항에서 데이터가 연결되는지 확인하고, 중문 호텔 주소를 보여줘 택시를 타세요. 호텔에서 두 사람의 여권을 제시하면 호텔이 숙박 등록을 처리합니다. 체크인 후 결제 앱을 처음 쓸 때는 소액 결제의 카드와 위안 금액을 확인하세요.</span></span></label>
-      <a class="prep-source" href="booking.html#taxi-airport">일반 택시·디디 승차장</a> · <a href="day-13.html">도착일 시간표</a>
-    </li>
-  </ul>
-</section>
-<section class="prep-stage" id="apps" aria-labelledby="app-tips-title">
+<section class="prep-stage" id="apps" data-prep-guide="현지 앱 설치" hidden aria-labelledby="app-tips-title">
 <h2 id="app-tips-title">현지 앱 설치와 설정</h2>
 <p>알리페이·위챗·고덕지도부터 준비하세요. 메이투안은 배달이나 식당 예약을 쓸 때 설치하고, 디디는 알리페이에서 먼저 열어 보세요.</p>
 <div class="research-grid app-grid">
@@ -127,55 +262,64 @@
   <h3>고덕지도 · AMap Global</h3>
   <p>아래 중문 이름을 검색해 장소 상세 화면에서 즐겨찾기에 넣으세요. 지하철 경로를 검색하면 마지막 도보 구간과 출구 번호를 확인할 수 있습니다. 인터넷이 끊길 때를 대비해 역 출구와 마지막 도보 경로도 캡처하세요.</p>
   <ul>
-    <li>선월드 호텔 왕푸징 · <span lang="zh-Hans">北京王府井天伦松鹤大饭店</span></li>
-    <li>자금성 입장 · <span lang="zh-Hans">故宫博物院午门</span></li>
-    <li>왕징 투어 집결 후보 · <span lang="zh-Hans">望京港旅大厦</span></li>
-    <li>서우두공항 T2 · <span lang="zh-Hans">北京首都国际机场2号航站楼</span></li>
+    <li>선월드 호텔 왕푸징 · <span class="trip-phrase"><span class="phrase-names">선월드 호텔 왕푸징 <span lang="en">Sunworld Hotel Wangfujing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府井天伦松鹤大饭店</span>) <button class="phrase-copy" type="button" aria-label="선월드 호텔 왕푸징 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></li>
+    <li>자금성 입장 · <span class="trip-phrase"><span class="phrase-names">자금성 오문 <span lang="en">Palace Museum Meridian Gate</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">故宫博物院午门</span>) <button class="phrase-copy" type="button" aria-label="자금성 오문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></li>
+    <li>왕징 투어 집결 후보 · <span class="trip-phrase"><span class="phrase-names">왕징항여빌딩 <span lang="en">Wangjing Ganglv Mansion</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">望京港旅大厦</span>) <button class="phrase-copy" type="button" aria-label="왕징항여빌딩 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></li>
+    <li>서우두공항 T2 · <span class="trip-phrase"><span class="phrase-names">베이징 서우두공항 제2터미널 <span lang="en">Beijing Capital International Airport Terminal 2</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京首都国际机场2号航站楼</span>) <button class="phrase-copy" type="button" aria-label="베이징 서우두공항 제2터미널 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></li>
   </ul>
-  <p>주변 식당을 찾을 때는 영업시간과 최근 후기를 같이 보세요. 앱에 표시되는 택시 호출과 관광지 티켓도 비교할 수 있습니다. 날씨는 만리장성 출발 전 확인하고, 공유 보조배터리를 찾을 때는 <span lang="zh-Hans">共享充电宝</span>로 검색하세요.</p>
+  <p>주변 식당을 찾을 때는 영업시간과 최근 후기를 같이 보세요. 앱에 표시되는 택시 호출과 관광지 티켓도 비교할 수 있습니다. 날씨는 만리장성 출발 전 확인하고, 공유 보조배터리를 찾을 때는 <span class="trip-phrase"><span class="phrase-names">보조배터리 대여 <span lang="en">Power Bank Rental</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">共享充电宝</span>) <button class="phrase-copy" type="button" aria-label="보조배터리 대여 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>로 검색하세요.</p>
   <div class="app-links"><a href="https://apps.apple.com/kr/app/amap-global/id461703208">iPhone</a><a href="https://play.google.com/store/apps/details?id=com.autonavi.minimap">Android</a><a href="https://english.beijing.gov.cn/specials/beijingservice/pek/map/">베이징시 지도 안내</a></div>
 </article>
 <article class="panel">
   <p class="kicker">주 결제 · 디디 호출</p>
   <h3>알리페이 · Alipay</h3>
   <p><strong>한국에서</strong> 한국 번호(+82)로 SMS 인증을 마치고 <strong>Me → Bank Cards → Add bank cards</strong>에서 해외겸용 카드를 등록하세요. 본인 확인을 요청하면 안내에 따라 여권 인증을 완료합니다. 카드 목록에서 끝자리와 결제 화면이 열리는지 확인하세요.</p>
-  <p><strong>현지에서</strong> 가게 QR은 <strong>Scan</strong>으로 읽고, 직원이 스캔하면 <strong>Pay/Receive</strong>에서 내 코드를 보여주세요. 승인 전에 카드·위안 금액·수수료를 확인하세요. 앱에서 디디(<span lang="zh-Hans">滴滴出行</span>)도 열 수 있습니다.</p>
+  <p><strong>현지에서</strong> 가게 QR은 <strong>Scan</strong>으로 읽고, 직원이 스캔하면 <strong>Pay/Receive</strong>에서 내 코드를 보여주세요. 승인 전에 카드·위안 금액·수수료를 확인하세요. 앱에서 디디(<span class="trip-phrase"><span class="phrase-names">디디 <span lang="en">DiDi</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">滴滴出行</span>) <button class="phrase-copy" type="button" aria-label="디디 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>)도 열 수 있습니다.</p>
   <div class="app-links"><a href="https://apps.apple.com/kr/app/alipay-simplify-your-life/id333206289">iPhone</a><a href="https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone">Android</a><a href="https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/paymentservices/202408/t20240830_3785647.html">베이징시 QR 결제 안내</a><a href="#payment-fees">카드별 수수료 비교</a></div>
 </article>
 <article class="panel">
   <p class="kicker">예비 결제 · 연락 · 미니프로그램</p>
   <h3>위챗 · WeChat</h3>
   <p><strong>한국에서</strong> 전화번호 인증과 로그인을 먼저 마치세요. 결제는 <strong>Me → WeChat Pay 또는 Services → Wallet → Cards → Add a Card</strong>에서 등록합니다. 카드가 목록에서 보이는지 확인하세요.</p>
-  <p><strong>현지에서</strong> 투어사와 기사 연락, 식당 예약·대기 순번 확인, 예비 QR 결제에 이용하세요. 15일 천안문 광장은 미니프로그램 검색창에 <span lang="zh-Hans">天安门广场预约参观</span>을 입력하세요. 예약은 한국에서 미리 해두면 됩니다.</p>
+  <p><strong>현지에서</strong> 투어사와 기사 연락, 식당 예약·대기 순번 확인, 예비 QR 결제에 이용하세요. 15일 천안문 광장은 미니프로그램 검색창에 <span class="trip-phrase"><span class="phrase-names">천안문 광장 관람 예약 <span lang="en">Tiananmen Square Visit Reservation</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">天安门广场预约参观</span>) <button class="phrase-copy" type="button" aria-label="천안문 광장 관람 예약 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>을 입력하세요. 예약은 한국에서 미리 해두면 됩니다.</p>
   <div class="app-links"><a href="https://apps.apple.com/kr/app/wechat/id414478124">iPhone</a><a href="https://play.google.com/store/apps/details?id=com.tencent.mm">Android</a><a href="https://english.beijing.gov.cn/specials/aguidetoworkingandlivinginchinaasbusinessexpatriates2024/dailylifeservices/202404/t20240424_3635122.html">해외 번호·카드 등록 안내</a></div>
 </article>
 <article class="panel">
   <p class="kicker">식당 검색 · 예약 · 배달</p>
-  <h3>메이투안 · <span lang="zh-Hans">美团</span></h3>
-  <p>호텔 근처 식당의 후기와 영업시간을 보고, 지원하는 매장은 식당 예약이나 배달을 이용할 수 있습니다. 마사지·족욕은 <span lang="zh-Hans">按摩</span>나 <span lang="zh-Hans">足疗</span>로 검색하고 예약 조건을 확인하세요.</p>
-  <p><strong>한국에서</strong> 전화번호 국가 선택에서 +82를 고를 수 있는지 확인하고 SMS 인증을 시도하세요. 로그인되면 <span lang="zh-Hans">收货地址</span>(배송 주소)에서 선월드 왕푸징을 저장하세요. 주문 단계에서 쓸 수 있는 결제수단은 앱 화면에서 확인하세요.</p>
-  <p>배달은 <span lang="zh-Hans">外卖</span> 메뉴에서 시작합니다. 알리페이·위챗페이 중 주문 화면에 표시되는 결제 수단을 고르세요. 로그인이 막히면 체크인 때 프런트에 주문 도움을 요청하거나 왕푸징에서 포장해 오세요.</p>
+  <h3>메이투안 · <span class="trip-phrase"><span class="phrase-names">메이투안 <span lang="en">Meituan</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">美团</span>) <button class="phrase-copy" type="button" aria-label="메이투안 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></h3>
+  <p>호텔 근처 식당의 후기와 영업시간을 보고, 지원하는 매장은 식당 예약이나 배달을 이용할 수 있습니다. 마사지·족욕은 <span class="trip-phrase"><span class="phrase-names">마사지 <span lang="en">Massage</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">按摩</span>) <button class="phrase-copy" type="button" aria-label="마사지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>나 <span class="trip-phrase"><span class="phrase-names">발 마사지 <span lang="en">Foot Massage</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">足疗</span>) <button class="phrase-copy" type="button" aria-label="발 마사지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>로 검색하고 예약 조건을 확인하세요.</p>
+  <p><strong>한국에서</strong> 전화번호 국가 선택에서 +82를 고를 수 있는지 확인하고 SMS 인증을 시도하세요. 로그인되면 <span class="trip-phrase"><span class="phrase-names">받는 주소 <span lang="en">Delivery Address</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">收货地址</span>) <button class="phrase-copy" type="button" aria-label="받는 주소 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>(배송 주소)에서 선월드 왕푸징을 저장하세요. 주문 단계에서 쓸 수 있는 결제수단은 앱 화면에서 확인하세요.</p>
+  <p>배달은 <span class="trip-phrase"><span class="phrase-names">음식 배달 <span lang="en">Food Delivery</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">外卖</span>) <button class="phrase-copy" type="button" aria-label="음식 배달 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span> 메뉴에서 시작합니다. 알리페이·위챗페이 중 주문 화면에 표시되는 결제 수단을 고르세요. 로그인이 막히면 체크인 때 프런트에 주문 도움을 요청하거나 왕푸징에서 포장해 오세요.</p>
   <div class="app-links"><a href="https://apps.apple.com/kr/app/meituan-%EB%8D%94-%EB%A7%9B%EC%9E%88%EA%B2%8C-%EB%8D%94-%EB%82%98%EC%9D%80-%EC%82%B6/id423084029">iPhone</a><a href="https://i.meituan.com/mobile/down/meituan?tab=android">Android 공식 배포</a><a href="#hotel-delivery">호텔 배달 방법</a></div>
 </article>
 <article class="panel"><p class="kicker">메뉴 · 사진 번역</p><h3>파파고 · Papago</h3><p>중국어 메뉴와 짧은 대화 번역. 앱에서 중국어 오프라인 기능을 제공하면 내려받고 출국 전에 테스트하세요.</p><div class="app-links"><a href="https://papago.naver.com/">공식 안내</a><a href="https://play.google.com/store/apps/details?id=com.naver.labs.translator">Android</a></div></article>
-<article class="panel"><p class="kicker">택시 호출</p><h3>디디 · DiDi</h3><p>알리페이에서 DiDi 또는 <span lang="zh-Hans">滴滴出行</span>을 검색하세요. 서우두공항에서는 디디 전용 승차장을, 시내에서는 로비 앞 등 실제 타는 곳을 출발점으로 지정합니다.</p><div class="app-links"><a href="booking.html#taxi-guide">호출·승차·결제 방법</a><a href="booking.html#taxi-airport">공항 승차장</a></div></article>
+<article class="panel"><p class="kicker">택시 호출</p><h3>디디 · DiDi</h3><p>알리페이에서 DiDi 또는 <span class="trip-phrase"><span class="phrase-names">디디 <span lang="en">DiDi</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">滴滴出行</span>) <button class="phrase-copy" type="button" aria-label="디디 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>을 검색하세요. 서우두공항에서는 디디 전용 승차장을, 시내에서는 로비 앞 등 실제 타는 곳을 출발점으로 지정합니다.</p><div class="app-links"><a href="booking.html#taxi-guide">호출·승차·결제 방법</a><a href="booking.html#taxi-airport">공항 승차장</a></div></article>
 <article class="panel"><p class="kicker">필요할 때만</p><h3>예약 앱 · Trip.com 등</h3><p>예약한 판매처 앱이나 모바일 웹에서 바우처를 확인하세요. 이 일정에는 고속철 예약용 12306이 필요하지 않습니다.</p><div class="app-links"><a href="stay.html">숙소 비교</a><a href="booking.html">투어 예약</a></div></article>
 </div>
 <section class="panel planner-route-note" id="hotel-delivery" aria-labelledby="hotel-delivery-title">
   <h3 id="hotel-delivery-title">선월드 왕푸징에서 배달 받기</h3>
-  <p>앱의 배송 주소(<span lang="zh-Hans">收货地址</span>)에 아래 호텔을 검색해 저장하고, 주문 전에 지도 핀이 88번지에 찍혔는지 확인하세요.</p>
-  <p><strong lang="zh-Hans">北京王府井天伦松鹤大饭店 · 北京市东城区灯市口大街88号</strong></p>
+  <p>앱의 배송 주소(<span class="trip-phrase"><span class="phrase-names">받는 주소 <span lang="en">Delivery Address</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">收货地址</span>) <button class="phrase-copy" type="button" aria-label="받는 주소 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>)에 아래 호텔을 검색해 저장하고, 주문 전에 지도 핀이 88번지에 찍혔는지 확인하세요.</p>
+  <p><span class="trip-phrase"><span class="phrase-names">선월드 호텔 왕푸징 · 덩스커우 대가 88번지 <span lang="en">Sunworld Hotel Wangfujing, 88 Dengshikou Street, Dongcheng, Beijing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府井天伦松鹤大饭店 · 北京市东城区灯市口大街88号</span>) <button class="phrase-copy" type="button" aria-label="선월드 호텔 왕푸징 · 덩스커우 대가 88번지 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p>
   <p>체크인 때 로비나 배달 보관대 중 어디에서 받는지 프런트에 물어보세요. 주문 전 최소 주문금액, 배달비, 예상 도착시각을 확인하고 연락 가능한 번호를 입력하세요.</p>
-  <p>로비에서 직접 받는 경우 기사에게 <span lang="zh-Hans">请送到酒店大堂，我下楼取。</span>라고 보여주면 됩니다. “호텔 로비로 가져다주세요. 제가 내려가서 받을게요”라는 뜻입니다.</p>
+  <p>로비에서 직접 받는 경우 기사에게 <span class="trip-phrase"><span class="phrase-names">호텔 로비로 보내 주세요. 내려가서 받을게요. <span lang="en">Please deliver it to the hotel lobby. I’ll come down to collect it.</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">请送到酒店大堂，我下楼取。</span>) <button class="phrase-copy" type="button" aria-label="호텔 로비로 보내 주세요. 내려가서 받을게요. 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>라고 보여주면 됩니다. “호텔 로비로 가져다주세요. 제가 내려가서 받을게요”라는 뜻입니다.</p>
   <a href="stay.html#confirmed-stay">숙소 주소와 지도</a>
 </section>
 <p class="map-caption">참고한 여행기 · <a href="https://m.blog.naver.com/mandoo-log/224482728013">만두로그의 중국 여행 필수 앱 후기</a></p>
 </section>
-<section class="prep-stage" id="payment-fees" aria-labelledby="payment-fees-title">
+<section class="prep-stage" id="payment-fees" data-prep-guide="카드·QR 결제" hidden aria-labelledby="payment-fees-title">
   <h2 id="payment-fees-title">알리페이·카카오뱅크·트래블로그 수수료</h2>
-  <p><strong>12월 13–17일 베이징 여행용으로 새로 발급한다면 트래블로그 체크카드 유니온페이(UPI)가 유리합니다.</strong> 한국 발행 유니온페이 카드를 알리페이·위챗페이에 등록하면 중국 본토 대상 QR 결제의 3% 앱 수수료가 2026년 12월 31일까지 면제됩니다.</p>
+  <section class="panel prep-pay-steps" aria-labelledby="prep-pay-steps-title">
+    <h3 id="prep-pay-steps-title">매장에서 QR로 결제하는 순서</h3>
+    <ol>
+      <li><strong>출국 전 카드 등록.</strong> 알리페이에서 Me → Bank Cards → Add Card로 들어갑니다. 위챗은 나 → 서비스 → 지갑에서 카드 등록을 확인하세요. 카드사 인증을 받을 한국 번호의 문자 수신을 유지합니다.</li>
+      <li><strong>매장의 방식에 맞춰 QR 선택.</strong> 가게에 QR이 있으면 알리페이의 Scan으로 읽으세요. 직원이 스캔한다고 하면 Pay/Receive에서 내 결제 코드를 보여줍니다. 금액을 직접 입력할 땐 위안(CNY)으로 입력하세요.</li>
+      <li><strong>승인 직전 확인.</strong> 가게명·위안 금액·결제 카드·앱 수수료를 확인합니다. 거절되면 다른 카드나 위챗페이로 다시 시도하거나, 매장에서 받는 실물 카드·위안 현금으로 결제하세요.</li>
+    </ol>
+    <a href="https://english.beijing.gov.cn/consuminginbeijing/howtobuy/202307/t20230725_3206931.html">베이징시 모바일 결제 안내</a>
+  </section>
+  <p><strong>12월 13–17일 베이징 여행용으로 새로 발급한다면 트래블로그 체크카드 유니온페이(UPI)가 유리합니다.</strong> 유니온페이의 중국 본토 QR 결제 면제는 행사 대상 거래 기준입니다. 카드 발급·배송이 여행 전에 가능하고 결제 화면에 면제가 적용되는지 확인하세요.</p>
   <p>해외 카드 등록 결제의 일반 요율은 1건 <strong>200위안 이하 0%</strong>, <strong>200위안 초과 시 결제금 전액의 3%</strong>입니다. 500위안 결제에 3%가 적용되면 앱에서 15위안이 붙습니다. 실제 면제 여부는 결제 화면에서 확인하세요.</p>
-  <p><strong>200위안은 약 4만원</strong>입니다. 2026년 11월 20일 유럽중앙은행 기준환율을 교차 계산하면 약 40,100원입니다. 앱은 <strong>결제 1건당 200위안</strong>을 기준으로 수수료를 계산합니다. 카카오뱅크 등의 카드 자체 수수료와 실제 원화 청구액도 확인하세요.</p>
+  <p>약 4만원은 환율에 따라 달라지는 참고값입니다. 앱 수수료 기준은 원화가 아닌 <strong>결제 1건당 200위안</strong>입니다. 카드사 수수료와 실제 원화 청구액은 별도로 확인하세요.</p>
   <p class="map-caption"><a href="https://english.www.gov.cn/services/investment/202411/02/content_WS68478b3ec6d0868f4e8f3388.html">중국 정부 결제 안내</a> · <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">ECB 기준환율</a></p>
   <div class="research-grid">
     <article class="panel">
@@ -200,14 +344,19 @@
     <h3>베이징에서 결제할 때</h3>
     <p>트래블로그 유니온페이를 발급받으면 하나머니에 위안을 충전한 뒤 알리페이·위챗페이에 등록하세요. 기존 Mastercard가 있다면 200위안 이하 QR 결제에 쓰거나, 큰 금액에서는 위챗페이 면제나 실물 카드 결제가 가능한지 확인하세요.</p>
     <p>하나카드의 일부 매장 즉시할인은 별도 혜택입니다. 행사 조건에 따라 실물 유니온페이 카드 또는 하나페이 앱의 유니온페이 QR이 필요합니다.</p>
-    <p>위챗페이에서 해외카드를 처음 연결했다면, 텐센트는 첫 결제부터 90일간 하루 1,000위안까지 앱의 해외카드 수수료를 면제한다고 안내합니다. 결제 화면에서 본인 계정 적용 여부를 확인하세요.</p>
-    <a href="https://www.tencent.com/en-us/articles/2202338.html">텐센트 위챗페이 수수료 면제 안내</a>
+    <p>위챗페이의 신규 등록 면제 조건은 공식 안내의 시점과 계정에 따라 달라질 수 있습니다. 할인 기간이나 한도를 미리 가정하지 말고 승인 화면에 표시되는 수수료를 확인하세요.</p>
+    <a href="https://english.beijing.gov.cn/travellinginbeijing/essentials/inboundtourismfacilitationmeasures/202603/t20260326_4566766.html">베이징시 위챗페이 면제 안내</a>
   </aside>
 </section>
-<section class="prep-stage" id="help"><h2>긴급 연락처와 현지 도움</h2><div class="research-grid">
+<section class="prep-stage" id="help" data-prep-guide="긴급 연락처" hidden><h2>긴급 연락처와 현지 도움</h2><div class="research-grid">
 <article class="panel"><h3>주중국 대한민국 대사관</h3><p>24시간 사건·사고 <a href="tel:+8618611730089">+86-186-1173-0089</a><br>영사안전콜센터 <a href="tel:+82232100404">+82-2-3210-0404</a></p><a href="https://overseas.mofa.go.kr/cn-ko/wpge/m_1218/contents.do">대사관 공식 연락처</a></article>
 <article class="panel"><h3>베이징 지하철과 공항</h3><p>지원되는 비자·마스터카드 등으로 개찰구에서 직접 태그할 수 있습니다. 공항 교통은 항공권에 적힌 공항 기준으로 확인하세요.</p><a href="https://english.beijing.gov.cn/contactus/faqs/list/202602/t20260209_4502729.html">해외 카드 안내</a> · <a href="flights.html">공항 확인</a></article>
-</div><p class="map-caption">공식 안내 확인일 2026.11.21 · 출발 직전에 변경 공지를 확인하세요.</p></section>
+</div><p class="map-caption">출발 직전에 대사관·공항의 최신 공지를 확인하세요.</p></section>
+    </div>
+    <nav class="prep-inspector-references" aria-label="추가 준비 안내"><a href="#arrival-guide">입국카드</a><a href="#apps">앱 설치</a><a href="#help">긴급 연락처</a></nav>
+  </aside>
+  </div>
+</section>
 </main>
 <footer class="beijing-footer"><a href="index.html">베이징 여행</a><span>2026.12.13–17 · 4박 5일</span></footer>
 </body>

@@ -20,10 +20,38 @@ const routes = {
   16: ['#435d83', ['temple', 'qianmen']],
   17: ['#705978', ['sunworld', 'airport']],
 };
+const dailyRoutes = {
+  13: ['airport', 'sunworld', 'wangfujing'],
+  14: ['sunworld', 'wangjing', 'wall', 'summer', 'sunworld'],
+  15: ['sunworld', 'square', 'palace', 'shenwu', 'jingshan', 'sunworld'],
+  16: ['sunworld', 'dengshikou', 'tiantan', 'temple', 'tiantan', 'chongwen', 'qianmen', 'dashilan', 'sunworld'],
+  17: ['sunworld', 'dongsi', 'sunworld', 'airport'],
+};
+const dailyPoints = {
+  ...points,
+  houhai: ['스차하이 인딩차오 · 선택', 39.93889, 116.39361],
+  shenwu: ['자금성 신무문', 39.92103, 116.39041],
+  jingshan: ['경산공원 남문', 39.922076, 116.390518],
+  dengshikou: ['덩스커우역 · 5호선', 39.91541, 116.41184],
+  tiantan: ['톈탄둥먼역 · 5호선', 39.88226, 116.41448],
+  chongwen: ['충원먼역 · 5호선에서 2호선 환승', 39.89949, 116.41244],
+  dashilan: ['다스란 상점거리 서쪽', 39.89438, 116.38856],
+  dongsi: ['둥쓰쓰탸오 후퉁 입구 · 선택', 39.92588, 116.41112],
+};
+const optionalStops = { 13: ['houhai'] };
 
 const mainDay = document.querySelector('[data-route-day]');
 const day = mainDay ? Number(mainDay.dataset.routeDay) : 0;
 const mapElement = document.getElementById(day ? 'dayMap' : 'homeMap');
+const atlas = mapElement?.hasAttribute('data-atlas-map');
+const itineraryAtlas = mapElement?.hasAttribute('data-itinerary-atlas');
+const mapPoints = day || atlas ? dailyPoints : points;
+
+function stopsForMap(routeDay) {
+  const isDetailed = day || itineraryAtlas || (atlas && routeDay === 17);
+  const ids = isDetailed ? dailyRoutes[routeDay] : routes[routeDay][1];
+  return atlas ? ids.filter(id => id !== 'airport') : ids;
+}
 
 function newNode(type, label) {
   const node = document.createElement(type);
@@ -37,33 +65,108 @@ function pointLink(name, lat, lng) {
   return link;
 }
 
+function satelliteTiles(className) {
+  return L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 19,
+    className,
+    attribution: '<a href="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer">Esri, Vantor, Earthstar Geographics, GIS User Community</a>',
+  });
+}
+
 function initializeMap() {
   if (!mapElement || !window.L) return {};
-  const map = L.map(mapElement, { scrollWheelZoom: false });
-  const tile = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  const satellite = atlas || mapElement.hasAttribute('data-daily-basemap');
+  const map = L.map(mapElement, { scrollWheelZoom: false, zoomControl: !satellite });
+  const street = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
+    className: atlas ? 'guide-street-tiles' : '',
     attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-  }).addTo(map);
-  tile.on('tileerror', () => mapElement.classList.add('tile-unavailable'));
+  });
+  const imagery = satellite ? satelliteTiles('guide-imagery-tiles') : null;
+  const layers = { imagery, street };
+  let activeLayer = imagery ?? street;
   const routeLayer = L.featureGroup().addTo(map);
   const markers = new Map();
   const allDays = Object.keys(routes).map(Number);
+  const mapPanel = document.querySelector('[data-atlas-panel]');
+  const dock = itineraryAtlas ? document.querySelector('[data-atlas-dock]') : null;
+  const basemap = document.querySelector('[data-atlas-basemap]');
+  const basemapButtons = [...(basemap?.querySelectorAll('button') ?? [])];
+  const dining = itineraryAtlas ? window.BeijingDiningMap?.create(map, {
+    panel: document.querySelector('[data-dining-panel]'),
+    onChange: () => fitRoutes(),
+  }) : null;
+  function useLayer(layer) {
+    if (map.hasLayer(layer)) return;
+    map.removeLayer(activeLayer);
+    activeLayer = layer;
+    mapElement.classList.remove('tile-unavailable');
+    layer.addTo(map);
+    for (const button of basemapButtons) {
+      button.setAttribute('aria-pressed', String(layers[button.dataset.basemap] === layer));
+    }
+  }
 
+  useLayer(activeLayer);
+  street.on('tileerror', () => mapElement.classList.add('tile-unavailable'));
+  street.on('tileload', () => mapElement.classList.remove('tile-unavailable'));
+  if (satellite) {
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
+    L.control.scale({ position: 'bottomleft', imperial: false }).addTo(map);
+    if (basemap) basemap.hidden = false;
+    for (const button of basemapButtons) {
+      button.addEventListener('click', () => useLayer(layers[button.dataset.basemap]));
+    }
+  }
+
+  function fitRoutes() {
+    const bounds = routeLayer.getBounds();
+    const diningBounds = dining?.getBounds();
+    if (diningBounds?.isValid()) bounds.extend(diningBounds);
+    if (!bounds.isValid()) return;
+    if (!atlas) {
+      map.fitBounds(bounds.pad(.12), { maxZoom: 14, animate: false });
+      return;
+    }
+    const wide = matchMedia('(min-width: 820px)').matches;
+    const safeLeft = wide ? mapPanel.offsetLeft + mapPanel.offsetWidth + 28 : 26;
+    const safeTop = dock ? mapPanel.offsetTop + (wide ? 24 : mapPanel.offsetHeight + 25) : 40;
+    const safeBottom = dock ? dock.offsetHeight + 55 : 38;
+    map.fitBounds(bounds.pad(.08), {
+      maxZoom: 16,
+      paddingTopLeft: [safeLeft, safeTop],
+      paddingBottomRight: [wide && dock ? 82 : 40, safeBottom],
+      animate: false,
+    });
+  }
+
+  let renderedDay;
   function showRoutes(selectedDay) {
+    if (selectedDay === renderedDay) return;
+    renderedDay = selectedDay;
+    if (itineraryAtlas) {
+      const tourControls = document.querySelector("[data-palace-flyover]");
+      if (tourControls) tourControls.hidden = selectedDay !== 15;
+    }
     routeLayer.clearLayers();
     markers.clear();
     const visibleDays = selectedDay ? [selectedDay] : allDays;
     const stops = new Map();
 
     for (const routeDay of visibleDays) {
-      const [color, ids] = routes[routeDay];
-      L.polyline(ids.map((id) => points[id].slice(1)), {
-        color, weight: 3, opacity: .75, dashArray: '6 7',
-      }).addTo(routeLayer);
+      const [defaultColor] = routes[routeDay];
+      const color = satellite ? ['#a8e6ca', '#f3cd88', '#ff987e', '#a8caff', '#dbc4ff'][routeDay - 13] : defaultColor;
+      const ids = stopsForMap(routeDay);
+      if (selectedDay) {
+        L.polyline(ids.map(id => mapPoints[id].slice(1)), {
+          color, weight: satellite ? 4 : 3, opacity: satellite ? .95 : .75, dashArray: '6 7',
+        }).addTo(routeLayer);
+      }
 
-      for (const [index, id] of ids.entries()) {
+      const pins = itineraryAtlas && selectedDay ? [...ids, ...(optionalStops[routeDay] ?? [])] : ids;
+      for (const id of pins) {
         if (!stops.has(id)) {
-          const number = selectedDay ? index + 1 : routeDay - 12;
+          const number = selectedDay ? stops.size + 1 : routeDay - 12;
           stops.set(id, { color, number, days: [] });
         }
         stops.get(id).days.push(routeDay);
@@ -71,7 +174,7 @@ function initializeMap() {
     }
 
     for (const [id, stop] of stops) {
-      const [name, lat, lng] = points[id];
+      const [name, lat, lng] = mapPoints[id];
       const pin = newNode('div', String(stop.number));
       pin.className = 'beijing-pin';
       pin.style.backgroundColor = stop.color;
@@ -87,7 +190,7 @@ function initializeMap() {
       } else {
         for (const routeDay of stop.days) {
           const link = newNode('a', `12월 ${routeDay}일 일정`);
-          link.href = `day-${routeDay}.html`;
+          link.href = itineraryAtlas ? `#day-${routeDay}-detailed-slots` : `itinerary.html?day=${routeDay}`;
           popup.append(newNode('br', ''), link);
         }
       }
@@ -95,69 +198,298 @@ function initializeMap() {
       marker.bindPopup(popup);
       markers.set(id, marker);
     }
-    map.fitBounds(routeLayer.getBounds().pad(.12), { maxZoom: 14, animate: false });
+    dining?.showDay(selectedDay);
+    if (dock) requestAnimationFrame(fitRoutes);
+    else fitRoutes();
   }
 
-  showRoutes(day);
+  const itineraryDay = document.querySelector('.itinerary-atlas [data-map-day][aria-pressed="true"]');
+  showRoutes(atlas ? Number(itineraryDay?.dataset.mapDay ?? 15) : day);
+  if (dock) {
+    const observer = new ResizeObserver(() => {
+      dock.parentElement.style.setProperty('--dock-clearance', `${dock.offsetHeight}px`);
+      fitRoutes();
+    });
+    observer.observe(dock);
+    observer.observe(mapPanel);
+  }
+  imagery?.on('load', () => {
+    const loaded = mapElement.querySelector('.guide-imagery-tiles .leaflet-tile-loaded');
+    if (activeLayer === imagery && !loaded) useLayer(street);
+  });
   return { map, markers, showRoutes };
 }
 
-const { map, markers, showRoutes } = initializeMap();
-const mapFilters = document.querySelector('.map-filters');
-if (mapFilters && showRoutes) {
+let map;
+let markers;
+function setupRouteMap() {
+  if (map) return;
+  const initialized = initializeMap();
+  map = initialized.map;
+  markers = initialized.markers;
+  const mapFilters = document.querySelector('.map-filters');
+  if (!mapFilters || !initialized.showRoutes) return;
   const dates = [...mapFilters.querySelectorAll('[data-map-day]')];
   mapFilters.hidden = false;
+  const panel = document.querySelector('[data-atlas-panel]');
+  const stopList = panel?.querySelector('[data-atlas-stops]');
+  let currentDate;
+  function updateDate(date, notifyPlanner = false) {
+    if (!date || date === currentDate) return;
+    for (const button of dates) button.setAttribute('aria-pressed', String(button === date));
+
+    const selected = Number(date.dataset.mapDay);
+    initialized.showRoutes(selected);
+    currentDate = date;
+    if (panel) {
+      panel.querySelector('[data-atlas-date]').textContent = date.querySelector('span').textContent;
+      panel.querySelector('[data-atlas-title]').textContent = date.dataset.title;
+      panel.querySelector('[data-atlas-summary]').textContent = date.dataset.summary;
+      const dayLink = panel.querySelector('[data-atlas-day-link]');
+      dayLink.href = selected
+        ? `${itineraryAtlas ? '' : `itinerary.html?day=${selected}`}#day-${selected}-detailed-slots`
+        : itineraryAtlas ? '#trip-overview' : 'itinerary.html?day=0#trip-overview';
+      if (itineraryAtlas) dayLink.firstChild.textContent = selected ? '상세 시간표 ' : '5일 동선 요약 ';
+      const palaceLink = panel.querySelector('[data-atlas-palace-link]');
+      if (palaceLink) palaceLink.hidden = selected !== 15;
+
+      if (stopList) {
+        stopList.replaceChildren();
+        stopList.hidden = !selected;
+        if (selected) {
+          let index = 0;
+          for (const [id, marker] of markers) {
+            const item = newNode('li', '');
+            const button = newNode('button', '');
+            button.type = 'button';
+            button.append(newNode('span', String(++index)), newNode('span', mapPoints[id][0]));
+            button.addEventListener('click', () => marker.openPopup());
+            item.append(button);
+            stopList.append(item);
+          }
+        }
+      }
+    }
+    if (itineraryAtlas && notifyPlanner) {
+      document.dispatchEvent(new CustomEvent('itinerary:map-date', { detail: selected }));
+    }
+  }
+
+  const initialDate = itineraryAtlas
+    ? dates.find(button => `#plan-${button.dataset.mapDay}` === location.hash)
+    : null;
+  updateDate(initialDate ?? dates.find(button => button.getAttribute('aria-pressed') === 'true'));
   for (const date of dates) {
-    date.addEventListener('click', () => {
-      if (date.getAttribute('aria-pressed') === 'true') return;
-      for (const button of dates) button.setAttribute('aria-pressed', String(button === date));
-      showRoutes(Number(date.dataset.mapDay));
+    date.addEventListener('click', () => updateDate(date, true));
+  }
+  if (itineraryAtlas) {
+    document.addEventListener('itinerary:planner-date', event => {
+      updateDate(dates.find(date => Number(date.dataset.mapDay) === event.detail));
     });
   }
 }
-if (mapElement && !map) {
-  const ids = day ? routes[day][1] : [...new Set(Object.values(routes).flatMap(([, locations]) => locations))];
+
+if (mapElement && window.L) {
+  const sizeObserver = new ResizeObserver(([entry]) => {
+    if (!entry.contentRect.width) return;
+    if (map) map.invalidateSize({ pan: false });
+    else setupRouteMap();
+  });
+  sizeObserver.observe(mapElement);
+} else if (mapElement) {
+  const locations = day ? stopsForMap(day) : Object.keys(routes).map(Number).flatMap(stopsForMap);
   const list = newNode('ul', '');
-  for (const id of ids) {
+  for (const id of new Set(locations)) {
     const item = newNode('li', '');
-    item.append(pointLink(...points[id]));
+    item.append(pointLink(...mapPoints[id]));
     list.append(item);
   }
   mapElement.append(list);
 }
 
-const filters = [...document.querySelectorAll('[data-route-filter]')];
-const routeItems = [...document.querySelectorAll('[data-route-kind]')];
-for (const button of filters) {
-  button.addEventListener('click', () => {
-    const kind = button.dataset.routeFilter;
-    for (const other of filters) {
-      const active = other === button;
-      other.classList.toggle('active', active);
-      other.setAttribute('aria-pressed', String(active));
+function createScheduleMap() {
+  const element = document.getElementById('scheduleRouteMap');
+  if (!element) return;
+  const calendar = document.getElementById('trip-calendar');
+  const activity = calendar.querySelector('.timetable-activity');
+  const activityContent = activity.querySelector('.timetable-activity-content');
+  const sidebar = calendar.querySelector('.timetable-sidebar');
+  const activitySlots = new Map([...calendar.querySelectorAll('.slot-block')].map(slot => [slot.hash.slice(1), slot]));
+  const sources = calendar.querySelector('[data-timetable-source]');
+  const copyButton = sources.querySelector('.phrase-copy');
+  let activeActivity;
+  if (!window.L) {
+    const link = newNode('a', '방문지 목록은 상단 동선 지도에서 보기');
+    link.href = '#route-map';
+    element.append(link);
+  }
+
+  let preview;
+  let previewRoute;
+  let previewDining;
+  const previewPins = new Map();
+  let selectedDay = Number(calendar.dataset.timetableView);
+
+  function render() {
+    if (!preview || !element.offsetWidth) return;
+    preview.invalidateSize({ pan: false });
+    previewRoute.clearLayers();
+    previewPins.clear();
+    const ids = selectedDay ? stopsForMap(selectedDay) : Object.keys(routes).map(Number).flatMap(stopsForMap);
+    if (selectedDay) {
+      L.polyline(ids.map(id => mapPoints[id].slice(1)), {
+        color: '#b8ead3', weight: 3, dashArray: '5 6',
+      }).addTo(previewRoute);
     }
-    for (const item of routeItems) {
-      item.hidden = kind !== 'all' && item.dataset.routeKind !== kind;
+
+    const panel = selectedDay ? document.getElementById(`plan-${selectedDay}`) : sources;
+    const pinSize = selectedDay ? 25 : 13;
+    const optionalIds = selectedDay ? optionalStops[selectedDay] ?? [] : Object.values(optionalStops).flat();
+    for (const id of new Set([...ids, ...optionalIds])) {
+      const coords = mapPoints[id];
+      const name = coords[0];
+      const pin = newNode('span', selectedDay ? String(previewPins.size + 1) : '');
+      pin.className = 'beijing-pin';
+      const marker = L.marker(coords.slice(1), {
+        title: name,
+        icon: L.divIcon({ className: 'schedule-map-pin', html: pin, iconSize: [pinSize, pinSize], popupAnchor: [0, -pinSize / 2] }),
+      }).addTo(previewRoute);
+      const popup = newNode('div', '');
+      popup.append(newNode('strong', name));
+      const rows = [...panel.querySelectorAll('.daily-table tr[data-location]')].filter(row => row.dataset.location === id);
+      const row = rows.find(item => ['sight', 'stay'].includes(item.dataset.routeKind)) ?? rows[0];
+      if (row) {
+        const button = newNode('button', '일정 안내 보기');
+        button.type = 'button';
+        button.addEventListener('click', () => selectActivity(row));
+        popup.append(document.createElement('br'), button);
+      }
+      marker.bindPopup(popup);
+      previewPins.set(id, marker);
     }
-  });
-}
-const requestedKind = new URLSearchParams(location.search).get('kind');
-filters.find((button) => button.dataset.routeFilter === requestedKind)?.click();
-for (const item of routeItems) {
-  const button = item.querySelector('.stop-map-button');
-  if (!button) continue;
-  button.addEventListener('click', () => {
-    const marker = markers?.get(item.dataset.location);
+    previewDining?.showDay(selectedDay);
+    fitPreview();
+  }
+
+  function fitPreview() {
+    if (!preview || !element.offsetWidth) return;
+    const bounds = previewRoute.getBounds();
+    const diningBounds = previewDining?.getBounds();
+    if (diningBounds?.isValid()) bounds.extend(diningBounds);
+    if (bounds.isValid()) preview.fitBounds(bounds, { padding: [30, 30], maxZoom: 16, animate: false });
+  }
+
+  function initialize() {
+    if (preview || !window.L || !element.offsetWidth) return;
+    preview = L.map(element, { scrollWheelZoom: false, dragging: !matchMedia('(pointer: coarse)').matches });
+    satelliteTiles('schedule-map-tiles').addTo(preview);
+    previewRoute = L.featureGroup().addTo(preview);
+    previewDining = window.BeijingDiningMap?.create(preview, { panel: document.querySelector('[data-dining-preview-panel]'), onChange: fitPreview });
+    render();
+  }
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      initialize();
+      if (preview) observer.disconnect();
+    }, { rootMargin: '160px' });
+    observer.observe(element);
+  } else {
+    initialize();
+  }
+
+  const update = (event) => {
+    if (selectedDay === event.detail) return;
+    selectedDay = event.detail;
+    render();
+    showDayActivity(selectedDay);
+  };
+  document.addEventListener('itinerary:planner-date', update);
+  new ResizeObserver(() => {
+    if (preview && element.offsetWidth) preview.invalidateSize({ pan: false });
+  }).observe(element);
+
+  function clearActivity() {
+    activitySlots.get(activeActivity)?.removeAttribute('aria-current');
+    activeActivity = undefined;
+  }
+
+  function renderActivity(row) {
+    const id = row.dataset.location || row.dataset.scheduleArea;
+    const place = mapPoints[id]?.[0];
+    const action = row.querySelector('.daily-action');
+    const title = action.querySelector(':scope > strong').textContent;
+    const [start, end] = row.querySelectorAll('.daily-clock time');
+    const startZone = start.dateTime.endsWith('+09:00') ? '한국' : '베이징';
+    const endZone = end.dateTime.endsWith('+09:00') ? '한국' : '베이징';
+    const clock = startZone === endZone
+      ? `${start.textContent}–${end.textContent} ${endZone} 시각`
+      : `${start.textContent} ${startZone} → ${end.textContent} ${endZone}`;
+    const meta = newNode('p', `${Number(start.dateTime.slice(5, 7))}월 ${Number(start.dateTime.slice(8, 10))}일 · ${clock} · `);
+    meta.className = 'timetable-activity-meta';
+    meta.append(newNode('strong', row.querySelector('.daily-duration').textContent.trim()));
+    activityContent.replaceChildren(meta, newNode('h4', title));
+    const locationLabel = row.dataset.schedulePlace ?? (row.dataset.scheduleArea && place ? `${place} 인근` : place);
+    if (locationLabel && locationLabel !== title) activityContent.append(newNode('p', locationLabel));
+    const mode = action.querySelector('.daily-mode');
+    if (mode) activityContent.append(mode.cloneNode(true));
+    activityContent.append(...[...action.querySelectorAll(':scope > :is(p, .activity-route)')].map(note => note.cloneNode(true)));
+    for (const translation of activityContent.querySelectorAll('.activity-stop-translation:has(.phrase-text)')) {
+      const button = copyButton.cloneNode(true);
+      const name = translation.previousElementSibling.textContent;
+      button.setAttribute('aria-label', `${name} 중국어 복사`);
+      translation.append(button);
+    }
+    activityContent.scrollTop = 0;
+  }
+
+  function showDayActivity(day) {
+    clearActivity();
+    const firstRow = day ? document.querySelector(`#plan-${day} tr[data-route-kind]`) : null;
+    activity.hidden = !firstRow;
+    if (firstRow) selectActivity(firstRow, false);
+    else activityContent.replaceChildren();
+  }
+
+  function selectActivity(row, interactive = true) {
+    clearActivity();
+    activeActivity = row.id;
+    activitySlots.get(row.id)?.setAttribute('aria-current', 'true');
+    activity.hidden = false;
+    renderActivity(row);
+    if (!interactive) return;
+
+    sidebar.scrollTop = 0;
+    initialize();
+    const marker = previewPins.get(row.dataset.location || row.dataset.scheduleArea);
     if (!marker) {
-      const [name, lat, lng] = points[item.dataset.location];
-      location.href = pointLink(name, lat, lng).href;
+      preview?.closePopup();
       return;
     }
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    mapElement.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
-    if (reduced) map.setView(marker.getLatLng(), 14);
-    else map.flyTo(marker.getLatLng(), 14, { duration: .6 });
+    if (!selectedDay) preview.setView(marker.getLatLng(), row.closest('#plan-13') ? 16 : 14, { animate: false });
     marker.openPopup();
-    for (const other of routeItems) other.classList.toggle('sel', other === item);
+  }
+
+  calendar.addEventListener('click', (event) => {
+    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const slot = event.target.closest('.timetable-grid .slot-block');
+    if (!slot) return;
+    const row = document.getElementById(slot.hash.slice(1));
+    if (!row) return;
+    event.preventDefault();
+    selectActivity(row);
   });
+
+  function showLinkedActivity() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (!target || !sources.contains(target)) return;
+    if (target.matches('tr[data-route-kind]')) selectActivity(target);
+    requestAnimationFrame(() => calendar.scrollIntoView({ block: 'start' }));
+  }
+  window.addEventListener('hashchange', showLinkedActivity);
+  showDayActivity(selectedDay);
+  showLinkedActivity();
 }
+
+createScheduleMap();

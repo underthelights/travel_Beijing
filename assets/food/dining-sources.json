@@ -1,0 +1,388 @@
+[
+  {
+    "id": "hongshaorou",
+    "day": "13",
+    "meal": "저녁 후보",
+    "name": "외파가 왕푸징 APM점",
+    "chinese": "外婆家(北京王府井APM店)",
+    "address": "王府井大街138号 北京apm 6层",
+    "route": "13일 호텔 체크인 → 왕푸징 APM 저녁. 양꼬치와 같은 건물의 대안이므로 한 곳만 고르세요.",
+    "status": "메뉴 자료에 鲍鱼红烧肉가 기재되어 있어요. 전복이 들어간 홍소육으로, 기본 홍소육과 구성이 다를 수 있어요.",
+    "amap": "https://www.amap.com/place/B000A8WXY0",
+    "schedule": "day-13-stop-4",
+    "sources": [
+      [
+        "메뉴·지점 확인",
+        "https://you.ctrip.com/food/beijing1/120814968.html"
+      ]
+    ],
+    "date": "2026-12-13",
+    "checked_on": "2026-12-09",
+    "food": "홍소육",
+    "map": {
+      "venueId": "apm",
+      "label": "왕푸징 APM",
+      "lat": 39.913742,
+      "lng": 116.405983,
+      "precision": "building",
+      "note": "APM 건물 기준 위치 · 두 식당 모두 6층.",
+      "source": "https://www.amap.com/place/B000A8WXY0",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.915146,
+        "lng": 116.412227,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "tanghulu",
+    "day": "16",
+    "meal": "점심 후 간식",
+    "name": "위스위안 첸먼 플래그십점",
+    "chinese": "御食园(前门旗舰店)",
+    "address": "前门大街3号",
+    "route": "16일 천단 → 첸먼 점심 → 전문대가 산책 중 간식. 탕후루 때문에 다른 동네로 이동하지 않아요.",
+    "status": "지점 메뉴에 糖葫芦와 冻干冰糖葫芦가 함께 기재돼요. 생과일 꼬치를 원하면 진열·당일 판매 여부를 확인하세요. 주소 자료가 전문대가 3번지와 다스란 18번지로 달라 지도 핀은 첸먼 구역 기준으로 표시합니다.",
+    "schedule": "day-16-qianmen-lunch",
+    "sources": [
+      [
+        "메뉴·주소 확인",
+        "https://you.ctrip.com/food/1/7047934.html"
+      ]
+    ],
+    "amap": "https://uri.amap.com/search?keyword=%E5%BE%A1%E9%A3%9F%E5%9B%AD%28%E5%89%8D%E9%97%A8%E6%97%97%E8%88%B0%E5%BA%97%29&city=%E5%8C%97%E4%BA%AC&view=map&src=beijing-trip&callnative=1",
+    "date": "2026-12-16",
+    "checked_on": "2026-12-09",
+    "food": "탕후루",
+    "map": {
+      "venueId": "qianmen-tanghulu",
+      "label": "첸먼 탕후루 후보 구역",
+      "lat": 39.894749,
+      "lng": 116.397653,
+      "precision": "area",
+      "note": "첸먼 대가 기준점이며 정확한 매장 위치가 아니에요. 위스위안 주소가 자료에 따라 전문대가 3번지와 다스란 18번지로 달라 고덕지도에서 지점을 확인하세요.",
+      "source": "https://www.amap.com/place/B000A8UR3U",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.896152,
+        "lng": 116.403895,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform",
+      "addressSources": [
+        "https://you.ctrip.com/food/1/7047934.html",
+        "https://hk.trip.com/restaurant/china/beijing/detail/restaurant-15188877/"
+      ]
+    }
+  },
+  {
+    "id": "lamb-skewers",
+    "day": "13",
+    "meal": "저녁 대안",
+    "name": "헌지우이치엔 양꼬치 왕푸징 APM점",
+    "chinese": "很久以前羊肉串(王府井apm店)",
+    "address": "王府井大街138号 北京apm 6层",
+    "route": "13일 왕푸징 APM에서 홍소육 대신 고를 저녁. 한 번의 이동으로 저녁 식당을 정하세요.",
+    "status": "브랜드 공식 매장 목록에서 APM 6층 지점을 확인했어요. 맥주와 채소 꼬치는 당일 메뉴에서 골라보세요.",
+    "schedule": "day-13-stop-4",
+    "sources": [
+      [
+        "공식 지점·주소",
+        "https://www.longtimeago.cn/page/10956/"
+      ]
+    ],
+    "amap": "https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2%28%E7%8E%8B%E5%BA%9C%E4%BA%95apm%E5%BA%97%29&city=%E5%8C%97%E4%BA%AC&view=map&src=beijing-trip&callnative=1",
+    "date": "2026-12-13",
+    "checked_on": "2026-12-09",
+    "food": "양꼬치와 맥주",
+    "map": {
+      "venueId": "apm",
+      "label": "왕푸징 APM",
+      "lat": 39.913742,
+      "lng": 116.405983,
+      "precision": "building",
+      "note": "APM 건물 기준 위치 · 두 식당 모두 6층.",
+      "source": "https://www.amap.com/place/B000A8WXY0",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.915146,
+        "lng": 116.412227,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "disanxian",
+    "day": "16",
+    "meal": "저녁 후보",
+    "name": "진장샤오 왕푸징점",
+    "chinese": "金掌勺·锅包肉(王府井店)",
+    "address": "王府井大街253号 王府井百货大楼6层610号",
+    "route": "16일 천단·첸먼 구경 뒤 왕푸징으로 돌아와 저녁. 같은 날 싼리툰 저녁을 선택하면 이 후보는 빼세요.",
+    "status": "왕푸징 지점 메뉴에 地三鲜가 기재되어 있어요. 밥과 함께 주문할 채소 요리 후보예요.",
+    "amap": "https://www.amap.com/place/B0FFJ8GR9A",
+    "schedule": "day-16-day16-dinner",
+    "sources": [
+      [
+        "지삼선·지점 메뉴",
+        "https://you.ctrip.com/food/beijing1/62200081.html"
+      ],
+      [
+        "지도·주소 확인",
+        "https://www.amap.com/place/B0FFJ8GR9A"
+      ]
+    ],
+    "date": "2026-12-16",
+    "checked_on": "2026-12-09",
+    "food": "지삼선",
+    "map": {
+      "venueId": "department",
+      "label": "왕푸징 백화점",
+      "lat": 39.912663,
+      "lng": 116.403459,
+      "precision": "building",
+      "note": "왕푸징 백화점 건물 기준 · 지삼선 6층, 찌엔삥 지하 2층.",
+      "source": "https://www.amap.com/place/B0FFJ8GR9A",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.914067,
+        "lng": 116.409703,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "kung-pao-chicken",
+    "day": "15",
+    "meal": "저녁 곁들임",
+    "name": "사계민복 왕푸징 덩스커우점",
+    "chinese": "四季民福烤鸭店(王府井灯市口店)",
+    "address": "灯市口西街32号 东华饭店1楼",
+    "route": "15일 경산공원 → 왕푸징 숙소 휴식 → 오리구이 저녁에 함께 주문. 별도의 식당 이동을 추가하지 않아요.",
+    "status": "이 지점 메뉴에 宫保鸡丁가 기재되어 있어요. 오리구이와 함께 주문할 때는 양을 먼저 확인하세요.",
+    "amap": "https://www.amap.com/place/B000A87HTT",
+    "schedule": "day-15-stop-7",
+    "sources": [
+      [
+        "궁바오지딩·지점 메뉴",
+        "https://you.ctrip.com/food/1/245592.html"
+      ]
+    ],
+    "date": "2026-12-15",
+    "checked_on": "2026-12-09",
+    "food": "궁바오지딩",
+    "map": {
+      "venueId": "siji",
+      "label": "사계민복 덩스커우점",
+      "lat": 39.91701,
+      "lng": 116.402622,
+      "precision": "poi",
+      "note": "고덕지도 식당 지점 기준 위치.",
+      "source": "https://www.amap.com/place/B000A87HTT",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.918414,
+        "lng": 116.408867,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "peking-duck",
+    "day": "15",
+    "meal": "저녁 우선",
+    "name": "사계민복 왕푸징 덩스커우점",
+    "chinese": "四季民福烤鸭店(王府井灯市口店)",
+    "address": "灯市口西街32号 东华饭店1楼",
+    "route": "15일 자금성·경산공원 관람 후 숙소에서 쉬고 저녁. 기존 오리구이 후보와 같은 지점이에요.",
+    "status": "酥香嫩烤鸭 메뉴와 지점 주소를 확인했어요. 반 마리 주문 가능 여부와 당일 대기는 매장에 확인하세요.",
+    "amap": "https://www.amap.com/place/B000A87HTT",
+    "schedule": "day-15-stop-7",
+    "sources": [
+      [
+        "오리구이·지점 메뉴",
+        "https://you.ctrip.com/food/1/245592.html"
+      ]
+    ],
+    "date": "2026-12-15",
+    "checked_on": "2026-12-09",
+    "food": "베이징 카오야",
+    "map": {
+      "venueId": "siji",
+      "label": "사계민복 덩스커우점",
+      "lat": 39.91701,
+      "lng": 116.402622,
+      "precision": "poi",
+      "note": "고덕지도 식당 지점 기준 위치.",
+      "source": "https://www.amap.com/place/B000A87HTT",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.918414,
+        "lng": 116.408867,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "zhajiangmian",
+    "day": "16",
+    "meal": "점심 우선",
+    "name": "팡좐창 69호 자장면 첸먼 다스란1796점",
+    "chinese": "方砖厂69号炸酱面(前门大栅栏1796店)",
+    "address": "大栅栏街18号 1796商场内一层最里侧",
+    "route": "16일 천단 관람 → 첸먼·다스란 점심 → 쇼핑. 새우훠궈를 고르면 이 점심은 대체하세요.",
+    "status": "고덕지도에서 지점과 1796몰 1층 안쪽 주소를 확인했어요. 인근의 다른 팡좐창 지점과 구분하세요.",
+    "amap": "https://ditu.amap.com/place/B0KAX59VAX",
+    "schedule": "day-16-qianmen-lunch",
+    "sources": [
+      [
+        "관광 안내·입점 확인",
+        "https://www.visitbeijing.or.kr/article/4Sxj24MLAXV"
+      ],
+      [
+        "고덕 지점·주소",
+        "https://ditu.amap.com/place/B0KAX59VAX"
+      ]
+    ],
+    "date": "2026-12-16",
+    "checked_on": "2026-12-09",
+    "food": "북경 자장미엔",
+    "map": {
+      "venueId": "fang",
+      "label": "팡좐창 69호 · 다스란1796점",
+      "lat": 39.894679,
+      "lng": 116.390561,
+      "precision": "poi",
+      "note": "다스란1796몰 1층 안쪽 식당 지점 기준.",
+      "source": "https://ditu.amap.com/place/B0KAX59VAX",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.896079,
+        "lng": 116.3968,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "shrimp-hotpot",
+    "day": "16",
+    "meal": "점심 대안 · 충원먼 경유",
+    "name": "샤츠샤솬 궈루이 쇼핑센터점",
+    "chinese": "虾吃虾涮(国瑞购物中心店)",
+    "address": "崇文门外大街18号 国瑞购物中心G楼（2020年资料）",
+    "route": "16일 천단 → 충원먼 궈루이 쇼핑센터에서 점심 → 첸먼. 첸먼 직행보다 우회하므로 자장면 점심을 대체할 때만 고르세요.",
+    "status": "2020년 관광 소개에서 새우볶음 후 육수를 넣는 방식을 확인했어요. 이 지점의 현재 영업은 확인되지 않았습니다. 고덕 검색에서 영업 중인지 확인한 뒤 선택하세요.",
+    "schedule": "day-16-qianmen-lunch",
+    "sources": [
+      [
+        "먹는 방식·과거 지점 자료",
+        "https://www.visitbeijing.com.cn/article/47Qn8zO4BtT"
+      ]
+    ],
+    "amap": "https://uri.amap.com/search?keyword=%E8%99%BE%E5%90%83%E8%99%BE%E6%B6%AE%28%E5%9B%BD%E7%91%9E%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83%E5%BA%97%29&city=%E5%8C%97%E4%BA%AC&view=map&src=beijing-trip&callnative=1",
+    "date": "2026-12-16",
+    "checked_on": "2026-12-09",
+    "food": "새우훠궈",
+    "map": {
+      "venueId": "guorui",
+      "label": "궈루이 쇼핑센터 · 새우훠궈 후보",
+      "lat": 39.896879,
+      "lng": 116.413606,
+      "precision": "building",
+      "note": "궈루이 쇼핑센터 건물 기준. 새우훠궈 지점의 현재 영업은 확인되지 않았어요.",
+      "source": "https://ditu.amap.com/place/B000A81C84",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.89828,
+        "lng": 116.419844,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "jianbing",
+    "day": "15",
+    "meal": "오후 간식 후보",
+    "name": "바이마오 찌엔삥왕 · 허핑궈쥐",
+    "chinese": "白毛煎饼王(和平菓局)",
+    "address": "王府井百货大楼负二层 和平菓局",
+    "route": "15일 왕푸징 복귀 후 간식이 필요할 때만 선택. 기존 숙소·카페 휴식 시간에 들를 후보예요.",
+    "status": "2025년 관광 안내에 매장과 10시 개점이 기재돼요. 17일 08시 출국 아침 후보에는 넣지 않았어요. 고덕지도에서 현재 매장 위치를 확인하세요.",
+    "schedule": "day-15-wangfujing-break",
+    "sources": [
+      [
+        "매장 위치·영업 안내",
+        "https://www.visitbeijing.com.cn/article/4Myz8MOH7La"
+      ]
+    ],
+    "amap": "https://uri.amap.com/search?keyword=%E7%99%BD%E6%AF%9B%E7%85%8E%E9%A5%BC%E7%8E%8B%28%E5%92%8C%E5%B9%B3%E8%8F%93%E5%B1%80%29&city=%E5%8C%97%E4%BA%AC&view=map&src=beijing-trip&callnative=1",
+    "date": "2026-12-15",
+    "checked_on": "2026-12-09",
+    "food": "찌엔삥",
+    "map": {
+      "venueId": "department",
+      "label": "왕푸징 백화점",
+      "lat": 39.912663,
+      "lng": 116.403459,
+      "precision": "building",
+      "note": "왕푸징 백화점 건물 기준 · 지삼선 6층, 찌엔삥 지하 2층.",
+      "source": "https://www.amap.com/place/B0FFJ8GR9A",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.914067,
+        "lng": 116.409703,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  },
+  {
+    "id": "mala-skewers",
+    "day": "16",
+    "meal": "왕푸징 복귀 후 간식 대안",
+    "name": "완얼촨촨 왕푸징 다V샤오샹점",
+    "chinese": "玩儿串串(王府井大V小巷美食街店)",
+    "address": "王府井大街200号 工美大厦B1层 大V小巷美食街",
+    "route": "16일 왕푸징에서 저녁을 먹는 경우에만 간식 후보로 보세요. 싼리툰에 남는 날은 이곳까지 되돌아오지 않아요.",
+    "status": "지점·주소는 여행 플랫폼에서 확인했지만, 소개 자료는 냉꼬치를 설명해요. 영상과 같은 따뜻한 마라꼬치인지는 확인되지 않았습니다.",
+    "schedule": "day-16-day16-dinner",
+    "sources": [
+      [
+        "지점·주소 확인",
+        "https://hk.trip.com/restaurant/china/beijing/detail/restaurant-122775446/"
+      ],
+      [
+        "냉꼬치 방식 참고",
+        "https://www.bilibili.com/opus/449939871993474989"
+      ]
+    ],
+    "amap": "https://uri.amap.com/search?keyword=%E7%8E%A9%E5%84%BF%E4%B8%B2%E4%B8%B2%28%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%A4%A7V%E5%B0%8F%E5%B7%B7%E7%BE%8E%E9%A3%9F%E8%A1%97%E5%BA%97%29&city=%E5%8C%97%E4%BA%AC&view=map&src=beijing-trip&callnative=1",
+    "date": "2026-12-16",
+    "checked_on": "2026-12-09",
+    "food": "마라꼬치",
+    "map": {
+      "venueId": "gongmei",
+      "label": "궁메이 빌딩 · 마라꼬치 후보",
+      "lat": 39.909454,
+      "lng": 116.405746,
+      "precision": "building",
+      "note": "궁메이 빌딩 건물 기준 · 지하 1층 다V샤오샹. 따뜻한 꼬치 제공 여부는 확인되지 않았어요.",
+      "source": "https://www.amap.com/place/B0FFGM0377",
+      "coordinateSystem": "WGS84",
+      "sourceCoordinates": {
+        "lat": 39.910858,
+        "lng": 116.411989,
+        "coordinateSystem": "GCJ-02"
+      },
+      "conversionReference": "https://github.com/wandergis/coordtransform"
+    }
+  }
+]

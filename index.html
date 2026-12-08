@@ -6,123 +6,161 @@
 <meta name="theme-color" content="#f5f1e8">
 <meta name="description" content="2026년 12월 13–17일 베이징 여행 가이드">
 <title>베이징 4박 5일 | 베이징 여행</title>
-<link rel="stylesheet" href="style.css?v=20261209-clean-cover">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script defer src="travel-map.js?v=20261209-2"></script>
-<script defer src="beijing-nav.js?v=20261208-1"></script>
+<link rel="stylesheet" href="style.css?v=20261209-cover-edition">
+<script defer src="beijing-nav.js?v=20261209-photo-nav"></script>
+<script defer src="beijing-weather.js?v=3"></script>
+<script defer src="beijing-home.js?v=6"></script>
+<link rel="stylesheet" href="field-guide.css?v=20261209-paper">
+<link rel="stylesheet" href="compact-nav.css?v=20261209-transparent-atlas">
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
-<header class="site-header">
-  <div class="header-inner">
-    <nav class="site-nav" aria-label="주 메뉴">
-      <a href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg><span>홈</span></a><a href="itinerary.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2"/></svg><span>일정</span></a><a href="attractions.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>명소·예약</span></a><a href="prep.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1m-6 9 2 2 4-4"/></svg><span>출국 준비</span></a>
-      <details class="site-more">
-        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>더보기</span></summary>
-        <div class="more-links"><a href="flights.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10l7 3 3 8 8-18ZM10 13l5-5"/></svg><span>항공편</span></a><a href="stay.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7m18 11v-4a3 3 0 0 0-3-3h-6m-9 5h18M7 11V9h5v7H3v-5h4Z"/></svg><span>숙소</span></a><a href="booking.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 10 1.5-3.6A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.4L19 10M3 17h18v-4a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v4Zm2 0v2m14-2v2M7 14h1m8 0h1"/></svg><span>교통·투어</span></a><a href="references.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>베이징 노트</span></a></div>
-      </details>
+<header class="site-header site-header--compact">
+  <div class="compact-nav-layout">
+    <nav class="compact-primary" aria-label="주 메뉴">
+      <a href="index.html" aria-current="page">홈</a>
+      <a href="itinerary.html">일정</a>
+      <a href="attractions.html">명소</a>
+      <a href="food.html">맛집</a>
+      <a href="stay.html">숙소</a>
+      <a href="shopping.html">쇼핑</a>
+      <a href="weather.html">날씨</a>
+      <a href="prep.html">출국 준비</a>
     </nav>
+    <details class="site-more compact-more">
+      <summary>더보기 <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+      <nav class="compact-more-panel" aria-label="추가 여행 정보">
+      <a href="flights.html">항공편</a>
+
+      <a href="booking.html">교통·투어</a>
+      <a href="guide.html#events">겨울 행사</a>
+      <a href="references.html">참고 자료</a>
+      </nav>
+    </details>
   </div>
 </header>
 <main class="home-shell" id="main-content">
-  <section class="trip-cover" aria-labelledby="hTitle">
+<section class="trip-cover" aria-labelledby="hTitle">
     <div class="trip-cover-sheet">
-      <img class="trip-cover-image" src="assets/wangfujing.jpg" width="1600" height="1066" alt="상점 간판과 건물 사이로 사람들이 걷는 베이징 왕푸징의 거리" fetchpriority="high">
-      <div class="cover-edition">
-        <time datetime="2026-12-13">2026.12.13</time>–<time datetime="2026-12-17">17</time>
-        <span>4박 5일</span>
+      <div class="trip-cover-media">
+        <img class="trip-cover-image" src="assets/palace-cover.webp" alt="자금성 태화전과 넓은 앞뜰" fetchpriority="high">
       </div>
-      <h1 id="hTitle"><span class="cover-city" lang="en" aria-hidden="true">BEIJING</span><span class="cover-title">겨울의 베이징</span></h1>
+      <div class="cover-content">
+        <h1 id="hTitle" class="cover-display"><span class="cover-city" lang="en" aria-hidden="true">BEIJING</span><span class="cover-title">겨울의 베이징 <span class="cover-han" lang="zh-Hans">北京</span></span></h1>
+        <p class="cover-edition">
+          <span class="cover-dates"><time datetime="2026-12-13">2026.12.13</time>–<time datetime="2026-12-17">17</time></span>
+          <span class="cover-duration">4박 5일</span>
+        </p>
+        <section class="trip-weather" aria-label="베이징 날씨">
+          <ul class="trip-weather-grid">
+            <li class="trip-weather-card">
+              <a class="trip-weather-select" href="itinerary.html?day=13" aria-describedby="weather-preview-13">
+                <time datetime="2026-12-13">12.13 (일)</time>
+                <span data-weather-icon aria-hidden="true"></span>
+                <span data-weather-condition>예보 확인 중</span>
+                <strong data-weather-temperature></strong>
+                <span class="trip-landmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8h6v13m2 0V4h6v17M7 11h2m-2 4h2m6-8h2m-2 4h2m-2 4h2"/></svg>
+                  <span>왕푸징</span>
+                  <span class="trip-landmark-chinese" lang="zh-Hans">王府井</span>
+                </span>
+              </a>
+              <div class="trip-weather-preview" id="weather-preview-13" role="tooltip">
+                <b>왕푸징 도착</b>
+                <span>15:20 서우두공항 도착</span>
+                <span>선월드 호텔 체크인</span>
+                <span>왕푸징에서 저녁</span>
+              </div>
+            </li>
+            <li class="trip-weather-card">
+              <a class="trip-weather-select" href="itinerary.html?day=14" aria-describedby="weather-preview-14">
+                <time datetime="2026-12-14">12.14 (월)</time>
+                <span data-weather-icon aria-hidden="true"></span>
+                <span data-weather-condition>예보 확인 중</span>
+                <strong data-weather-temperature></strong>
+                <span class="trip-landmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20v-8h3V9h3v3h3V9h3v3h3V9h3v11ZM10 20v-3a2 2 0 0 1 4 0v3"/></svg>
+                  <span>만리장성</span>
+                  <span class="trip-landmark-chinese" lang="zh-Hans">慕田峪长城</span>
+                </span>
+              </a>
+              <div class="trip-weather-preview" id="weather-preview-14" role="tooltip">
+                <b>무톈위 만리장성 · 이화원</b>
+                <span>08:15 왕징 집결 목표</span>
+                <span>08:30 투어 출발</span>
+                <span>무톈위 만리장성 → 이화원</span>
+              </div>
+            </li>
+            <li class="trip-weather-card">
+              <a class="trip-weather-select" href="itinerary.html?day=15" aria-describedby="weather-preview-15">
+                <time datetime="2026-12-15">12.15 (화)</time>
+                <span data-weather-icon aria-hidden="true"></span>
+                <span data-weather-condition>예보 확인 중</span>
+                <strong data-weather-temperature></strong>
+                <span class="trip-landmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-4-4H7ZM5 10v5m14-5v5M3 15h18v5H3Zm8 0v5m2-5v5M12 3v3"/></svg>
+                  <span>자금성</span>
+                  <span class="trip-landmark-chinese" lang="zh-Hans">故宫</span>
+                </span>
+              </a>
+              <div class="trip-weather-preview" id="weather-preview-15" role="tooltip">
+                <b>천안문 · 자금성 · 경산공원</b>
+                <span>오전 천안문 광장</span>
+                <span>10:15 자금성 오문 입장 목표</span>
+                <span>보물관 → 신무문 → 경산공원</span>
+              </div>
+            </li>
+            <li class="trip-weather-card">
+              <a class="trip-weather-select" href="itinerary.html?day=16" aria-describedby="weather-preview-16">
+                <time datetime="2026-12-16">12.16 (수)</time>
+                <span data-weather-icon aria-hidden="true"></span>
+                <span data-weather-condition>예보 확인 중</span>
+                <strong data-weather-temperature></strong>
+                <span class="trip-landmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h18l-3-3H6Zm2-5h14l-3-3H8Zm3-5h8l-4-4Zm-2 5v2m12-2v2M7 17v3m10-3v3M4 21h16"/></svg>
+                  <span>천단공원</span>
+                  <span class="trip-landmark-chinese" lang="zh-Hans">天坛</span>
+                </span>
+              </a>
+              <div class="trip-weather-preview" id="weather-preview-16" role="tooltip">
+                <b>천단공원 · 첸먼</b>
+                <span>오전 천단공원 기년전</span>
+                <span>오후 첸먼·다스란</span>
+                <span>북경대는 입장 승인 시 방문</span>
+              </div>
+            </li>
+            <li class="trip-weather-card">
+              <a class="trip-weather-select" href="itinerary.html?day=17" aria-describedby="weather-preview-17">
+                <time datetime="2026-12-17">12.17 (목)</time>
+                <span data-weather-icon aria-hidden="true"></span>
+                <span data-weather-condition>예보 확인 중</span>
+                <strong data-weather-temperature></strong>
+                <span class="trip-landmark">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10h20L18 6H6Zm3 0v11m14-11v11M2 21h20M8 21v-6h8v6M4 6h16M9 3h6"/></svg>
+                  <span>둥쓰 후퉁</span>
+                  <span class="trip-landmark-chinese" lang="zh-Hans">东四胡同</span>
+                </span>
+              </a>
+              <div class="trip-weather-preview" id="weather-preview-17" role="tooltip">
+                <b>체크아웃 · 귀국</b>
+                <span>오전 둥쓰 후퉁 산책 · 선택</span>
+                <span>11:15 호텔 출발 목표</span>
+                <span>15:35 서우두발 OZ334</span>
+              </div>
+            </li>
+          </ul>
+          <p class="trip-weather-note" role="status">왕푸징 현지 기준 · 최고 / 최저 기온 · Open-Meteo</p>
+          <noscript><p>날씨를 보려면 JavaScript를 켜세요.</p></noscript>
+        </section>
+      </div>
+      <div class="cover-photo-picker" role="group" aria-label="표지 사진 선택" hidden>
+        <button type="button" data-photo="assets/palace-cover.webp" data-alt="자금성 태화전과 넓은 앞뜰" aria-pressed="true">자금성</button>
+        <button type="button" data-photo="assets/wall-cover.webp" data-alt="산 능선을 따라 이어진 무톈위 만리장성" aria-pressed="false">만리장성</button>
+        <button type="button" data-photo="assets/temple-cover.webp" data-alt="천단공원 기년전과 흰 돌계단" aria-pressed="false">천단공원</button>
+      </div>
     </div>
   </section>
 
-  <section class="quick-grid" aria-label="여행 정보 바로가기">
-    <a class="quick-card" href="flights.html">
-      <span class="quick-copy"><span>항공편</span><strong>OZ333 / OZ334</strong><small>인천 ↔ 베이징 서우두</small></span>
-      <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
-    </a>
-    <a class="quick-card" href="stay.html#confirmed-stay">
-      <span class="quick-copy"><span>숙소</span><strong>선월드 호텔 왕푸징</strong><small>12월 13일 체크인 · 17일 체크아웃</small></span>
-      <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
-    </a>
-    <a class="quick-card" href="booking.html#wall-tour">
-      <span class="quick-copy"><span>근교 투어</span><strong>만리장성 · 이화원</strong><small>SUNNYTOUR · 08:30 왕징 출발</small></span>
-      <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
-    </a>
-    <a class="quick-card" href="prep.html#apps">
-      <span class="quick-copy"><span>현지 앱</span><strong>지도 · 결제 · 배달</strong><small>고덕지도 · 알리페이 · 위챗 · 메이투안</small></span>
-      <span class="quick-arrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></span>
-    </a>
-  </section>
-
-  <section class="home-plan" id="trip-days" aria-labelledby="trip-days-title">
-    <header class="section-head">
-      <div><h2 id="trip-days-title">날짜별 일정</h2><p>왕푸징에서 출발하는 4박 5일 동선입니다.</p></div>
-      <div class="section-actions"><a class="text-link" href="#worldMap">지도 보기</a><a class="text-link" href="itinerary.html">전체 일정·시간표 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a></div>
-    </header>
-    <div class="home-plan-grid">
-      <ol class="home-days">
-        <li><a class="home-day" href="day-13.html">
-          <span class="home-day-date"><strong>13</strong>일요일</span>
-          <img src="assets/wangfujing.jpg" loading="lazy" alt="" width="72" height="60">
-          <span class="home-day-copy"><strong>왕푸징 도착</strong><small>15:20 서우두 도착 후 선월드 체크인.</small></span>
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg>
-        </a></li>
-        <li><a class="home-day" href="day-14.html">
-          <span class="home-day-date"><strong>14</strong>월요일</span>
-          <img src="assets/wall.jpg" loading="lazy" alt="" width="72" height="60">
-          <span class="home-day-copy"><strong>무톈위 만리장성 · 이화원</strong><small>왕징 집결 후 무톈위 만리장성과 이화원.</small></span>
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg>
-        </a></li>
-        <li><a class="home-day" href="day-15.html">
-          <span class="home-day-date"><strong>15</strong>화요일</span>
-          <img src="assets/forbidden-city.jpg" loading="lazy" alt="" width="72" height="60">
-          <span class="home-day-copy"><strong>천안문 · 자금성 · 경산공원</strong><small>베이징 중앙축을 남쪽 오문부터 걷는 날.</small></span>
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg>
-        </a></li>
-        <li><a class="home-day" href="day-16.html">
-          <span class="home-day-date"><strong>16</strong>수요일</span>
-          <img src="assets/temple.jpg" loading="lazy" alt="" width="72" height="60">
-          <span class="home-day-copy"><strong>천단공원 · 첸먼</strong><small>기년전과 다스란. 학교 승인 시 오후 북경대 방문.</small></span>
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg>
-        </a></li>
-        <li><a class="home-day" href="day-17.html">
-          <span class="home-day-date"><strong>17</strong>목요일</span>
-          <img src="assets/wangfujing.jpg" loading="lazy" alt="" width="72" height="60">
-          <span class="home-day-copy"><strong>체크아웃 · 귀국</strong><small>선월드에서 11:15 출발 목표. 15:35 서우두 출발.</small></span>
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg>
-        </a></li>
-      </ol>
-      <section class="home-map-panel" id="worldMap" aria-labelledby="home-map-title">
-        <header class="map-header"><h3 id="home-map-title"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"/></svg> 여행 지도</h3><a href="beijing-trip.kml?v=20261209-1" download>KML 내려받기</a></header>
-        <div class="map-filters" hidden aria-label="지도 날짜 선택">
-          <button type="button" data-map-day="0" aria-pressed="true">전체</button>
-        <button type="button" data-map-day="13" aria-pressed="false">13일</button>
-        <button type="button" data-map-day="14" aria-pressed="false">14일</button>
-        <button type="button" data-map-day="15" aria-pressed="false">15일</button>
-        <button type="button" data-map-day="16" aria-pressed="false">16일</button>
-        <button type="button" data-map-day="17" aria-pressed="false">17일</button>
-        </div>
-        <div id="homeMap" aria-label="베이징 전체 동선 지도"></div>
-        <p class="map-caption">핀을 누르면 일차별 일정으로 이동합니다. 연결선은 방문 순서입니다.</p>
-      </section>
-    </div>
-  </section>
-
-  <section class="home-bookings" aria-labelledby="reservation-title">
-    <header class="section-head">
-      <div><h2 id="reservation-title">예약과 준비 현황</h2><p>항공편과 숙소는 확정됐습니다.</p></div>
-      <a class="text-link" href="prep.html#reservations">준비 체크리스트 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></a>
-    </header>
-    <div class="decision-strip">
-      <a class="decision-ticket" href="flights.html"><span class="status done">예약 완료</span><h3>항공편과 선월드</h3><p>OZ333·OZ334와 선월드 왕푸징 4박.</p></a>
-      <a class="decision-ticket" href="attractions.html#palace"><span class="status pending">12.08 · 21:00 KST</span><h3>자금성 실명 예매</h3><p>12월 15일 오전권 두 장.</p></a>
-      <a class="decision-ticket" href="booking.html#wall-tour"><span class="status done">12.14 · 투어 출발 확정</span><h3>무톈위 투어</h3><p>개별 바우처와 케이블카 옵션 확인.</p></a>
-      <a class="decision-ticket" href="attractions.html#pku"><span class="status pending">회신 필요</span><h3>북경대 입장</h3><p>12월 16일 오후 캠퍼스 방문 문의.</p></a>
-    </div>
-  </section>
 </main>
-<footer class="beijing-footer"><span>베이징 여행 · 2026.12.13–17</span><a href="references.html#photo-credits">사진 출처</a></footer>
 </body>
 </html>

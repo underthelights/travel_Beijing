@@ -1,0 +1,38 @@
+@font-face {
+  font-family: Manrope;
+  src: url("assets/fonts/Manrope-Latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.itinerary-page {
+  color-scheme: dark;
+  --paper: #101817;
+  --surface: #182221;
+  --ink: #eef2ed;
+  --muted: #b4c2bc;
+  --line: #344640;
+  --rule: #4b5b55;
+  --wash: #24332f;
+  --accent: #f0a28d;
+  --accent-dark: #ffc2ad;
+  --radius: .8rem;
+  --itinerary-width: min(calc(100% - clamp(16px, 5vw, 72px)), 1360px);
+  --itinerary-title: clamp(1.8rem, 3vw, 2.5rem);
+  --itinerary-section: clamp(1.35rem, 2vw, 1.65rem);
+  --itinerary-subtitle: 1.0625rem;
+  --itinerary-detail: .9375rem;
+  --itinerary-ui: .875rem;
+  --itinerary-label: .8125rem;
+  --itinerary-medium: 500;
+  --itinerary-semibold: 620;
+  --itinerary-bold: 680;
+  --itinerary-type: Manrope, var(--font-ui);
+  --schedule-card: linear-gradient(145deg, #263234, #182324);
+  --schedule-metrics: linear-gradient(145deg, #2b3931, #182823);
+  --schedule-edge: #a4aeb43f;
+  font-family: var(--itinerary-type);
+  line-height: 1.56;
+}

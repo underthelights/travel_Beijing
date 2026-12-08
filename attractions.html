@@ -3,37 +3,230 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f1e8">
+<meta name="theme-color" content="#101817">
 <meta name="description" content="2026년 12월 13–17일 베이징 여행 가이드">
 <title>베이징 명소와 예약 | 베이징 여행</title>
-<link rel="stylesheet" href="style.css?v=20261209-clean-cover">
-<script defer src="beijing-nav.js?v=20261208-1"></script>
+<link rel="stylesheet" href="style.css?v=20261209-paper">
+<script defer src="beijing-nav.js?v=20261209-attractions"></script>
+<link rel="stylesheet" href="field-guide.css?v=20261209-paper">
+<link rel="stylesheet" href="compact-nav.css?v=20261209-photo-nav">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="palace-map.css?v=4">
+<link rel="stylesheet" href="schedule-theme.css">
+<link rel="stylesheet" href="guide-map.css?v=5">
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script defer src="travel-map.js?v=20261209-integrated-route"></script>
+<script defer src="palace-map.js?v=3"></script>
+<script defer src="guide-places.js?v=4"></script>
+<script defer src="guide-map.js?v=5"></script>
 </head>
-<body class="beijing-secondary">
+<body class="beijing-secondary magazine-issue review-page itinerary-page">
 <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
-<header class="site-header">
-  <div class="header-inner">
-    <nav class="site-nav" aria-label="주 메뉴">
-      <a href="index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg><span>홈</span></a><a href="itinerary.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 15h2m4 0h2"/></svg><span>일정</span></a><a href="attractions.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>명소·예약</span></a><a href="prep.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1m-6 9 2 2 4-4"/></svg><span>출국 준비</span></a>
-      <details class="site-more">
-        <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>더보기</span></summary>
-        <div class="more-links"><a href="flights.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 3 10l7 3 3 8 8-18ZM10 13l5-5"/></svg><span>항공편</span></a><a href="stay.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V7m18 11v-4a3 3 0 0 0-3-3h-6m-9 5h18M7 11V9h5v7H3v-5h4Z"/></svg><span>숙소</span></a><a href="booking.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 10 1.5-3.6A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.4L19 10M3 17h18v-4a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v4Zm2 0v2m14-2v2M7 14h1m8 0h1"/></svg><span>교통·투어</span></a><a href="references.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg><span>베이징 노트</span></a></div>
-      </details>
+<header class="site-header site-header--compact">
+  <div class="compact-nav-layout">
+    <nav class="compact-primary" aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="itinerary.html">일정</a>
+      <a href="attractions.html" aria-current="page">명소</a>
+      <a href="food.html">맛집</a>
+      <a href="stay.html">숙소</a>
+      <a href="shopping.html">쇼핑</a>
+      <a href="weather.html">날씨</a>
+      <a href="prep.html">출국 준비</a>
     </nav>
+    <details class="site-more compact-more">
+      <summary>더보기 <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+      <nav class="compact-more-panel" aria-label="추가 여행 정보">
+      <a href="flights.html">항공편</a>
+      <a href="booking.html">교통·투어</a>
+      <a href="guide.html#events">겨울 행사</a>
+      <a href="references.html">참고 자료</a>
+      </nav>
+    </details>
   </div>
 </header>
-<main id="main-content" class="wrap attraction-page">
-<div class="intro notes-hero"><p class="kicker">12월 13~17일</p><h1>베이징 명소와 예약</h1><p class="lede">자금성과 천안문은 사전 확인이 필요하고, 북경대는 평일 입장 승인부터 확인해야 합니다.</p></div>
-<nav class="prep-nav" aria-label="명소 예약 안내 바로가기">
-  <a href="#square-guide">천안문 광장</a><a href="#palace-guide">자금성</a><a href="#park-guide">천단·경산공원</a><a href="#pku">북경대</a>
-</nav>
-<section class="research-section guide-reservation" id="square-guide" aria-labelledby="square-guide-title">
-  <h2 id="square-guide-title">천안문 광장 무료 예약</h2>
-  <p class="guide-meta">방문 12월 15일 화요일 · 예약 12월 8~14일 · 여권 원본 2개</p>
-  <p>베이징시 안내에 따르면 한국 번호를 쓰는 여행자는 위챗 미니프로그램에서 예약할 수 있습니다. 공식 예약 웹페이지는 중국 외 번호 인증을 지원하지 않는다고 안내합니다.</p>
+<main id="main-content" class="wrap magazine-page attraction-page review-shell">
+<section class="guide-atlas guide-desk" id="route-map" aria-labelledby="chapter-title">
+  <div class="guide-atlas-scene guide-desk-scene">
+    <header class="guide-desk-head">
+      <h1 id="chapter-title">베이징 명소 · 현장 지도</h1>
+      <a data-guide-itinerary href="itinerary.html?day=15">15일 전체 일정 ↗</a>
+    </header>
+    <div class="guide-desk-dates" role="group" aria-label="현장 지도 보기">
+      <button type="button" data-guide-day="13" aria-pressed="false"><time datetime="2026-12-13">12.13 일</time><span>도착 · 왕푸징</span></button>
+      <button type="button" data-guide-day="14" aria-pressed="false"><time datetime="2026-12-14">12.14 월</time><span>무톈위 · 이화원</span></button>
+      <button type="button" data-guide-day="15" aria-pressed="true"><time datetime="2026-12-15">12.15 화</time><span>자금성 · 경산공원</span></button>
+      <button type="button" data-guide-day="16" aria-pressed="false"><time datetime="2026-12-16">12.16 수</time><span>천단 · 첸먼</span></button>
+      <button type="button" data-guide-day="17" aria-pressed="false"><time datetime="2026-12-17">12.17 목</time><span>후퉁 · 귀국</span></button>
+      <button class="guide-view-extra" type="button" data-guide-day="all" aria-pressed="false">5일 전체</button>
+      <button class="guide-view-extra guide-view-video" type="button" data-guide-day="video" aria-pressed="false">영상 속 장소</button>
+      <button class="guide-view-extra" type="button" data-guide-day="food" aria-pressed="false">식사 동선</button>
+    </div>
+    <nav class="guide-day-variants" aria-label="16일 동선 선택" data-guide-variants hidden>
+      <a href="?view=art16#route-map" data-guide-variant="art16">추천 · 798·751 → 스차하이</a>
+      <a href="?view=campus16#route-map" data-guide-variant="campus16">대학 굿즈 → 스차하이</a>
+      <a href="?day=16#route-map" data-guide-variant="16">천단 → 첸먼</a>
+    </nav>
+    <div class="guide-desk-layout">
+      <div class="guide-route-pane">
+        <div id="guideMap" aria-label="선택한 날짜의 방문지 지도"></div>
+        <nav class="guide-stop-strip" aria-label="지도에서 볼 장소" data-guide-stops hidden></nav>
+        <nav class="guide-option-strip" aria-label="선택 방문지" data-guide-options hidden>
+          <span aria-hidden="true">선택 방문지</span>
+          <div class="guide-stop-strip" data-guide-option-buttons></div>
+        </nav>
+      </div>
+      <aside class="guide-pin-details" aria-label="장소 상세와 추천 비교">
+        <section class="guide-comparison" data-guide-comparison hidden aria-labelledby="guide-comparison-title">
+          <header>
+            <h2 id="guide-comparison-title">17일 오전 추천 순서</h2>
+            <p>선월드 호텔 왕복 · 10:20 호텔 복귀 · 11:15 공항 출발</p>
+          </header>
+          <ol data-guide-departure-choices></ol>
+          <h3>북경대·칭화대는 16일 오후 대안</h3>
+          <ul data-guide-campus-choices></ul>
+          <details>
+            <summary>왕복 시간 산정 기준</summary>
+            <p>호텔 현관 부근과 각 핀을 연결한 <a href="https://routing.openstreetmap.de/">OpenStreetMap 도로 경로</a>의 왕복 모델값에 여유를 더했습니다. 도보 모델은 5~33분입니다. 대학의 차량 모델은 33~34분이며, 표시한 60~90분에는 호출·정체에 대비한 여유가 포함됩니다. 실시간 교통 예측은 아니며 관람·입장 대기 시간은 별도입니다.</p>
+          </details>
+        </section>
+        <div data-guide-selected>
+        <button class="guide-return-comparison" type="button" data-guide-return-comparison hidden>← 17일 추천 순서</button>
+        <div class="guide-pin-head">
+          <div>
+            <p data-guide-pin-position></p>
+            <h2 id="guide-pin-name" aria-live="polite">지도 핀을 선택하세요</h2>
+            <span lang="zh-Hans" data-guide-pin-chinese></span>
+          </div>
+          <a data-guide-pin-map href="attractions.html#route-map" hidden>고덕지도 ↗</a>
+        </div>
+        <dl class="guide-pin-facts" hidden>
+          <div data-guide-hotel-roundtrip hidden><dt>호텔 왕복</dt><dd></dd></div>
+          <div><dt>입구·접근</dt><dd data-guide-access></dd></div>
+          <div><dt>예약·입장</dt><dd data-guide-admission></dd></div>
+          <div><dt>관람·이동</dt><dd data-guide-walk></dd></div>
+        </dl>
+        <div class="guide-pin-story" data-guide-story hidden>
+          <p data-guide-description></p>
+          <p class="guide-pin-note" data-guide-note hidden></p>
+          <div data-guide-references></div>
+        </div>
+        <section class="guide-nearby" aria-labelledby="guide-nearby-title" hidden>
+          <h3 id="guide-nearby-title">근처에서 먹을 곳</h3>
+          <ul data-guide-food></ul>
+        </section>
+        <div class="guide-pin-actions" hidden>
+          <button type="button" data-guide-palace-open hidden>자금성 내부 지도</button>
+          <a data-guide-pin-source></a>
+        </div>
+        </div>
+        <noscript><p><a href="#review-board-title">명소별 예약</a> · <a href="#video-places">영상 속 장소</a> · <a href="food.html">식당 안내</a></p></noscript>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="review-board" aria-labelledby="review-board-title">
+  <h2 id="review-board-title">방문 전 확인</h2>
+  <div class="review-lanes">
+    <section class="board-lane"><h3>사전 예약</h3><ul><li><a href="#square-guide">천안문 광장</a></li><li><a href="#palace-guide">자금성 오전권</a></li><li><a href="#palace-reservation-result">자금성 주문 확인</a></li></ul></section>
+    <section class="board-lane"><h3>관람·동선</h3><ul><li><a href="#route-map">현장 지도</a></li><li><a href="#palace-interior-map">자금성 내부 지도</a></li><li><a href="#park-guide">천단·경산공원</a></li><li><a href="#attractions-title">명소별 입장 조건</a></li></ul></section>
+    <section class="board-lane"><h3>별도 확인</h3><ul><li><a href="#pku">북경대 입장</a></li><li><a href="booking.html#sunny-tour">만리장성 투어</a></li></ul></section>
+  </div>
+</section>
+<nav class="field-context" aria-label="관련 여행 정보"><a href="#route-map">지도에서 장소 찾기<span aria-hidden="true">↑</span></a><a href="guide.html#events">겨울 행사<span aria-hidden="true">↗</span></a></nav>
+<section class="field-section" id="video-places" aria-labelledby="video-places-title">
+  <div class="field-heading"><h2 id="video-places-title">영상에서 본 베이징</h2><p>중국어 상호를 복사하거나 고덕지도를 열 수 있습니다. 촬영 지점이 확인되지 않은 곳은 함께 들르기 좋은 지점을 표시했습니다.</p></div>
+  <details class="story-fold" open>
+    <summary><span>보내주신 영상 속 7곳</span><small>798·싼리툰 / 후퉁·왕푸징</small></summary>
+    <div class="story-content">
+      <p><strong>798 반나절</strong>은 나가소관 → 798 전시 → 티안 로스트 → 싼리툰 저녁으로 묶을 수 있습니다. <strong>15일 자금성 이후</strong>에는 난뤄구샹으로 가는 북쪽 코스와 푸쉬안 호텔·왕푸징으로 돌아가는 코스 중 하나를 고르세요.</p>
+      <dl class="field-key-values">
+          <div id="video-798" data-video-coordinates="39.98294,116.48978">
+            <dt><span class="trip-phrase"><strong>798 예술지구</strong> <span class="phrase-text" lang="zh-Hans">北京798艺术区</span> <button class="phrase-copy" type="button" aria-label="798 예술지구 검색어 복사">복사</button></span></dt>
+            <dd>동북쪽 반나절 코스로 잡으세요. 전시를 보고 근처에서 점심과 커피까지 묶기 좋습니다.<div class="field-links"><a href="#route-map" data-focus-video="video-798" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC798%E8%89%BA%E6%9C%AF%E5%8C%BA&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://korean.beijing.gov.cn/specials/240tour/index.html">베이징시 관광 안내 ↗</a> <a href="https://www.youtube.com/watch?v=49zzb6g84Tc&amp;t=249s">한국 여행 영상 04:09 ↗</a></div></dd>
+          </div>
+          <div id="video-naja" data-video-coordinates="39.986388,116.487692">
+            <dt><span class="trip-phrase"><strong>나가소관 798점</strong> <span class="phrase-text" lang="zh-Hans">那家小馆(798艺术区店)</span> <button class="phrase-copy" type="button" aria-label="나가소관 798점 검색어 복사">복사</button></span></dt>
+            <dd>798에서 식사하려면 이 지점이 편합니다. 보내주신 목록에는 촬영 지점이 적혀 있지 않아 798점은 동선상 추천입니다.<div class="field-links"><a href="#route-map" data-focus-video="video-naja" hidden>지도에서 보기 ↑</a> <a href="https://www.amap.com/place/B000A85P01">고덕지도 ↗</a> <a href="https://www.amap.com/place/B000A85P01">고덕 지도 지점 안내 ↗</a></div></dd>
+          </div>
+          <div id="video-tianroast" data-video-coordinates="39.983874,116.490308" data-pin-note="798 중앙광장 기준 · 매장 정확한 좌표 미확인">
+            <dt><span class="trip-phrase"><strong>티안 로스트 커피 798점</strong> <span class="phrase-text" lang="zh-Hans">TIANROAST COFFEE(798二店)</span> <button class="phrase-copy" type="button" aria-label="티안 로스트 커피 798점 검색어 복사">복사</button></span></dt>
+            <dd>대천당대예술센터 쪽 카페를 추천합니다. 751 체험관도 있어 영상에서 방문한 지점은 목록만으로 확인할 수 없습니다. <small class="attraction-pin-note">798 중앙광장 기준 · 매장 정확한 좌표 미확인</small><div class="field-links"><a href="#route-map" data-focus-video="video-tianroast" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=TIANROAST+COFFEE%28798%E4%BA%8C%E5%BA%97%29&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://gs.ctrip.com/html5/you/foods/fooddetail/1/122745937.html">798점 매장 안내 ↗</a> <a href="https://uri.amap.com/search?keyword=TIANROAST%E5%92%96%E5%95%A1%E4%BD%93%E9%AA%8C%E9%A6%86%28751%E5%BA%97%29&amp;city=beijing">751 체험관 위치 ↗</a></div></dd>
+          </div>
+          <div id="video-lijiang" data-video-coordinates="39.942158,116.446372">
+            <dt><span class="trip-phrase"><strong>인앤아웃 리장 테마 레스토랑</strong> <span class="phrase-text" lang="zh-Hans">一坐一忘丽江主题餐厅(三里屯店)</span> <button class="phrase-copy" type="button" aria-label="인앤아웃 리장 테마 레스토랑 검색어 복사">복사</button></span></dt>
+            <dd>798에서 나온 뒤 싼리툰으로 이동할 때 저녁 후보입니다. 리장·윈난 요리가 먹고 싶을 때 고르세요. 촬영 지점은 확인되지 않아 싼리툰점을 안내합니다.<div class="field-links"><a href="#route-map" data-focus-video="video-lijiang" hidden>지도에서 보기 ↑</a> <a href="https://www.amap.com/place/B0FFFCIRZP">고덕지도 ↗</a> <a href="https://bj.city8.com/cater/889ud381kcezb10394">싼리툰점 정보 ↗</a></div></dd>
+          </div>
+          <div id="video-nanluo" data-video-coordinates="39.932243,116.396920" data-pin-note="난뤄구샹 남쪽 입구">
+            <dt><span class="trip-phrase"><strong>후통 옛골목 · 난뤄구샹</strong> <span class="phrase-text" lang="zh-Hans">南锣鼓巷</span> <button class="phrase-copy" type="button" aria-label="후통 옛골목 · 난뤄구샹 검색어 복사">복사</button></span></dt>
+            <dd>15일 경산공원 관람을 마치고 북쪽으로 더 갈 때 넣으세요. 팡좐창 자장면 본점이나 스차하이를 같은 방향으로 묶을 수 있습니다. <small class="attraction-pin-note">난뤄구샹 남쪽 입구</small><div class="field-links"><a href="#route-map" data-focus-video="video-nanluo" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=%E5%8D%97%E9%94%A3%E9%BC%93%E5%B7%B7&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://korean.beijing.gov.cn/specials/240tour/index.html">베이징시 관광 안내 ↗</a> <a href="https://www.youtube.com/watch?v=Evmrp-c6GK4">한국 유튜브 일정 ↗</a></div></dd>
+          </div>
+          <div id="video-puxuan" data-video-coordinates="39.922190,116.403938">
+            <dt><span class="trip-phrase"><strong>더 푸쉬안 호텔 애프터눈 티</strong> <span class="phrase-text" lang="zh-Hans">北京璞瑄酒店</span> <button class="phrase-copy" type="button" aria-label="더 푸쉬안 호텔 애프터눈 티 검색어 복사">복사</button></span></dt>
+            <dd>15일 자금성·경산공원 뒤 왕푸징으로 돌아가는 쪽에 넣으세요. 호텔 4층 로비 라운지에서 애프터눈 티를 운영합니다.<div class="field-links"><a href="#route-map" data-focus-video="video-puxuan" hidden>지도에서 보기 ↑</a> <a href="https://www.amap.com/place/B0FFILFAOS">고덕지도 ↗</a> <a href="https://thepuxuan.com/en/beijing-wangfujing-luxury-hotel-dining/lobby-lounge/">호텔 공식 메뉴·예약 안내 ↗</a></div></dd>
+          </div>
+          <div id="video-xinjingxi" data-video-coordinates="39.915288,116.405551">
+            <dt><span class="trip-phrase"><strong>신징시 베이징 솬러우</strong> <span class="phrase-text" lang="zh-Hans">新京熹·北京涮肉(北京王府井银泰in88店)</span> <button class="phrase-copy" type="button" aria-label="신징시 베이징 솬러우 검색어 복사">복사</button></span></dt>
+            <dd>왕푸징으로 돌아온 날 양고기 솬러우 저녁 후보입니다. 798 뒤 싼리툰을 갈 경우 야오라이점도 있으며, 영상의 촬영 지점은 확인되지 않았습니다.<div class="field-links"><a href="#route-map" data-focus-video="video-xinjingxi" hidden>지도에서 보기 ↑</a> <a href="https://www.amap.com/place/B0I627GLOD">고덕지도 ↗</a> <a href="https://www.jingyu2020.com/h-col-110.html">브랜드 공식 지점 목록 ↗</a> <a href="https://gs.ctrip.com/html5/you/foods/fooddetail/1/25043528.html">싼리툰 야오라이점 ↗</a></div></dd>
+          </div>
+      </dl>
+    </div>
+  </details>
+  <details class="story-fold" open>
+    <summary><span>한국 방송·유튜브에서 확인한 장소</span><small>영상 또는 방송 원본 링크 포함</small></summary>
+    <div class="story-content">
+      <dl class="field-key-values">
+          <div id="video-fang" data-video-coordinates="39.936669,116.393583" data-pin-note="팡좐창후퉁 1호 인근">
+            <dt><span class="trip-phrase"><strong>팡좐창 69호 자장면 본점</strong> <span class="phrase-text" lang="zh-Hans">方砖厂胡同1号 方砖厂69号炸酱面</span> <button class="phrase-copy" type="button" aria-label="팡좐창 69호 자장면 본점 검색어 복사">복사</button></span></dt>
+            <dd>난뤄구샹 산책 중 들르는 한 끼. 첸먼점과 위치가 다릅니다. <small class="attraction-pin-note">팡좐창후퉁 1호 인근</small><div class="field-links"><a href="#route-map" data-focus-video="video-fang" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%82%E8%83%A1%E5%90%8C1%E5%8F%B7+%E6%96%B9%E7%A0%96%E5%8E%8269%E5%8F%B7%E7%82%B8%E9%85%B1%E9%9D%A2&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=1BU_OtN_PA0&amp;t=51s">JTBC 톡파원 25시 00:51 ↗</a> <a href="https://guide.michelin.com/en/beijing-municipality/beijing/restaurant/no-69-fangzhuanchang-zhajiangmian">미쉐린 본점 안내 ↗</a></div></dd>
+          </div>
+          <div id="video-shichahai" data-video-coordinates="39.940499,116.378886">
+            <dt><span class="trip-phrase"><strong>스차하이</strong> <span class="phrase-text" lang="zh-Hans">什刹海</span> <button class="phrase-copy" type="button" aria-label="스차하이 검색어 복사">복사</button></span></dt>
+            <dd>15일 북쪽 후퉁을 선택했다면 난뤄구샹과 묶으세요.<div class="field-links"><a href="#route-map" data-focus-video="video-shichahai" hidden>지도에서 보기 ↑</a> <a href="https://ditu.amap.com/place/B000A7O5PK">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=9q5P4WakbYk">한국 여행 유튜브 ↗</a></div></dd>
+          </div>
+          <div id="video-siji-wangjing" data-video-coordinates="39.999268,116.456171">
+            <dt><span class="trip-phrase"><strong>사계민복 왕징점</strong> <span class="phrase-text" lang="zh-Hans">四季民福烤鸭店(望京店)</span> <button class="phrase-copy" type="button" aria-label="사계민복 왕징점 검색어 복사">복사</button></span></dt>
+            <dd>14일 왕징 집결 후 근교 투어로 출발하므로 오전에 끼워 넣기 어렵습니다. 저녁에 왕징으로 돌아오는 경우에만 고려하세요.<div class="field-links"><a href="#route-map" data-focus-video="video-siji-wangjing" hidden>지도에서 보기 ↑</a> <a href="https://ditu.amap.com/place/B000A87TOE">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=Evmrp-c6GK4">영상 설명란 지점 명시 ↗</a></div></dd>
+          </div>
+          <div id="video-henjiu" data-video-coordinates="39.913742,116.405983" data-pin-note="왕푸징 APM 건물 기준">
+            <dt><span class="trip-phrase"><strong>헌지우이치엔 양꼬치</strong> <span class="phrase-text" lang="zh-Hans">很久以前羊肉串(北京王府井apm店)</span> <button class="phrase-copy" type="button" aria-label="헌지우이치엔 양꼬치 검색어 복사">복사</button></span></dt>
+            <dd>13일 왕푸징 APM에서 저녁을 먹기 좋습니다. 안내한 APM점은 숙소 동선에 맞춘 지점입니다. <small class="attraction-pin-note">왕푸징 APM 건물 기준</small><div class="field-links"><a href="#route-map" data-focus-video="video-henjiu" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2%28%E5%8C%97%E4%BA%AC%E7%8E%8B%E5%BA%9C%E4%BA%95apm%E5%BA%97%29&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=9q5P4WakbYk">한국 여행 유튜브 ↗</a> <a href="food.html#lamb-skewers">현재 맛집 가이드 ↗</a></div></dd>
+          </div>
+          <div id="video-mutianyu" data-video-coordinates="40.41643,116.53790" data-pin-note="무톈위 매표소 기준">
+            <dt><span class="trip-phrase"><strong>무톈위 만리장성</strong> <span class="phrase-text" lang="zh-Hans">慕田峪长城</span> <button class="phrase-copy" type="button" aria-label="무톈위 만리장성 검색어 복사">복사</button></span></dt>
+            <dd>14일에 잡힌 만리장성 방문지입니다. <small class="attraction-pin-note">무톈위 매표소 기준</small><div class="field-links"><a href="#route-map" data-focus-video="video-mutianyu" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=%E6%85%95%E7%94%B0%E5%B3%AA%E9%95%BF%E5%9F%8E&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=9q5P4WakbYk">한국 여행 유튜브 ↗</a> <a href="itinerary.html?day=14">14일 일정 ↗</a></div></dd>
+          </div>
+          <div id="video-sanlitun" data-video-coordinates="39.93356,116.44819" data-pin-note="타이구리 남구 기준">
+            <dt><span class="trip-phrase"><strong>싼리툰</strong> <span class="phrase-text" lang="zh-Hans">三里屯太古里</span> <button class="phrase-copy" type="button" aria-label="싼리툰 검색어 복사">복사</button></span></dt>
+            <dd>798·티안 로스트를 선택한 날 저녁 또는 쇼핑을 이어가기 좋습니다. <small class="attraction-pin-note">타이구리 남구 기준</small><div class="field-links"><a href="#route-map" data-focus-video="video-sanlitun" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=%E4%B8%89%E9%87%8C%E5%B1%AF%E5%A4%AA%E5%8F%A4%E9%87%8C&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=49zzb6g84Tc&amp;t=190s">한국 여행 영상 03:10 ↗</a></div></dd>
+          </div>
+          <div id="video-jingshan" data-video-coordinates="39.922076,116.390518" data-pin-note="경산공원 남문">
+            <dt><span class="trip-phrase"><strong>경산공원</strong> <span class="phrase-text" lang="zh-Hans">景山公园南门</span> <button class="phrase-copy" type="button" aria-label="경산공원 검색어 복사">복사</button></span></dt>
+            <dd>15일 자금성 신무문에서 나온 뒤 들르는 기존 코스입니다. <small class="attraction-pin-note">경산공원 남문</small><div class="field-links"><a href="#route-map" data-focus-video="video-jingshan" hidden>지도에서 보기 ↑</a> <a href="https://uri.amap.com/search?keyword=%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD%E5%8D%97%E9%97%A8&amp;city=beijing&amp;callnative=1">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=49zzb6g84Tc&amp;t=409s">한국 여행 영상 06:49 ↗</a> <a href="itinerary.html?day=15">15일 일정 ↗</a></div></dd>
+          </div>
+          <div id="video-moonriver" data-video-coordinates="39.919350,116.669789" data-pin-note="웨량허타운 기준">
+            <dt><span class="trip-phrase"><strong>웨량허타운 야시장</strong> <span class="phrase-text" lang="zh-Hans">月亮河小镇夜市</span> <button class="phrase-copy" type="button" aria-label="웨량허타운 야시장 검색어 복사">복사</button></span></dt>
+            <dd>퉁저우 쪽이라 이번 도심 코스에서는 이동을 따로 잡아야 합니다. 12월 여행일의 개장 여부는 확인되지 않았습니다. <small class="attraction-pin-note">웨량허타운 기준</small><div class="field-links"><a href="#route-map" data-focus-video="video-moonriver" hidden>지도에서 보기 ↑</a> <a href="https://amap.com/place/B000A7R6IT">고덕지도 ↗</a> <a href="https://www.youtube.com/watch?v=1BU_OtN_PA0&amp;t=844s">JTBC 톡파원 25시 14:04 ↗</a> <a href="https://korean.beijing.gov.cn/consuminginbeijing/onedayinbeijing/sleeplessinbeijing/updatesofnighttimeconsumption/202506/t20250607_4108372.html">베이징시 야시장 안내 ↗</a></div></dd>
+          </div>
+          <div id="video-goldenmask" data-video-coordinates="39.866003,116.492339">
+            <dt><span class="trip-phrase"><strong>금면왕조 공연장</strong> <span class="phrase-text" lang="zh-Hans">北京欢乐谷华侨城大剧院</span> <button class="phrase-copy" type="button" aria-label="금면왕조 공연장 검색어 복사">복사</button></span></dt>
+            <dd>KBS 배틀트립 베이징 편에 소개된 공연입니다. 이번 방문일 공연 시간과 판매 여부는 확인되지 않았습니다.<div class="field-links"><a href="#route-map" data-focus-video="video-goldenmask" hidden>지도에서 보기 ↑</a> <a href="https://ditu.amap.com/place/B000A87LXF">고덕지도 ↗</a> <a href="https://vod.kbs.co.kr/index.html?broadcast_complete_yn=Y&amp;program_code=T2016-0133&amp;program_id=PS-2016134719-01-000&amp;section_code=04&amp;sname=vod&amp;source=episode&amp;stype=vod">KBS 배틀트립 17회 ↗</a> <a href="https://s.visitbeijing.com.cn/attraction/117813">베이징 관광 공연장 안내 ↗</a></div></dd>
+          </div>
+      </dl>
+    </div>
+  </details>
+</section>
+<div class="story-list" aria-label="상세 정보">
+<details class="story-fold">
+  <summary><span>천안문 광장</span><small>무료 실명 예약과 보안검색</small></summary>
+  <div class="story-content">
+<section class="guide-reservation guide-story" id="square-guide" aria-labelledby="square-guide-title">
+  <header class="guide-story-heading"><h2 id="square-guide-title">천안문 광장 무료 예약</h2><p class="guide-meta">방문 12월 15일 화요일 · 예약 12월 8~14일 · 여권 원본 2개</p></header>
+  <div class="guide-story-content">
+<p>베이징시 안내에 따르면 한국 번호를 쓰는 여행자는 위챗 미니프로그램에서 예약할 수 있습니다. 공식 예약 웹페이지는 중국 외 번호 인증을 지원하지 않는다고 안내합니다.</p>
   <ol>
-    <li>위챗 검색창에 <strong lang="zh-Hans">天安门广场预约参观</strong>을 입력하고 공식 미니프로그램을 여세요.</li>
-    <li><strong lang="zh-Hans">个人预约</strong>(개인 예약)를 누르고 12월 15일 방문 시간대를 선택하세요. 이번 오전 일정에 맞추고, 국기 게양식을 볼 경우에는 해당 시간대를 따로 고르세요.</li>
+    <li>위챗 검색창에 <span class="trip-phrase"><span class="phrase-names">천안문 광장 관람 예약 <span lang="en">Tiananmen Square Visit Reservation</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">天安门广场预约参观</span>) <button class="phrase-copy" type="button" aria-label="천안문 광장 관람 예약 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>을 입력하고 공식 미니프로그램을 여세요.</li>
+    <li><span class="trip-phrase"><span class="phrase-names">개인 예약 <span lang="en">Individual Reservation</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">个人预约</span>) <button class="phrase-copy" type="button" aria-label="개인 예약 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>(개인 예약)를 누르고 12월 15일 방문 시간대를 선택하세요. 이번 오전 일정에 맞추고, 국기 게양식을 볼 경우에는 해당 시간대를 따로 고르세요.</li>
     <li>두 사람의 영문 이름과 여권번호를 여권 원본과 똑같이 입력하세요. 예약 후 날짜·시간대·지정 입구가 보이는 화면을 저장하세요.</li>
     <li>당일 지정 입구에서 두 사람의 여권 원본과 예약 화면을 제시하고 보안검색을 받으세요.</li>
   </ol>
@@ -41,12 +234,17 @@
   <p>베이징시는 위챗을 사용하는 지인에게 대리 예약을 부탁하거나 중국국가박물관을 예약하는 방법을 안내합니다. 국가박물관 국제 예약은 이메일과 여권 정보를 사용합니다. 같은 날 국가박물관 등 지정 명소 예약이 있으면 해당 예약 기록으로 광장의 오전·오후 일반 관람을 이용할 수 있다고 안내합니다. 국기 게양식은 해당 시간대 예약을 확인하세요.</p>
   <p>광장 예약과 자금성 입장권은 각각 준비하는 게 확실합니다. 15일 자금성만 갈 경우에는 광장을 거치지 않고 오문으로 향하는 동선을 확인하세요.</p>
   <div class="app-links guide-sources"><a href="https://pcticket.chnmuseum.cn/museum-en/">중국국가박물관 공식 예매</a><a href="https://english.beijing.gov.cn/12345hotline/faqs/all/202506/t20250619_4117006.html">베이징시 해외 번호 FAQ 원문(영문)</a><a href="https://english.beijing.gov.cn/latest/news/202409/t20240923_3903395.html">광장 예약 기간 안내 원문(영문)</a></div>
+  </div>
 </section>
-<div class="research-grid">
-  <section class="research-section guide-reservation" id="palace-guide" aria-labelledby="palace-guide-title">
-    <h2 id="palace-guide-title">자금성 오전권 예매</h2>
-    <p class="guide-meta">12월 8일 21:00 한국 시간 · 15일 오전권 2장</p>
-    <dl class="visit-facts">
+  </div>
+</details>
+<details class="story-fold">
+  <summary><span>자금성</span><small>오전권은 현지 12:00까지 검표</small></summary>
+  <div class="story-content">
+<section class="guide-reservation guide-story" id="palace-guide" aria-labelledby="palace-guide-title">
+  <header class="guide-story-heading"><h2 id="palace-guide-title">자금성 오전권 예매</h2><p class="guide-meta">12월 8일 21:00 한국 시간 · 15일 오전권 2장</p><figure class="guide-detail-photo"><img src="assets/forbidden-city.jpg" alt="경산에서 내려다본 자금성 전경" loading="lazy"></figure></header>
+  <div class="guide-story-content">
+<dl class="visit-facts">
       <div><dt>겨울 개관 · 베이징 시간</dt><dd>08:30–16:30</dd></div>
       <div><dt>오전권 검표 마감</dt><dd>12:00</dd></div>
       <div><dt>오후권 검표 시작</dt><dd>11:00</dd></div>
@@ -57,32 +255,58 @@
     <ol>
       <li>고궁박물원 국제 예매 화면에서 12월 15일 오전을 선택하세요. 해외 번호를 사용할 경우 국제 예매 사이트를 이용하세요.</li>
       <li>두 사람의 여권과 동일한 영문 이름·여권번호를 등록하고 결제한 뒤 예약 확인을 저장하세요.</li>
-      <li>당일 <span lang="zh-Hans">午门</span>(오문, 남쪽 입구)에서 예약에 사용한 여권 원본을 보여주고 직원이 확인하는 통로로 입장하세요.</li>
+      <li>당일 <span class="trip-phrase"><span class="phrase-names">오문 <span lang="en">Meridian Gate</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">午门</span>) <button class="phrase-copy" type="button" aria-label="오문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>(남쪽 입구)에서 예약에 사용한 여권 원본을 보여주고 직원이 확인하는 통로로 입장하세요.</li>
     </ol>
+    <h3 id="palace-reservation-result">예약 결과 화면에서 주문 확인</h3>
+    <p><strong>View order</strong>(주문 내역 보기)를 열어 12월 15일 오전권 2장, 두 사람의 예약 정보와 결제 상태를 확인하세요. 주문 내역을 저장하고 당일에는 예약에 사용한 여권 원본을 가져가세요.</p>
+    <p>이번 12월 15일 오전 예약에는 보물관(Treasure Gallery)이 포함됩니다. 시계관(Gallery of Clocks)은 별도 전시관입니다. <a href="#palace-interior-map">자금성·보물관 관람 동선</a></p>
     <div class="app-links guide-sources"><a href="https://intl.dpm.org.cn/">자금성 공식 예매</a><a href="https://intl.dpm.org.cn/visit">운영 시간·요금 원문</a><a href="https://intl.dpm.org.cn/news/detail/97857.html">시간대별 검표 원문</a><a href="https://english.beijing.gov.cn/12345hotline/faqs/all/202506/t20250620_4117980.html">해외 번호·오문 입장 안내 원문(영문)</a></div>
-  </section>
-  <section class="research-section guide-reservation" id="park-guide" aria-labelledby="park-guide-title">
-    <h2 id="park-guide-title">천단·경산공원 표 사기</h2>
-    <p class="guide-meta">15일 경산공원 · 16일 천단공원</p>
-    <ol>
-      <li>현장에서는 여권을 들고 매표소로 가세요. 온라인은 위챗 <span lang="zh-Hans">畅游公园</span>(베이징 공원 예매)에서 공원과 관람일을 선택합니다.</li>
-      <li>천단에서 기년전까지 보려면 <strong lang="zh-Hans">联票</strong>(통합권)를 고르세요. 공원 입장과 기년전·회음벽·원구단 구역이 포함됩니다.</li>
+  </div>
+</section>
+  </div>
+</details>
+<details class="story-fold">
+  <summary><span>천단·경산공원</span><small>천단 기년전은 통합권 확인</small></summary>
+  <div class="story-content">
+<section class="guide-reservation guide-story" id="park-guide" aria-labelledby="park-guide-title">
+  <header class="guide-story-heading"><h2 id="park-guide-title">천단·경산공원 표 사기</h2><p class="guide-meta">15일 경산공원 · 16일 천단공원</p><figure class="guide-detail-photo"><img src="assets/temple-cover.webp" alt="천단공원 기년전" loading="lazy"></figure></header>
+  <div class="guide-story-content">
+<ol>
+      <li>현장에서는 여권을 들고 매표소로 가세요. 온라인은 위챗 <span class="trip-phrase"><span class="phrase-names">베이징 공원 예매 <span lang="en">Beijing Parks Booking</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">畅游公园</span>) <button class="phrase-copy" type="button" aria-label="베이징 공원 예매 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>에서 공원과 관람일을 선택합니다.</li>
+      <li>천단에서 기년전까지 보려면 <span class="trip-phrase"><span class="phrase-names">통합권 <span lang="en">Combined Ticket</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">联票</span>) <button class="phrase-copy" type="button" aria-label="통합권 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>를 고르세요. 공원 입장과 기년전·회음벽·원구단 구역이 포함됩니다.</li>
       <li>전자표를 샀다면 QR과 예약에 사용한 여권을 함께 준비하세요. 경산공원은 자금성 신무문으로 나온 뒤 방문합니다.</li>
     </ol>
     <div class="app-links guide-sources"><a href="https://www.bjgyol.com.cn/">베이징 공원 공식 예매</a><a href="https://english.beijing.gov.cn/quickguideservices/purchaseparktickets/index.html">공원표 구매 순서 원문(영문)</a><a href="https://english.beijing.gov.cn/12345hotline/faqs/all/202603/t20260324_4564821.html">천단 통합권 안내 원문(영문)</a></div>
-  </section>
-</div>
+  </div>
+</section>
+  </div>
+</details>
+<details class="story-fold">
+  <summary><span>북경대</span><small>캠퍼스 입장과 서문 굿즈숍</small></summary>
+  <div class="story-content">
 <section class="pku-box" id="pku" aria-labelledby="pku-title">
-<div><p class="kicker">12월 16일 수요일 · 요청 후보</p><h2 id="pku-title">북경대 캠퍼스 방문</h2><p>학교 일반 공개는 주말·법정 공휴일·방학 중심입니다. 학사일정상 12월 16일은 학기 중 평일입니다. 여행 기간 중 일요일은 서우두 15:20 도착이라 일반 오후 입장 마감 16:00에 맞추기 어렵습니다. 16일 수요일 14:00에 두 사람이 들어갈 수 있는지 학교에 먼저 문의하세요.</p>
+<div><p class="kicker">12월 16일 수요일 · 요청 후보</p><h2 id="pku-title">북경대 캠퍼스 방문</h2><p>북경대 서문 앞에서 사진을 찍고 바깥 굿즈숍을 들르는 데에는 예약이 필요 없어요. <a href="shopping.html#campus-goods">북경대·칭화대 굿즈숍과 우다오커우</a></p><p>캠퍼스 안으로 들어가려면 사전 예약이 필요합니다. 학교 일반 공개는 주말·법정 공휴일·방학 중심입니다. 학사일정상 12월 16일은 학기 중 평일입니다. 여행 기간 중 일요일은 서우두 15:20 도착이라 일반 오후 입장 마감 16:00에 맞추기 어렵습니다. 16일 수요일 14:00에 두 사람이 들어갈 수 있는지 학교에 먼저 문의하세요.</p>
 <p>외국 여권은 <strong>campus.visit@pku.edu.cn</strong>으로 이메일 예약을 안내합니다. 12월 9일까지 문의를 권장하며, 답변이 오면 입장 시각과 준비 서류를 따르세요.</p></div>
-<div class="pku-aside"><strong>입장 승인 시</strong><p>4호선 북경대 동문역 A출구에서 북쪽의 방문객 통로로 이동합니다. 여권 원본과 승인 회신을 가져가세요.</p><a class="primary-action" href="mailto:campus.visit@pku.edu.cn?subject=Campus%20visit%20inquiry%20for%2016%20December%202026%20%282%20visitors%29&amp;body=Dear%20Peking%20University%20Campus%20Visit%20Team%2C%0A%0AWe%20are%20two%20visitors%20traveling%20with%20South%20Korean%20passports%20and%20would%20like%20to%20visit%20the%20main%20campus%20on%20Wednesday%2C%2016%20December%202026%2C%20around%2014%3A00.%20Is%20public%20campus%20entry%20available%20on%20that%20day%3F%20If%20so%2C%20could%20you%20please%20tell%20us%20how%20to%20request%20a%20reservation%2C%20what%20documents%20are%20required%2C%20and%20which%20gate%20to%20use%3F%0A%0AThank%20you.">문의 메일 초안 열기</a><div class="app-links"><a href="https://www.bwb.pku.edu.cn/ywbl/xycg/02c37f0e32854390817887846c67e4a4.htm">북경대 방문 규정</a><a href="https://www.pku.edu.cn/detail/3377.html">학사일정</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E4%B8%9C%E9%97%A8+%E5%9C%B0%E9%93%81%E7%AB%99">북경대 동문역 지도</a></div></div><p class="pku-alternative">캠퍼스 입장이 어렵다면 자금성 북쪽의 옛 북경대 건물인 <a href="https://www.beijing.gov.cn/renwen/rwzyd/qgzdwwbhdw/bjdxhl/202210/t20221024_2842307.html">북대 홍루(北大红楼)</a> 외관을 15일 경산공원 일정과 함께 볼 수 있습니다.</p></section>
-<section class="dashboard-panel" aria-labelledby="attractions-title"><div class="section-head"><h2 id="attractions-title">명소별 예매와 입장</h2><a href="prep.html#reservations">체크리스트</a></div><div class="attraction-list"><article class="attraction-row" id="palace"><div class="attraction-date">12월 15일 화</div><div><h3>자금성</h3><p>외국인 공식 사이트에서 12월 15일 오전권 두 장을 조회하세요. 여권과 동일한 이름·번호로 예매하고, 당일 여권 원본을 지참해 오문(午门)으로 입장합니다. 공식 안내상 당일권은 없습니다.</p><div class="app-links"><a href="https://intl.dpm.org.cn/">외국인 공식 예매</a><a href="#palace-guide">한국어 예매 순서</a></div></div><div class="attraction-status"><strong>사전 예매</strong><span>12/8 21:00 한국 시간</span></div></article>
+<div class="pku-aside"><strong>입장 승인 시</strong><p>4호선 북경대 동문역 A출구에서 북쪽의 방문객 통로로 이동합니다. 여권 원본과 승인 회신을 가져가세요.</p><a class="primary-action" href="mailto:campus.visit@pku.edu.cn?subject=Campus%20visit%20inquiry%20for%2016%20December%202026%20%282%20visitors%29&amp;body=Dear%20Peking%20University%20Campus%20Visit%20Team%2C%0A%0AWe%20are%20two%20visitors%20traveling%20with%20South%20Korean%20passports%20and%20would%20like%20to%20visit%20the%20main%20campus%20on%20Wednesday%2C%2016%20December%202026%2C%20around%2014%3A00.%20Is%20public%20campus%20entry%20available%20on%20that%20day%3F%20If%20so%2C%20could%20you%20please%20tell%20us%20how%20to%20request%20a%20reservation%2C%20what%20documents%20are%20required%2C%20and%20which%20gate%20to%20use%3F%0A%0AThank%20you.">문의 메일 초안 열기</a><div class="app-links"><a href="https://www.bwb.pku.edu.cn/ywbl/xycg/02c37f0e32854390817887846c67e4a4.htm">북경대 방문 규정</a><a href="https://www.pku.edu.cn/detail/3377.html">학사일정</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6%E4%B8%9C%E9%97%A8+%E5%9C%B0%E9%93%81%E7%AB%99">북경대 동문역 지도</a></div></div><p class="pku-alternative">캠퍼스 입장이 어렵다면 자금성 북쪽의 옛 북경대 건물인 <span class="trip-phrase"><a class="phrase-names" href="https://www.beijing.gov.cn/renwen/rwzyd/qgzdwwbhdw/bjdxhl/202210/t20221024_2842307.html">북대 홍루 <span lang="en">Red Building of Peking University</span></a> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北大红楼</span>) <button class="phrase-copy" type="button" aria-label="북대 홍루 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span> 외관을 15일 경산공원 일정과 함께 볼 수 있습니다.</p></section>
+  </div>
+</details>
+<details class="story-fold">
+  <summary><span>명소별 입장 목록</span><small>방문일과 입장 조건 비교</small></summary>
+  <div class="story-content">
+<section class="dashboard-panel" aria-labelledby="attractions-title"><div class="section-head"><h2 id="attractions-title">명소별 예매와 입장</h2><a href="prep.html#reservations">체크리스트</a></div><div class="attraction-list"><article class="attraction-row" id="palace"><div class="attraction-date">12월 15일 화</div><div><h3>자금성</h3><p>외국인 공식 사이트에서 12월 15일 오전권 두 장을 조회하세요. 여권과 동일한 이름·번호로 예매하고, 당일 여권 원본을 지참해 <span class="trip-phrase"><span class="phrase-names">오문 <span lang="en">Meridian Gate</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">午门</span>) <button class="phrase-copy" type="button" aria-label="오문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>으로 입장합니다. 공식 안내상 당일권은 없습니다.</p><div class="app-links"><a href="https://intl.dpm.org.cn/">외국인 공식 예매</a><a href="#palace-guide">한국어 예매 순서</a></div></div><div class="attraction-status"><strong>사전 예매</strong><span>12/8 21:00 한국 시간</span></div></article>
 <article class="attraction-row" id="square"><div class="attraction-date">12월 15일 화</div><div><h3>천안문 광장</h3><p>광장까지 들어갈 계획이면 방문 1~7일 전에 예약 절차를 확인하세요. 광장과 자금성을 둘 다 예약한 경우 자금성 입장 시간에 맞춰 광장 주변 보안검색을 통과합니다. 자금성만 보면 오문으로 가는 공식 우회 동선을 이용할 수 있습니다.</p><div class="app-links"><a href="#square-guide">한국어 예약 순서</a><a href="https://ticket.dpm.org.cn/">자금성 입장 동선</a></div></div><div class="attraction-status"><strong>실명 예약</strong><span>12/8~14 확인</span></div></article>
 <article class="attraction-row" id="wall"><div class="attraction-date">12월 14일 월</div><div><h3>무톈위 만리장성 · 이화원</h3><p>SUNNYTOUR 왕징 집결형은 무톈위와 이화원 입장료를 포함합니다. 입장 확인에 쓰는 여권 원본을 챙기고 장성 탑승 옵션은 바우처에서 확인하세요. 월요일 이화원 일부 전각은 휴관합니다.</p><div class="app-links"><a href="booking.html#sunny-tour">왕징 집결과 투어 안내</a><a href="https://english.beijing.gov.cn/specials/strollthroughbeijing/imperialgardens/202611/t20261109_4938611.html">이화원 겨울 운영</a></div></div><div class="attraction-status"><strong>투어 선택</strong><span>왕복 케이블카 확인</span></div></article>
 <article class="attraction-row" id="jingshan"><div class="attraction-date">12월 15일 화</div><div><h3>경산공원</h3><p>자금성 신무문으로 나온 뒤 이동합니다. 베이징시 공원 구매 안내를 참고하고, 현장 매표에 대비해 여권을 지참하세요.</p><div class="app-links"><a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/jingshanpark/">경산공원 안내</a><a href="#park-guide">한국어 공원표 구매법</a></div></div><div class="attraction-status"><strong>공원 입장권</strong><span>자금성 뒤</span></div></article>
-<article class="attraction-row" id="temple"><div class="attraction-date">12월 16일 수</div><div><h3>천단공원</h3><p>기년전을 볼 계획이면 공원 일반권과 구역 입장이 포함된 연표(联票)를 구분하세요. 외국 여권으로 온라인 구매가 어려우면 현장 매표소 안내를 확인하세요.</p><div class="app-links"><a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/">천단 공식 운영</a><a href="#park-guide">통합권 선택과 구매</a></div></div><div class="attraction-status"><strong>기년전 포함권</strong><span>천단동문으로 입장</span></div></article>
-<article class="attraction-row" id="qianmen"><div class="attraction-date">12월 16일 수</div><div><h3>첸먼 · 다스란</h3><p>시장과 보행거리 산책 일정입니다. 천단 관람 뒤 홍차오 시장을 추가하거나 첸먼으로 바로 이동할 수 있습니다.</p><div class="app-links"><a href="day-16.html">16일 일정</a><a href="day-16.html#shopping">시장 선택지</a></div></div><div class="attraction-status"><strong>거리 산책</strong><span>북경대 미승인 시 기본안</span></div></article></div></section>
+<article class="attraction-row" id="temple"><div class="attraction-date">12월 16일 수</div><div><h3>천단공원</h3><p>기년전을 볼 계획이면 공원 일반권과 구역 입장이 포함된 <span class="trip-phrase"><span class="phrase-names">통합권 <span lang="en">Combined Ticket</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">联票</span>) <button class="phrase-copy" type="button" aria-label="통합권 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>를 구분하세요. 외국 여권으로 온라인 구매가 어려우면 현장 매표소 안내를 확인하세요.</p><div class="app-links"><a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/">천단 공식 운영</a><a href="#park-guide">통합권 선택과 구매</a></div></div><div class="attraction-status"><strong>기년전 포함권</strong><span>천단동문으로 입장</span></div></article>
+<article class="attraction-row" id="qianmen"><div class="attraction-date">12월 16일 수</div><div><h3>첸먼 · 다스란</h3><p>시장과 보행거리 산책 일정입니다. 천단 관람 뒤 홍차오 시장을 추가하거나 첸먼으로 바로 이동할 수 있습니다.</p><div class="app-links"><a href="itinerary.html?day=16">16일 일정</a><a href="itinerary.html?day=16#day-16-shopping">시장 선택지</a></div></div><div class="attraction-status"><strong>거리 산책</strong><span>북경대 미승인 시 기본안</span></div></article></div></section>
+  </div>
+</details>
+</div>
 </main>
 <footer class="beijing-footer"><a href="index.html">베이징 여행</a><span>2026.12.13–17 · 4박 5일</span></footer>
+<dialog id="palace-interior-map" class="guide-palace-dialog" aria-labelledby="guide-palace-title">
+  <header><h2 id="guide-palace-title">자금성 내부 지도</h2><form method="dialog"><button autofocus>닫기</button></form></header>
+  <div data-guide-palace-content></div>
+</dialog>
 </body>
 </html>

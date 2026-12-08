@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101817">
+<meta name="description" content="2026년 12월 13–17일 베이징 여행 가이드">
+<title>베이징 현장 지도 | 베이징 여행</title>
+<script src="guide-redirect.js?v=20261209-merged-map"></script>
+<link rel="stylesheet" href="style.css?v=20261209-paper">
+<script defer src="beijing-nav.js?v=20261209-photo-nav"></script>
+<link rel="stylesheet" href="field-guide.css?v=20261209-merged-map">
+<script defer src="field-guide.js?v=20261209-attractions-map"></script>
+<link rel="stylesheet" href="compact-nav.css?v=20261209-transparent-atlas">
+<link rel="stylesheet" href="schedule-theme.css">
+</head>
+<body class="beijing-secondary magazine-issue review-page itinerary-page" data-page="field">
+<a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+<header class="site-header site-header--compact">
+  <div class="compact-nav-layout">
+    <nav class="compact-primary" aria-label="주 메뉴">
+      <a href="index.html">홈</a>
+      <a href="itinerary.html">일정</a>
+      <a href="attractions.html" aria-current="location">명소</a>
+      <a href="food.html">맛집</a>
+      <a href="stay.html">숙소</a>
+      <a href="shopping.html">쇼핑</a>
+      <a href="weather.html">날씨</a>
+      <a href="prep.html">출국 준비</a>
+    </nav>
+    <details class="site-more compact-more">
+      <summary>더보기 <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+      <nav class="compact-more-panel" aria-label="추가 여행 정보">
+      <a href="flights.html">항공편</a>
+
+      <a href="booking.html">교통·투어</a>
+      <a href="guide.html#events">겨울 행사</a>
+      <a href="references.html">참고 자료</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main-content" class="wrap magazine-page review-shell field-shell itinerary-shell">
+<section class="field-section guide-local" id="pick" aria-labelledby="pick-title">
+  <div class="field-heading"><h2 id="pick-title">현장에서 바로 확인</h2></div>
+  <div class="field-picks">
+    <a href="attractions.html?view=video#route-map"><strong>영상에 나온 명소·식당</strong><span>영상 출처와 고덕지도 검색어 ↗</span></a>
+    <a href="attractions.html#review-board-title"><strong>명소 예약과 입장</strong><span>천안문 광장 · 자금성 · 북경대 ↗</span></a>
+    <a href="food.html#food-plan"><strong>식사 동선</strong><span>왕푸징 · 후퉁 · 첸먼에서 먹을 곳 ↗</span></a>
+    <a href="#places"><strong>중국어 지명 찾기</strong><span>장소 검색과 저장 ↓</span></a>
+    <a href="#events"><strong>겨울 행사</strong><span>빙상장과 12월 행사 ↓</span></a>
+    <a href="prep.html#apps"><strong>결제·지도 앱</strong><span>알리페이·위챗·고덕지도 준비 ↗</span></a>
+  </div>
+</section>
+<section class="field-section" id="places" aria-labelledby="places-title">
+  <div class="field-heading"><h2 id="places-title">지도에서 볼 장소</h2><p>명소, 숙소, 교통 지점을 지역별로 찾고 고덕지도나 해당 날 일정으로 이어갈 수 있습니다.</p></div>
+  <div class="field-controls" id="place-controls" hidden>
+    <div class="field-chips" role="group" aria-label="지역 선택"><button type="button" data-area-filter="all" aria-pressed="true">전체</button><button type="button" data-area-filter="wangfujing" aria-pressed="false">왕푸징 <span lang="zh-Hans">王府井</span></button><button type="button" data-area-filter="palace" aria-pressed="false">천안문·자금성 <span lang="zh-Hans">天安门・故宫</span></button><button type="button" data-area-filter="temple" aria-pressed="false">천단 <span lang="zh-Hans">天坛</span></button><button type="button" data-area-filter="qianmen" aria-pressed="false">첸먼·다스란 <span lang="zh-Hans">前门・大栅栏</span></button><button type="button" data-area-filter="haidian" aria-pressed="false">하이뎬 <span lang="zh-Hans">海淀</span></button><button type="button" data-area-filter="outskirts" aria-pressed="false">왕징·공항·근교 <span lang="zh-Hans">望京・机场・郊区</span></button></div>
+    <div class="field-filters"><div class="field-chips field-categories" role="group" aria-label="장소 종류"><button type="button" data-category-filter="all" aria-pressed="true">전체</button><button type="button" data-category-filter="sight" aria-pressed="false">명소</button><button type="button" data-category-filter="transport" aria-pressed="false">교통</button><button type="button" data-category-filter="stay" aria-pressed="false">숙소</button></div><div class="field-search"><input type="search" id="place-search" aria-label="장소 검색" placeholder="한국어 · 中文 · English"><button type="button" id="saved-toggle" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>저장한 장소 <span id="saved-count">0</span></span></button></div></div>
+    <p class="field-count" id="place-count" role="status"></p>
+  </div>
+  <div class="field-directory">
+    <article class="field-place" id="sunworld" data-place data-area="wangfujing" data-category="stay">
+  <details>
+    <summary><span class="place-meta">숙소 · 왕푸징</span><strong>선월드 호텔 왕푸징</strong><span class="place-lead">13일 체크인 · 17일 체크아웃</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">선월드 호텔 왕푸징 <span lang="en">Sunworld Hotel Wangfujing</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京王府井天伦松鹤大饭店</span>) <button class="phrase-copy" type="button" aria-label="선월드 호텔 왕푸징 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>둥청구 덩스커우 대가 88번지. 택시를 부를 땐 비슷한 이름의 다이너스티 호텔과 구분하고 로비 앞을 승차점으로 지정하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%A4%A9%E4%BC%A6%E6%9D%BE%E9%B9%A4%E5%A4%A7%E9%A5%AD%E5%BA%97&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="stay.html#confirmed-stay">내 일정·이용 안내 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="선월드 호텔 왕푸징 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="wangfujing" data-place data-area="wangfujing" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 왕푸징</span><strong>왕푸징 보행거리</strong><span class="place-lead">13일 저녁 · 숙소에서 도보 약 0.4 km</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">왕푸징 보행거리 <span lang="en">Wangfujing Pedestrian Street</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">王府井步行街</span>) <button class="phrase-copy" type="button" aria-label="왕푸징 보행거리 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>호텔에서 크게 이동하지 않고 첫날 저녁이나 기념품 쇼핑을 할 수 있습니다.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E7%8E%8B%E5%BA%9C%E4%BA%95%E6%AD%A5%E8%A1%8C%E8%A1%97&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=13#day-13-stop-3">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://english.beijing.gov.cn/consuminginbeijing/wheretobuy/commercialareas/">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="왕푸징 보행거리 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="tiananmen" data-place data-area="palace" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 천안문·자금성</span><strong>천안문 광장</strong><span class="place-lead">15일 오전 · 여권과 입장 조건 확인</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">천안문 광장 <span lang="en">Tiananmen Square</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">天安门广场</span>) <button class="phrase-copy" type="button" aria-label="천안문 광장 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>광장 입장 요건과 자금성 검표는 각각 공식 안내를 확인하세요. 보안검색을 고려해 오전 일정 여유를 남겼습니다.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="attractions.html#square-guide">내 일정·이용 안내 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="천안문 광장 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="meridian" data-place data-area="palace" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 천안문·자금성</span><strong>자금성 오문</strong><span class="place-lead">15일 오전 · 12:00까지 검표</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">자금성 오문 <span lang="en">Palace Museum Meridian Gate</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">故宫博物院午门</span>) <button class="phrase-copy" type="button" aria-label="자금성 오문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>남쪽 오문으로 들어가 북쪽 신무문으로 나오는 순서입니다. 예매한 여권 원본과 주문 화면을 챙기세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2%E5%8D%88%E9%97%A8&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="attractions.html#palace-guide">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://intl.dpm.org.cn/visit">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="자금성 오문 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="jingshan" data-place data-area="palace" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 천안문·자금성</span><strong>경산공원 남문</strong><span class="place-lead">15일 오후 · 신무문에서 도보 약 0.2 km</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">경산공원 남문 <span lang="en">Jingshan Park South Gate</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">景山公园南门</span>) <button class="phrase-copy" type="button" aria-label="경산공원 남문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>자금성을 내려다보려면 전망대에 오릅니다. 계단이 부담되면 정원만 둘러보고 왕푸징으로 돌아오세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD%E5%8D%97%E9%97%A8&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=15#day-15-detailed-slots">내 일정·이용 안내 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="경산공원 남문 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="temple" data-place data-area="temple" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 천단</span><strong>천단공원 동문</strong><span class="place-lead">16일 오전 · 5호선 톈탄둥먼역</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">천단공원 동문 <span lang="en">Temple of Heaven East Gate</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">天坛公园东门</span>) <button class="phrase-copy" type="button" aria-label="천단공원 동문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>기년전이 포함된 통합권을 확인하세요. 일정은 동문에서 기년전까지 왕복하는 기준입니다.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%A4%A9%E5%9D%9B%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="attractions.html#park-guide">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="천단공원 동문 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="qianmen" data-place data-area="qianmen" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 첸먼·다스란</span><strong>전문대가와 다스란</strong><span class="place-lead">16일 오후 · 옛 상점가 도보 산책</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">전문대가와 다스란 <span lang="en">Qianmen Street and Dashilan</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">前门大街 大栅栏</span>) <button class="phrase-copy" type="button" aria-label="전문대가와 다스란 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>첸먼역에서 전문대가를 따라 내려가 다스란 골목으로 이어집니다. 관광을 마치면 큰길에서 왕푸징행 택시를 호출하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%89%8D%E9%97%A8%E5%A4%A7%E8%A1%97+%E5%A4%A7%E6%A0%85%E6%A0%8F&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=16#day-16-stop-5">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://english.beijing.gov.cn/consuminginbeijing/wheretobuy/commercialareas/updatesofcommercialareas/202104/t20210408_2349020.html">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="전문대가와 다스란 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="wangjing" data-place data-area="outskirts" data-category="transport">
+  <details>
+    <summary><span class="place-meta">교통 · 왕징·공항·근교</span><strong>왕징항여빌딩</strong><span class="place-lead">14일 08:30 출발 · 지하 1층 SUNNY COFFEE</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">왕징항여빌딩 <span lang="en">Wangjing Ganglv Mansion</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">望京港旅大厦</span>) <button class="phrase-copy" type="button" aria-label="왕징항여빌딩 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>왕징역 14·15호선 H 출구 기준 약 300 m. 호텔에서 택시로 건물까지 가고 지하 집결지로 이동하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E6%9C%9B%E4%BA%AC%E6%B8%AF%E6%97%85%E5%A4%A7%E5%8E%A6&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="booking.html#sunny-tour">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://experiences.myrealtrip.com/products/3886776">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="왕징항여빌딩 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="mutianyu" data-place data-area="outskirts" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 왕징·공항·근교</span><strong>무톈위 만리장성</strong><span class="place-lead">14일 SUNNYTOUR · 왕복 케이블카 선택 가능</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">무톈위 만리장성 <span lang="en">Mutianyu Great Wall</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">慕田峪长城</span>) <button class="phrase-copy" type="button" aria-label="무톈위 만리장성 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>투어사 안내에 따라 왕복 케이블카 또는 리프트·루지 중 하나를 선택하세요. 바람이 세면 운행 여부를 출발 전 가이드에게 확인하세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E6%85%95%E7%94%B0%E5%B3%AA%E9%95%BF%E5%9F%8E&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=14#day-14-detailed-slots">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://experiences.myrealtrip.com/products/3886776">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="무톈위 만리장성 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="summer-palace" data-place data-area="haidian" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 하이뎬</span><strong>이화원</strong><span class="place-lead">14일 SUNNYTOUR · 만리장성 후 방문</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">이화원 <span lang="en">Summer Palace</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">颐和园</span>) <button class="phrase-copy" type="button" aria-label="이화원 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>정확한 입구와 자유시간은 당일 가이드에게 확인합니다. 기본 일정에는 북경대가 포함되어 있지 않습니다.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E9%A2%90%E5%92%8C%E5%9B%AD&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=14#day-14-detailed-slots">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://experiences.myrealtrip.com/products/3886776">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="이화원 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="pku" data-place data-area="haidian" data-category="sight">
+  <details>
+    <summary><span class="place-meta">명소 · 하이뎬</span><strong>북경대학교</strong><span class="place-lead">16일 오후 선택 · 입장 승인 시</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">북경대학교 <span lang="en">Peking University</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京大学</span>) <button class="phrase-copy" type="button" aria-label="북경대학교 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>승인 시 첸먼 오후 일정과 바꾸세요. 입장 허가가 없으면 기본 일정인 첸먼·다스란으로 이동합니다.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="itinerary.html?day=16#day-16-pku-option">내 일정·이용 안내 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="북경대학교 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+    <article class="field-place" id="airport" data-place data-area="outskirts" data-category="transport">
+  <details>
+    <summary><span class="place-meta">교통 · 왕징·공항·근교</span><strong>서우두공항 제2터미널</strong><span class="place-lead">13일 15:20 도착 · 17일 15:35 출발</span></summary>
+    <div class="place-detail"><p><span class="trip-phrase"><span class="phrase-names">서우두공항 제2터미널 <span lang="en">Beijing Capital International Airport Terminal 2</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京首都国际机场2号航站楼</span>) <button class="phrase-copy" type="button" aria-label="서우두공항 제2터미널 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><p>일반 택시, 디디, 공항철도 승차 위치가 서로 다릅니다. 귀국일에는 기사에게 PEK T2 출발층을 보여주세요.</p><div class="field-links"><a href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%E9%A6%96%E9%83%BD%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA2%E5%8F%B7%E8%88%AA%E7%AB%99%E6%A5%BC&amp;city=%E5%8C%97%E4%BA%AC&amp;view=map&amp;src=beijing-trip&amp;callnative=1">고덕지도 <span aria-hidden="true">↗</span></a><a href="booking.html#airport-transfer">내 일정·이용 안내 <span aria-hidden="true">↗</span></a><a href="https://www.bcia.com.cn/wljc.html">정보 출처 <span aria-hidden="true">↗</span></a></div></div>
+  </details>
+  <button class="field-bookmark" type="button" data-save aria-label="서우두공항 제2터미널 저장" title="내 여행에 저장" aria-pressed="false" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></button>
+</article>
+  </div>
+  <p class="field-empty" id="no-places" hidden></p>
+  <noscript><p>검색과 장소 저장은 자바스크립트가 켜져 있을 때 사용할 수 있습니다.</p></noscript>
+</section>
+<section class="field-section" id="events" aria-labelledby="events-title">
+  <div class="field-heading"><h2 id="events-title">여행 기간에 열리는 겨울 행사</h2><p>공개된 2026년 안내 날짜 기준. 기존 일정에 넣으려면 다른 반나절·하루 일정과 교체하세요.</p></div>
+  <div class="field-split">
+    <article><h3>유니버설 베이징 겨울 시즌</h3><p>2026.11.20–2027.01.03. 크리스마스 트리, 겨울 공연과 해리 포터 구역 야간 연출이 있습니다. 도심 일정과 바꾸는 하루 선택지입니다.</p><p><span class="trip-phrase"><span class="phrase-names">유니버설 베이징 리조트 <span lang="en">Universal Beijing Resort</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">北京环球度假区</span>) <button class="phrase-copy" type="button" aria-label="유니버설 베이징 리조트 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><div class="field-links"><a href="https://english.beijing.gov.cn/latest/news/202611/t20261121_4954971.html">베이징시 행사 공지 <span aria-hidden="true">↗</span></a></div></article>
+    <article><h3>옌칭 루지 월드컵</h3><p>베이징시 공지 기준 12월 14–20일에 국립 슬라이딩 센터에서 열립니다. 경기별 일정이나 일반 관람권은 방문 전 주최 측에서 확인하세요.</p><p><span class="trip-phrase"><span class="phrase-names">국립 슬라이딩 센터 <span lang="en">National Sliding Centre</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">国家雪车雪橇中心</span>) <button class="phrase-copy" type="button" aria-label="국립 슬라이딩 센터 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span></p><div class="field-links"><a href="https://english.beijing.gov.cn/latest/news/202611/t20261120_4953944.html">베이징시 경기 안내 <span aria-hidden="true">↗</span></a><a href="https://english.beijing.gov.cn/whatson/events/index.html">공식 행사 달력 <span aria-hidden="true">↗</span></a></div></article>
+  </div>
+  <details class="story-fold"><summary><span>스차하이 야외 빙상장</span><small>방문일 개장 여부 재확인</small></summary><div class="story-content"><p>베이징시 겨울 지도에 포함돼 있습니다. 이번 일정에 해당하는 개장일은 확인되지 않았으므로 지금은 일정에 고정하지 않았습니다.</p><div class="field-links"><a href="https://english.beijing.gov.cn/specials/greenway2026/mbldxw/202612/t20261203_4965253.html">베이징 겨울 활동 지도 <span aria-hidden="true">↗</span></a></div></div></details>
+</section>
+</main>
+<footer class="beijing-footer"><a href="index.html">베이징 여행</a><span>2026.12.13–17 · 4박 5일</span></footer>
+</body>
+</html>
