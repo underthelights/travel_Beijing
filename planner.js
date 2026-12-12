@@ -12,6 +12,7 @@ if (prepBoard) {
     opener: card.querySelector('[data-prep-open]'), guideId: card.dataset.prepFor, content: card.querySelector('template')?.content,
   }));
   const taskByCard = new Map(tasks.map(task => [task.card, task]));
+  const firstBooking = tasks.find(task => task.id === 'square');
   const filters = [...prepBoard.querySelectorAll('[data-prep-filter]')];
   const progress = prepBoard.querySelector('#prep-progress');
   const count = prepBoard.querySelector('#prep-count');
@@ -131,6 +132,13 @@ if (prepBoard) {
 
   function showHash() {
     filterFromHash();
+    const task = taskByCard.get(document.getElementById(location.hash.slice(1)));
+    if (task && task.content && task.phase === 'booking') {
+      filterPhase('booking');
+      showDetails(undefined, task);
+      return;
+    }
+    if (location.hash === '#reservations') showDetails(undefined, firstBooking);
     const match = guideFromHash(location.hash);
     if (match) {
       const task = tasks.find(item => item.guideId === match.guide.id);
@@ -198,6 +206,7 @@ if (prepBoard) {
     const filter = event.target.closest('[data-prep-filter]');
     if (filter) {
       filterPhase(filter.dataset.prepFilter);
+      if (phase === 'booking' && selectedTask?.phase !== 'booking') showDetails(undefined, firstBooking);
       return;
     }
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

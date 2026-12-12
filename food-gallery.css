@@ -128,3 +128,48 @@
 .food-route-summary { margin-bottom: 1.8rem; max-width: 65rem; line-height: 1.8; }
 .food-route-summary p { margin: .65rem 0; }
 .food-export-choice { margin-top: 1rem; }
+
+.meal-preview {
+  display: grid;
+  grid-template-columns: minmax(6rem, 35%) minmax(0, 1fr);
+  gap: .65rem;
+  align-items: start;
+  margin: .7rem 0;
+  padding: .65rem;
+  border: 1px solid var(--schedule-edge, var(--line, #d7cdbf));
+  border-radius: .45rem;
+}
+.meal-preview-photo { min-width: 0; }
+.meal-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: .22rem;
+}
+.meal-preview figcaption { min-width: 0; color: inherit; overflow-wrap: anywhere; }
+.meal-preview figcaption > :is(strong, span) { display: block; }
+.meal-preview figcaption > span { font-size: .8em; }
+.meal-preview figcaption p { margin: .38rem 0 .1rem; }
+.meal-preview-credit {
+  display: block;
+  margin-top: .22rem;
+  font-size: .7rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.meal-reservation { display: inline-block; margin-top: .36rem; font-size: .78rem; }
+.timetable-meal-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .45rem;
+}
+.timetable-meal-head a { font-size: .78rem; }
+.research-grid .meal-preview { grid-template-columns: minmax(0, 1fr); }
+.research-grid .meal-preview img { aspect-ratio: 16 / 9; }
+@media (max-width: 639px) {
+  .timetable-activity-content .meal-preview { grid-template-columns: minmax(0, 1fr); padding: .36rem; }
+  .timetable-activity-content .meal-preview img { max-height: 106px; }
+}

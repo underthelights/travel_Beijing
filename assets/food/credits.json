@@ -118,5 +118,89 @@
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "description": "Chengdu bobo chicken skewers",
     "changes": "None; browser displays cropped via object-fit."
+  },
+  {
+    "id": "gomtang",
+    "file": "gomtang.jpg",
+    "title": "File:Gomtang.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gomtang.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Gomtang.jpg",
+    "author": "chomjong",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "description": "Beef broth soup, photographed in Seoul.",
+    "changes": "Resized and compressed for the web."
+  },
+  {
+    "id": "copper-mutton",
+    "file": "copper-mutton.jpg",
+    "title": "File:Instant-boiled mutton.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Instant-boiled_mutton.JPG",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Instant-boiled_mutton.JPG",
+    "author": "Deadkid dk",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Copper-pot mutton at Donglaishun, Wangfujing, in 2010.",
+    "changes": "Resized and compressed for the web."
+  },
+  {
+    "id": "char-siu",
+    "file": "char-siu.jpg",
+    "title": "File:Honey barbecued pork 蜜汁叉烧 Char siu slices23 January 2025 Filipinas12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Honey_barbecued_pork_%E8%9C%9C%E6%B1%81%E5%8F%89%E7%83%A7_Char_siu_slices23_January_2025_Filipinas12.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/50/Honey_barbecued_pork_%E8%9C%9C%E6%B1%81%E5%8F%89%E7%83%A7_Char_siu_slices23_January_2025_Filipinas12.jpg",
+    "author": "Valenzuela400",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "description": "Sliced honey-glazed char siu.",
+    "changes": "Resized and compressed for the web."
+  },
+  {
+    "id": "har-gow",
+    "file": "har-gow.jpg",
+    "title": "File:Ha Gow (Cantonese Shrimp Dumplings).jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ha_Gow_%28Cantonese_Shrimp_Dumplings%29.jpeg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ha_Gow_%28Cantonese_Shrimp_Dumplings%29.jpeg",
+    "author": "ZhengZhou",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "description": "Cantonese shrimp dumplings.",
+    "changes": "Resized and compressed for the web."
+  },
+  {
+    "id": "beef-noodles",
+    "file": "beef-noodles.jpg",
+    "title": "File:Beef noodle soup.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Beef_noodle_soup.JPG",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/8/86/Beef_noodle_soup.JPG",
+    "author": "未命名",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Chinese red-braised beef noodle soup.",
+    "changes": "Resized and compressed for the web."
+  },
+  {
+    "id": "baozi",
+    "file": "baozi.jpg",
+    "title": "File:Baozi de cerdo en una vaporera de bambú.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baozi_de_cerdo_en_una_vaporera_de_bamb%C3%BA.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/93/Baozi_de_cerdo_en_una_vaporera_de_bamb%C3%BA.jpg",
+    "author": "ProtoplasmaKid",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "description": "Steamed pork buns in a bamboo steamer, Beijing.",
+    "changes": "Resized and compressed for the web."
+  },
+  {
+    "id": "dongpo-pork",
+    "file": "dongpo-pork.jpg",
+    "title": "File:DongPoRou.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DongPoRou.jpg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/fe/DongPoRou.jpg",
+    "author": "Sjschen",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dongpo pork belly braised in soy and wine.",
+    "changes": "Resized and compressed for the web."
   }
 ]

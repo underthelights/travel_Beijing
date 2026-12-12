@@ -598,7 +598,7 @@ function createScheduleMap() {
     if (locationLabel && locationLabel !== title) activityContent.append(newNode('p', locationLabel));
     const mode = action.querySelector('.daily-mode');
     if (mode) activityContent.append(mode.cloneNode(true));
-    activityContent.append(...[...action.querySelectorAll(':scope > :is(p, .activity-route)')].map(note => note.cloneNode(true)));
+    activityContent.append(...[...action.querySelectorAll(':scope > :is(p, .activity-route, .meal-preview)')].map(note => note.cloneNode(true)));
     for (const translation of activityContent.querySelectorAll('.activity-stop-translation:has(.phrase-text)')) {
       const button = copyButton.cloneNode(true);
       const name = translation.previousElementSibling.textContent;
