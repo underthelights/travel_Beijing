@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#101817">
 <meta name="description" content="2026년 12월 13–17일 베이징 여행 가이드">
 <title>전체 일정 | 베이징 여행</title>
-<script defer src="planner.js?v=20261209-inline-activity"></script>
+<script defer src="planner.js?v=20261212-meal-plan"></script>
 <link rel="stylesheet" href="style.css?v=20261209-paper">
 <script defer src="beijing-nav.js?v=20261209-inline-activity"></script>
 <link rel="stylesheet" href="field-guide.css?v=20261209-wangfujing-satellite">
@@ -15,10 +15,10 @@
 <link rel="stylesheet" href="itinerary-atlas.css?v=20261209-day13-video-2">
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <link rel="stylesheet" href="itinerary-food-map.css?v=20261209-dining-2">
-<script defer src="itinerary-food-map.js?v=20261209-dining-2"></script>
-<script defer src="travel-map.js?v=20261209-houhai-dining"></script>
+<script defer src="itinerary-food-map.js?v=20261212-park-walks"></script>
+<script defer src="travel-map.js?v=20261212-park-walks"></script>
 <link rel="stylesheet" href="compact-nav.css?v=20261209-transparent-atlas">
-<link rel="stylesheet" href="daily-itinerary.css?v=20261209-landmark-preview">
+<link rel="stylesheet" href="daily-itinerary.css?v=20261212-park-walks">
 <link rel="stylesheet" href="palace-map.css?v=4">
 <script defer src="palace-map.js?v=2"></script>
 <script defer src="palace-flight-player.js?v=2"></script>
@@ -132,6 +132,7 @@
         <h2 id="itinerary-timeline-title">날짜별 일정</h2>
         <nav class="itinerary-atlas-links" aria-label="일정 바로가기">
           <a href="#trip-overview" data-week-only>식사·숙소·이동 거리 ↓</a>
+          <a href="#itinerary-meals">식사 계획 ↓</a>
           <a href="#day-summary-15" data-day-summary-link hidden>이날 식사·숙소·이동 거리 ↓</a>
           <a href="#trip-calendar" data-week-only>5일 시간표 ↓</a>
           <a href="weather.html#weather">여행 날씨 ↗</a>
@@ -139,7 +140,7 @@
       </div>
       <div class="map-filters guide-timeline" role="group" aria-labelledby="itinerary-timeline-title" hidden>
         <button type="button" data-map-day="0" data-title="전체 일정" data-summary="왕푸징을 거점으로 서우두공항, 근교 투어, 베이징 도심을 잇는 4박 5일입니다." aria-pressed="false"><span>12.13–17</span><strong>전체 일정</strong></button>
-        <button type="button" data-map-day="13" data-title="왕푸징 저녁 · 스차하이 야경" data-summary="왕푸징에서 저녁을 먹고, 여유가 있으면 스차하이에서 허우하이 야경을 봅니다." aria-pressed="false"><span>12.13 일</span><strong>왕푸징 · 스차하이</strong></button>
+        <button type="button" data-map-day="13" data-title="왕푸징 저녁 · 스차하이 야경" data-summary="쓰지민푸에서 먼저 저녁을 먹고, 여유가 있으면 스차하이 또는 난뤄구샹으로 갑니다." aria-pressed="false"><span>12.13 일</span><strong>왕푸징 · 스차하이</strong></button>
         <button type="button" data-map-day="14" data-title="무톈위 · 이화원" data-summary="왕징에서 출발하는 투어로 만리장성과 이화원을 방문합니다." aria-pressed="false"><span>12.14 월</span><strong>무톈위 · 이화원</strong></button>
         <button type="button" data-map-day="15" data-title="자금성 · 경산공원" data-summary="천안문에서 오문으로 들어가 보물관을 관람하고 경산공원으로 이동합니다." aria-pressed="true"><span>12.15 화</span><strong>자금성 · 경산공원</strong></button>
         <button type="button" data-map-day="16" data-title="천단 · 첸먼" data-summary="천단공원과 첸먼·다스란을 둘러봅니다." aria-pressed="false"><span>12.16 수</span><strong>천단 · 첸먼</strong></button>
@@ -176,6 +177,31 @@
     <button type="button" data-timetable-select="16" aria-pressed="false">16일 수</button>
     <button type="button" data-timetable-select="17" aria-pressed="false">17일 목</button>
   </div>
+  <section class="timetable-meals" id="itinerary-meals" aria-labelledby="itinerary-meals-title">
+    <h3 id="itinerary-meals-title">식사 계획</h3>
+    <div class="timetable-meal-day" data-meals-day="13" hidden><h4 data-week-only hidden>12월 13일</h4><dl>
+      <div><dt>저녁 <span class="timetable-meal-clock">19:00–20:15</span></dt><dd><a href="#day-13-stop-4" data-meal-activity>쓰지민푸 덩스커우점</a><span>오리구이 · 대기 시 외파가 APM</span></dd></div>
+    </dl></div>
+    <div class="timetable-meal-day" data-meals-day="14" hidden><h4 data-week-only hidden>12월 14일</h4><dl>
+      <div><dt>아침 <span class="timetable-meal-clock">06:50–07:25</span></dt><dd><a href="#day-14-stop-1" data-meal-activity>전날 사 둔 빵·요거트</a><span>07:25 출발 · 여유가 있으면 칭펑바오즈 포장</span></dd></div>
+      <div><dt>점심 <span class="timetable-meal-clock">13:00–13:45</span></dt><dd><a href="#day-14-stop-5" data-meal-activity>투어 가이드 안내 식당</a><span>별도 1인 50~100위안</span></dd></div>
+      <div><dt>저녁 <span class="timetable-meal-clock">19:00–20:30</span></dt><dd><a href="#day-14-stop-7" data-meal-activity>동라이순 왕푸징 APM점</a><span>양고기 훠궈 · 특별 저녁 카페 쯔</span></dd></div>
+    </dl></div>
+    <div class="timetable-meal-day" data-meals-day="15"><h4 data-week-only hidden>12월 15일</h4><dl>
+      <div><dt>아침 <span class="timetable-meal-clock">08:00–08:25</span></dt><dd><a href="#day-15-stop-1" data-meal-activity>칭펑바오즈 덩스커우점</a><span>찐만두 · 08:25 호텔 출발</span></dd></div>
+      <div><dt>점심 <span class="timetable-meal-clock">13:45–14:45</span></dt><dd><a href="#day-15-stop-4" data-meal-activity>첸산야오 가든</a><span>경산공원 동문 쪽 · 왕푸징 복귀 시 외파가</span></dd></div>
+      <div><dt>저녁 <span class="timetable-meal-clock">17:30–19:00</span></dt><dd><a href="#day-15-stop-7" data-meal-activity>왕푸징 저녁</a><span>첫날 먹었다면 황팅 · 미뤘다면 쓰지민푸</span></dd></div>
+    </dl></div>
+    <div class="timetable-meal-day" data-meals-day="16" hidden><h4 data-week-only hidden>12월 16일</h4><dl>
+      <div><dt>아침 <span class="timetable-meal-clock">08:30–09:15</span></dt><dd><a href="#day-16-stop-1" data-meal-activity>칭펑바오즈 덩스커우점</a><span>젠빙 포장 대안</span></dd></div>
+      <div><dt>점심 <span class="timetable-meal-clock">12:30–13:30</span></dt><dd><a href="#day-16-qianmen-lunch" data-meal-activity>팡좐창 69호 첸먼점</a><span>자장면 · 대기 시 두이추 샤오마이</span></dd></div>
+      <div><dt>저녁 <span class="timetable-meal-clock">19:00–20:30</span></dt><dd><a href="#day-16-day16-dinner" data-meal-activity>진장샤오 또는 타오타오쥐</a><span>왕푸징 / 싼리툰 · 특별 저녁 브라세리 1893</span></dd></div>
+    </dl></div>
+    <div class="timetable-meal-day" data-meals-day="17" hidden><h4 data-week-only hidden>12월 17일</h4><dl>
+      <div><dt>아침 <span class="timetable-meal-clock">08:00–09:00</span></dt><dd><a href="#day-17-stop-1" data-meal-activity>칭펑바오즈 덩스커우점</a><span>11:15 호텔 출발</span></dd></div>
+      <div><dt>점심 <span class="timetable-meal-clock">시간 여유 시</span></dt><dd><a href="#day-17-pek-gate" data-meal-activity>서우두 T2 · 시간 여유 시</a><span>위탁·보안검색·탑승 우선</span></dd></div>
+    </dl></div>
+  </section>
   <div class="timetable-spread">
   <div class="schedule-scroll" aria-label="베이징 여행 시간표"><div class="schedule-grid weekly timetable-grid"><div class="schedule-column schedule-axis"><div class="schedule-day">시간</div><div class="schedule-lane"><span class="hour" style="--offset:0">07:00</span><span class="hour" style="--offset:60">08:00</span><span class="hour" style="--offset:120">09:00</span><span class="hour" style="--offset:180">10:00</span><span class="hour" style="--offset:240">11:00</span><span class="hour" style="--offset:300">12:00</span><span class="hour" style="--offset:360">13:00</span><span class="hour" style="--offset:420">14:00</span><span class="hour" style="--offset:480">15:00</span><span class="hour" style="--offset:540">16:00</span><span class="hour" style="--offset:600">17:00</span><span class="hour" style="--offset:660">18:00</span><span class="hour" style="--offset:720">19:00</span><span class="hour" style="--offset:780">20:00</span><span class="hour" style="--offset:840">21:00</span><span class="hour" style="--offset:900">22:00</span></div></div><div class="schedule-column" data-timetable-column="13"><div class="schedule-day" id="day-13-day-calendar" data-calendar-day="13"><a data-timetable-day="13" href="#day-13-detail-table">12/13 일<strong>도착·왕푸징</strong></a></div><div class="schedule-lane"><a class="slot-block travel short-slot" data-calendar-kind="move" style="--offset:60;--duration:20" title="08:00–08:20 당산 집 → 당산역" aria-label="12월 13일 08:00–08:20 교통 당산 집 → 당산역" href="#day-13-airport-outbound">
   <span class="slot-block-time">08:00–08:20</span>
@@ -207,15 +233,15 @@
 </a><a class="slot-block travel short-slot" data-calendar-kind="move" style="--offset:690;--duration:30" title="18:30–19:00 호텔 → 왕푸징 보행거리" aria-label="12월 13일 18:30–19:00 교통 호텔 → 왕푸징 보행거리" href="#day-13-stop-3">
   <span class="slot-block-time">18:30–19:00</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">호텔 → 왕푸징 보행거리</strong><strong class="timetable-compact-label">왕푸징</strong></span>
-</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:720;--duration:75" title="19:00–20:15 왕푸징 저녁" aria-label="12월 13일 19:00–20:15 식사 왕푸징 저녁" href="#day-13-stop-4">
+</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:720;--duration:75" title="19:00–20:15 쓰지민푸 덩스커우점 저녁" aria-label="12월 13일 19:00–20:15 식사 쓰지민푸 덩스커우점 저녁" href="#day-13-stop-4">
   <span class="slot-block-time">19:00–20:15</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">왕푸징 저녁</strong><strong class="timetable-compact-label">저녁</strong></span>
-</a><a class="slot-block optional" data-calendar-kind="sight" style="--offset:795;--duration:105" title="20:15–22:00 스차하이 야경·호텔 복귀 (선택)" aria-label="12월 13일 20:15–22:00 스차하이 야경·호텔 복귀, 선택 일정" href="#day-13-stop-5">
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">쓰지민푸 덩스커우점 저녁</strong><strong class="timetable-compact-label">저녁</strong></span>
+</a><a class="slot-block optional" data-calendar-kind="sight" style="--offset:795;--duration:105" title="20:15–22:00 스차하이 또는 난뤄구샹 (선택)" aria-label="12월 13일 20:15–22:00 스차하이 또는 난뤄구샹, 선택 일정" href="#day-13-stop-5">
   <span class="slot-block-time">20:15–22:00</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">스차하이 야경 · 선택</strong><strong class="timetable-compact-label">야경 · 선택</strong></span>
-</a></div></div><div class="schedule-column" data-timetable-column="14"><div class="schedule-day" id="day-14-day-calendar" data-calendar-day="14"><a data-timetable-day="14" href="#day-14-detail-table">12/14 월<strong>무톈위·이화원</strong></a></div><div class="schedule-lane"><a class="slot-block meal short-slot" data-calendar-kind="food" style="--offset:0;--duration:25" title="07:00–07:25 아침·출발 준비" aria-label="12월 14일 07:00–07:25 식사 아침·출발 준비" href="#day-14-stop-1">
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">스차하이 또는 난뤄구샹</strong><strong class="timetable-compact-label">야경 · 선택</strong></span>
+</a></div></div><div class="schedule-column" data-timetable-column="14"><div class="schedule-day" id="day-14-day-calendar" data-calendar-day="14"><a data-timetable-day="14" href="#day-14-detail-table">12/14 월<strong>무톈위·이화원</strong></a></div><div class="schedule-lane"><a class="slot-block meal short-slot" data-calendar-kind="food" style="--offset:0;--duration:25" title="07:00–07:25 전날 준비한 아침" aria-label="12월 14일 07:00–07:25 식사 전날 준비한 아침" href="#day-14-stop-1">
   <span class="slot-block-time">07:00–07:25</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">아침·출발 준비</strong><strong class="timetable-compact-label">아침</strong></span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">전날 준비한 아침</strong><strong class="timetable-compact-label">아침 준비</strong></span>
 </a><a class="slot-block travel short-slot" data-calendar-kind="move" style="--offset:25;--duration:50" title="07:25–08:15 호텔 로비 → 왕징 집결지" aria-label="12월 14일 07:25–08:15 교통 호텔 로비 → 왕징 집결지" href="#day-14-stop-2">
   <span class="slot-block-time">07:25–08:15</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">호텔 로비 → 왕징 집결지</strong><strong class="timetable-compact-label">왕징 집결</strong></span>
@@ -228,24 +254,27 @@
 </a><a class="slot-block sight tentative" data-calendar-kind="sight" style="--offset:180;--duration:180" title="10:00–13:00 무톈위 성벽 관람" aria-label="12월 14일 10:00–13:00 관람 무톈위 성벽 관람" href="#day-14-stop-4">
   <span class="slot-block-time">10:00–13:00</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">무톈위 성벽 관람</strong><strong class="timetable-compact-label">만리장성</strong></span>
-</a><a class="slot-block meal tentative short-slot" data-calendar-kind="food" style="--offset:360;--duration:45" title="13:00–13:45 투어 중 점심" aria-label="12월 14일 13:00–13:45 식사 투어 중 점심" href="#day-14-stop-5">
+</a><a class="slot-block meal tentative short-slot" data-calendar-kind="food" style="--offset:360;--duration:45" title="13:00–13:45 투어 중 점심 · 가이드가 안내" aria-label="12월 14일 13:00–13:45 식사 투어 중 점심 · 가이드가 안내" href="#day-14-stop-5">
   <span class="slot-block-time">13:00–13:45</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">투어 중 점심</strong><strong class="timetable-compact-label">점심</strong></span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">투어 중 점심 · 가이드가 안내</strong><strong class="timetable-compact-label">점심</strong></span>
 </a><a class="slot-block travel tentative" data-calendar-kind="move" style="--offset:405;--duration:85" title="13:45–15:10 무톈위 → 이화원" aria-label="12월 14일 13:45–15:10 교통 무톈위 → 이화원" href="#day-14-wall-to-summer">
   <span class="slot-block-time">13:45–15:10</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">무톈위 → 이화원</strong><strong class="timetable-compact-label">이화원 이동</strong></span>
-</a><a class="slot-block sight tentative" data-calendar-kind="sight" style="--offset:490;--duration:120" title="15:10–17:10 이화원 정원과 호수" aria-label="12월 14일 15:10–17:10 관람 이화원 정원과 호수" href="#day-14-stop-6">
-  <span class="slot-block-time">15:10–17:10</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">이화원 정원과 호수</strong><strong class="timetable-compact-label">이화원</strong></span>
+</a><a class="slot-block sight tentative short-slot" data-calendar-kind="sight" style="--offset:490;--duration:40" title="15:10–15:50 이화원 입장" aria-label="12월 14일 15:10–15:50 이화원 입장, 예시" href="#day-14-stop-6">
+  <span class="slot-block-time">15:10–15:50</span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">이화원 입장</strong><strong class="timetable-compact-label">이화원</strong></span>
+</a><a class="slot-block sight tentative" data-calendar-kind="sight" style="--offset:530;--duration:80" title="15:50–17:10 쿤밍호 산책" aria-label="12월 14일 15:50–17:10 쿤밍호 산책, 예시" href="#day-14-kunming-lake">
+  <span class="slot-block-time">15:50–17:10</span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">쿤밍호 산책</strong><strong class="timetable-compact-label">쿤밍호</strong></span>
 </a><a class="slot-block travel tentative" data-calendar-kind="move" style="--offset:610;--duration:80" title="17:10–18:30 이화원 → 시내 하차지" aria-label="12월 14일 17:10–18:30 교통 이화원 → 시내 하차지" href="#day-14-summer-to-city">
   <span class="slot-block-time">17:10–18:30</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">이화원 → 시내 하차지</strong><strong class="timetable-compact-label">시내 복귀</strong></span>
-</a><a class="slot-block meal tentative" data-calendar-kind="food" style="--offset:720;--duration:90" title="19:00–20:30 숙소 근처 저녁" aria-label="12월 14일 19:00–20:30 식사 숙소 근처 저녁" href="#day-14-stop-7">
+</a><a class="slot-block meal tentative" data-calendar-kind="food" style="--offset:720;--duration:90" title="19:00–20:30 동라이순 APM점 저녁" aria-label="12월 14일 19:00–20:30 식사 동라이순 APM점 저녁" href="#day-14-stop-7">
   <span class="slot-block-time">19:00–20:30</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">숙소 근처 저녁</strong><strong class="timetable-compact-label">저녁</strong></span>
-</a></div></div><div class="schedule-column" data-timetable-column="15"><div class="schedule-day" id="day-15-day-calendar" data-calendar-day="15"><a data-timetable-day="15" href="#day-15-detail-table">12/15 화<strong>자금성·경산공원</strong></a></div><div class="schedule-lane"><a class="slot-block meal short-slot" data-calendar-kind="food" style="--offset:60;--duration:25" title="08:00–08:25 아침과 여권 확인" aria-label="12월 15일 08:00–08:25 식사 아침과 여권 확인" href="#day-15-stop-1">
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">동라이순 APM점 저녁</strong><strong class="timetable-compact-label">저녁</strong></span>
+</a></div></div><div class="schedule-column" data-timetable-column="15"><div class="schedule-day" id="day-15-day-calendar" data-calendar-day="15"><a data-timetable-day="15" href="#day-15-detail-table">12/15 화<strong>자금성·경산공원</strong></a></div><div class="schedule-lane"><a class="slot-block meal short-slot" data-calendar-kind="food" style="--offset:60;--duration:25" title="08:00–08:25 칭펑바오즈 아침 · 여권 확인" aria-label="12월 15일 08:00–08:25 식사 칭펑바오즈 아침 · 여권 확인" href="#day-15-stop-1">
   <span class="slot-block-time">08:00–08:25</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">아침과 여권 확인</strong><strong class="timetable-compact-label">아침</strong></span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">칭펑바오즈 아침 · 여권 확인</strong><strong class="timetable-compact-label">칭펑바오즈</strong></span>
 </a><a class="slot-block travel short-slot" data-calendar-kind="move" style="--offset:85;--duration:50" title="08:25–09:15 호텔 → 천안문 광장 보안검색 입구" aria-label="12월 15일 08:25–09:15 교통 호텔 → 천안문 광장 보안검색 입구" href="#day-15-hotel-to-square">
   <span class="slot-block-time">08:25–09:15</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">호텔 → 천안문 광장 보안검색 입구</strong><strong class="timetable-compact-label">광장 이동</strong></span>
@@ -258,12 +287,12 @@
 </a><a class="slot-block sight" data-calendar-kind="sight" style="--offset:195;--duration:210" title="10:15–13:45 자금성 중앙축·보물관 관람" aria-label="12월 15일 10:15–13:45 관람 자금성 중앙축·보물관 관람" href="#day-15-stop-3">
   <span class="slot-block-time">10:15–13:45</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">자금성 중앙축·보물관 관람</strong><strong class="timetable-compact-label">자금성</strong></span>
-</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:405;--duration:60" title="13:45–14:45 신무문 근처 점심" aria-label="12월 15일 13:45–14:45 식사 신무문 근처 점심" href="#day-15-stop-4">
+</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:405;--duration:60" title="13:45–14:45 첸산야오 가든 레스토랑 점심" aria-label="12월 15일 13:45–14:45 식사 첸산야오 가든 레스토랑 점심" href="#day-15-stop-4">
   <span class="slot-block-time">13:45–14:45</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">신무문 근처 점심</strong><strong class="timetable-compact-label">점심</strong></span>
-</a><a class="slot-block travel short-slot brief-slot" data-calendar-kind="move" style="--offset:465;--duration:15" title="14:45–15:00 자금성 신무문 일대 → 경산공원 남문" aria-label="12월 15일 14:45–15:00 교통 자금성 신무문 일대 → 경산공원 남문" href="#day-15-palace-to-park">
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">첸산야오 가든 레스토랑 점심</strong><strong class="timetable-compact-label">점심</strong></span>
+</a><a class="slot-block travel short-slot brief-slot" data-calendar-kind="move" style="--offset:465;--duration:15" title="14:45–15:00 점심 장소 → 경산공원" aria-label="12월 15일 14:45–15:00 교통 점심 장소 → 경산공원" href="#day-15-palace-to-park">
   <span class="slot-block-time">14:45–15:00</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">자금성 신무문 일대 → 경산공원 남문</strong><strong class="timetable-compact-label">경산 이동</strong></span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">점심 장소 → 경산공원</strong><strong class="timetable-compact-label">경산 이동</strong></span>
 </a><a class="slot-block sight" data-calendar-kind="sight" style="--offset:480;--duration:60" title="15:00–16:00 경산공원" aria-label="12월 15일 15:00–16:00 관람 경산공원" href="#day-15-stop-5">
   <span class="slot-block-time">15:00–16:00</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">경산공원</strong><strong class="timetable-compact-label">경산공원</strong></span>
@@ -275,10 +304,10 @@
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">☕</span> <strong class="timetable-full-label">숙소 또는 카페 휴식</strong><strong class="timetable-compact-label">카페 휴식</strong></span>
 </a><a class="slot-block meal" data-calendar-kind="food" style="--offset:630;--duration:90" title="17:30–19:00 왕푸징 저녁" aria-label="12월 15일 17:30–19:00 식사 왕푸징 저녁" href="#day-15-stop-7">
   <span class="slot-block-time">17:30–19:00</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">왕푸징 저녁</strong><strong class="timetable-compact-label">오리구이</strong></span>
-</a></div></div><div class="schedule-column" data-timetable-column="16"><div class="schedule-day" id="day-16-day-calendar" data-calendar-day="16"><a data-timetable-day="16" href="#day-16-detail-table">12/16 수<strong>천단공원·첸먼</strong></a></div><div class="schedule-lane"><a class="slot-block meal short-slot" data-calendar-kind="food" style="--offset:90;--duration:45" title="08:30–09:15 숙소 근처 아침" aria-label="12월 16일 08:30–09:15 식사 숙소 근처 아침" href="#day-16-stop-1">
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">왕푸징 저녁</strong><strong class="timetable-compact-label">저녁</strong></span>
+</a></div></div><div class="schedule-column" data-timetable-column="16"><div class="schedule-day" id="day-16-day-calendar" data-calendar-day="16"><a data-timetable-day="16" href="#day-16-detail-table">12/16 수<strong>천단공원·첸먼</strong></a></div><div class="schedule-lane"><a class="slot-block meal short-slot" data-calendar-kind="food" style="--offset:90;--duration:45" title="08:30–09:15 칭펑바오즈 덩스커우점 아침" aria-label="12월 16일 08:30–09:15 식사 칭펑바오즈 덩스커우점 아침" href="#day-16-stop-1">
   <span class="slot-block-time">08:30–09:15</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">숙소 근처 아침</strong><strong class="timetable-compact-label">아침</strong></span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">칭펑바오즈 덩스커우점 아침</strong><strong class="timetable-compact-label">칭펑바오즈</strong></span>
 </a><a class="slot-block travel short-slot" data-calendar-kind="move" style="--offset:135;--duration:45" title="09:15–10:00 호텔 → 천단공원 동문" aria-label="12월 16일 09:15–10:00 교통 호텔 → 천단공원 동문" href="#day-16-stop-2">
   <span class="slot-block-time">09:15–10:00</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">호텔 → 천단공원 동문</strong><strong class="timetable-compact-label">천단 이동</strong></span>
@@ -288,9 +317,9 @@
 </a><a class="slot-block travel short-slot" data-calendar-kind="move" style="--offset:290;--duration:40" title="11:50–12:30 천단공원 → 첸먼" aria-label="12월 16일 11:50–12:30 교통 천단공원 → 첸먼" href="#day-16-stop-4">
   <span class="slot-block-time">11:50–12:30</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🚌</span> <strong class="timetable-full-label">천단공원 → 첸먼</strong><strong class="timetable-compact-label">첸먼 이동</strong></span>
-</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:330;--duration:60" title="12:30–13:30 전문대가 주변 점심" aria-label="12월 16일 12:30–13:30 식사 전문대가 주변 점심" href="#day-16-qianmen-lunch">
+</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:330;--duration:60" title="12:30–13:30 팡좐창 69호 첸먼점 점심" aria-label="12월 16일 12:30–13:30 식사 팡좐창 69호 첸먼점 점심" href="#day-16-qianmen-lunch">
   <span class="slot-block-time">12:30–13:30</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">전문대가 주변 점심</strong><strong class="timetable-compact-label">점심</strong></span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">팡좐창 69호 첸먼점 점심</strong><strong class="timetable-compact-label">점심</strong></span>
 </a><a class="slot-block sight" data-calendar-kind="sight" style="--offset:390;--duration:100" title="13:30–15:10 전문대가 → 다스란" aria-label="12월 16일 13:30–15:10 관람 전문대가 → 다스란" href="#day-16-stop-5">
   <span class="slot-block-time">13:30–15:10</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">전문대가 → 다스란</strong><strong class="timetable-compact-label">다스란</strong></span>
@@ -303,12 +332,12 @@
 </a><a class="slot-block optional" data-calendar-kind="shop" style="--offset:560;--duration:160" title="16:20–19:00 싼리툰 또는 올림픽공원" aria-label="12월 16일 16:20–19:00 쇼핑 싼리툰 또는 올림픽공원" href="#day-16-stop-7">
   <span class="slot-block-time">16:20–19:00</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🛍️</span> <strong class="timetable-full-label">싼리툰 또는 올림픽공원</strong><strong class="timetable-compact-label">선택 일정</strong></span>
-</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:720;--duration:90" title="19:00–20:30 왕푸징 또는 싼리툰 저녁" aria-label="12월 16일 19:00–20:30 식사 왕푸징 또는 싼리툰 저녁" href="#day-16-day16-dinner">
+</a><a class="slot-block meal" data-calendar-kind="food" style="--offset:720;--duration:90" title="19:00–20:30 진장샤오 또는 타오타오쥐 저녁" aria-label="12월 16일 19:00–20:30 식사 진장샤오 또는 타오타오쥐 저녁" href="#day-16-day16-dinner">
   <span class="slot-block-time">19:00–20:30</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">왕푸징 또는 싼리툰 저녁</strong><strong class="timetable-compact-label">저녁</strong></span>
-</a></div></div><div class="schedule-column" data-timetable-column="17"><div class="schedule-day" id="day-17-day-calendar" data-calendar-day="17"><a data-timetable-day="17" href="#day-17-detail-table">12/17 목<strong>서우두공항·귀국</strong></a></div><div class="schedule-lane"><a class="slot-block meal" data-calendar-kind="food" style="--offset:60;--duration:60" title="08:00–09:00 아침과 짐 정리" aria-label="12월 17일 08:00–09:00 식사 아침과 짐 정리" href="#day-17-stop-1">
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">진장샤오 또는 타오타오쥐 저녁</strong><strong class="timetable-compact-label">저녁</strong></span>
+</a></div></div><div class="schedule-column" data-timetable-column="17"><div class="schedule-day" id="day-17-day-calendar" data-calendar-day="17"><a data-timetable-day="17" href="#day-17-detail-table">12/17 목<strong>서우두공항·귀국</strong></a></div><div class="schedule-lane"><a class="slot-block meal" data-calendar-kind="food" style="--offset:60;--duration:60" title="08:00–09:00 칭펑바오즈 아침 · 짐 정리" aria-label="12월 17일 08:00–09:00 식사 칭펑바오즈 아침 · 짐 정리" href="#day-17-stop-1">
   <span class="slot-block-time">08:00–09:00</span>
-  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">아침과 짐 정리</strong><strong class="timetable-compact-label">아침</strong></span>
+  <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">🍽️</span> <strong class="timetable-full-label">칭펑바오즈 아침 · 짐 정리</strong><strong class="timetable-compact-label">칭펑바오즈</strong></span>
 </a><a class="slot-block optional" data-calendar-kind="sight" style="--offset:120;--duration:80" title="09:00–10:20 둥쓰 골목 또는 기념품" aria-label="12월 17일 09:00–10:20 관람 둥쓰 골목 또는 기념품" href="#day-17-stop-2">
   <span class="slot-block-time">09:00–10:20</span>
   <span class="timetable-slot-label"><span class="timetable-emoji" aria-hidden="true">📍</span> <strong class="timetable-full-label">둥쓰 골목 또는 기념품</strong><strong class="timetable-compact-label">둥쓰 후퉁</strong></span>
@@ -343,6 +372,10 @@
       <details class="itinerary-dining-details"><summary>이날 식당·메뉴</summary><ul data-dining-stops></ul><p data-dining-empty hidden></p></details>
       <p>숫자 핀 · 방문지 / 주황색 식 핀 · 식당 후보</p>
     </section>
+    <div class="schedule-walk-controls" data-walk-controls hidden>
+      <button type="button" data-walk-reset>하루 지도</button>
+      <span>실선 기본 · 점선 선택</span>
+    </div>
     <div id="scheduleRouteMap" aria-label="베이징 방문지 지도"><noscript><a href="#route-map">상단 날짜별 지도</a></noscript></div>
     <section class="timetable-activity" aria-labelledby="timetable-activity-title" hidden>
       <h3 id="timetable-activity-title">상세 일정</h3>
@@ -356,23 +389,23 @@
   <div class="trip-days">
     <details class="trip-day-summary" id="day-summary-13" data-summary-day="13">
       <summary><time datetime="2026-12-13">12.13 일</time><span class="trip-day-distance"><span data-distance-total>약 82.1 km</span> <span data-distance-walking>· 도보 약 0.8 km</span></span></summary>
-      <dl><div><dt>식사</dt><dd>왕푸징 APM 저녁 · 외파가 또는 같은 층 양꼬치</dd></div><div><dt>랜드마크</dt><dd>왕푸징 보행거리 · 스차하이 허우하이 야경(선택)</dd></div><div><dt>숙소</dt><dd>선월드 체크인</dd></div><div><dt>교통</dt><dd>당산 → 김포공항역(9호선) → 인천 T2(공항철도) → 서우두 T2(OZ333) → 선월드(택시) → 왕푸징(도보)</dd></div></dl>
+      <dl><div><dt>식사</dt><dd>쓰지민푸 덩스커우점 · 대기 시 외파가 왕푸징 APM점</dd></div><div><dt>랜드마크</dt><dd>왕푸징 · 스차하이 또는 난뤄구샹(선택)</dd></div><div><dt>숙소</dt><dd>선월드 체크인</dd></div><div><dt>교통</dt><dd>당산 → 김포공항역(9호선) → 인천 T2(공항철도) → 서우두 T2(OZ333) → 선월드(택시) → 왕푸징(도보)</dd></div></dl>
     </details>
     <details class="trip-day-summary" id="day-summary-14" data-summary-day="14">
       <summary><time datetime="2026-12-14">12.14 월</time><span class="trip-day-distance"><span data-distance-total>약 164.6 km</span> <span data-distance-walking>· 관람 도보 별도</span></span></summary>
-      <dl><div><dt>식사</dt><dd>호텔 근처 아침 · 투어 중 점심(1인 50~100위안) · 왕푸징 저녁</dd></div><div><dt>랜드마크</dt><dd>무톈위 만리장성 · 이화원</dd></div><div><dt>숙소</dt><dd>선월드 2박째</dd></div><div><dt>교통</dt><dd>선월드 → 왕징 SUNNY COFFEE(디디) → 무톈위 → 이화원 → 시내(투어 차량)</dd></div></dl>
+      <dl><div><dt>식사</dt><dd>전날 준비한 아침 · 가이드 안내 점심 · 동라이순 또는 카페 쯔</dd></div><div><dt>랜드마크</dt><dd>무톈위 만리장성 · 이화원 · <a href="#day-14-kunming-lake">쿤밍호</a></dd></div><div><dt>숙소</dt><dd>선월드 2박째</dd></div><div><dt>교통</dt><dd>선월드 → 왕징 SUNNY COFFEE(디디) → 무톈위 → 이화원 → 시내(투어 차량)</dd></div></dl>
     </details>
     <details class="trip-day-summary" id="day-summary-15" data-summary-day="15" open>
       <summary><time datetime="2026-12-15">12.15 화</time><span class="trip-day-distance"><span data-distance-total>약 7.7 km</span> <span data-distance-walking>· 도보 약 7.7 km</span></span></summary>
-      <dl><div><dt>식사</dt><dd>호텔 근처 아침 · 자금성 신무문 쪽 점심 · 카페 휴식 뒤 왕푸징 오리구이</dd></div><div><dt>랜드마크</dt><dd>천안문 광장 · 자금성 오문·신무문 · 경산공원</dd></div><div><dt>숙소</dt><dd>선월드 3박째</dd></div><div><dt>교통</dt><dd>호텔 → 광장 → 자금성 → 경산공원 → 호텔(도보, 복귀 시 디디 가능)</dd></div></dl>
+      <dl><div><dt>식사</dt><dd>칭펑바오즈 · 첸산야오 가든 점심 · 사계민복 또는 황팅</dd></div><div><dt>랜드마크</dt><dd>천안문 광장 · 자금성 오문·신무문 · <a href="#day-15-stop-5">경산공원</a></dd></div><div><dt>숙소</dt><dd>선월드 3박째</dd></div><div><dt>교통</dt><dd>호텔 → 광장 → 자금성 → 경산공원 → 호텔(도보, 복귀 시 디디 가능)</dd></div></dl>
     </details>
     <details class="trip-day-summary" id="day-summary-16" data-summary-day="16">
       <summary><time datetime="2026-12-16">12.16 수</time><span class="trip-day-distance"><span data-distance-total>약 15.7 km</span> <span data-distance-walking>· 도보 약 4.0 km</span></span></summary>
-      <dl><div><dt>식사</dt><dd>호텔 근처 아침 · 첸먼 점심(자장면 또는 샤오마이) · 첸먼 카페 · 왕푸징/싼리툰 저녁</dd></div><div><dt>랜드마크</dt><dd>천단공원 · 전문대가·다스란 · 북경대(승인 시) · 싼리툰/올림픽공원(선택)</dd></div><div><dt>숙소</dt><dd>선월드 4박째</dd></div><div><dt>교통</dt><dd>덩스커우 → 톈탄둥먼(5호선) → 충원먼(2호선 환승) → 첸먼·다스란(도보) → 호텔(디디)</dd></div></dl>
+      <dl><div><dt>식사</dt><dd>칭펑바오즈 · 팡좐창 69호 첸먼점 · 진장샤오 또는 타오타오쥐 · 브라세리 1893 선택</dd></div><div><dt>랜드마크</dt><dd><a href="#day-16-stop-3">천단공원</a> · 전문대가·다스란 · 북경대(승인 시) · 싼리툰/올림픽공원(선택)</dd></div><div><dt>숙소</dt><dd>선월드 4박째</dd></div><div><dt>교통</dt><dd>덩스커우 → 톈탄둥먼(5호선) → 충원먼(2호선 환승) → 첸먼·다스란(도보) → 호텔(디디)</dd></div></dl>
     </details>
     <details class="trip-day-summary" id="day-summary-17" data-summary-day="17">
       <summary><time datetime="2026-12-17">12.17 목</time><span class="trip-day-distance"><span data-distance-total>약 26.7 km</span> <span data-distance-walking>· 후퉁 선택 시 도보 +2.9 km</span></span></summary>
-      <dl><div><dt>식사</dt><dd>호텔 근처 아침 · 서우두공항 출국장 점심(시간 여유 시)</dd></div><div><dt>랜드마크</dt><dd>둥쓰쓰탸오 후퉁(선택) · 서우두 T2</dd></div><div><dt>숙소</dt><dd>선월드 체크아웃</dd></div><div><dt>교통</dt><dd>호텔 → 서우두 T2(디디) → 인천 T2(OZ334)</dd></div></dl>
+      <dl><div><dt>식사</dt><dd>칭펑바오즈 · 여유가 있을 때만 서우두 T2에서 점심</dd></div><div><dt>랜드마크</dt><dd>둥쓰쓰탸오 후퉁(선택) · 서우두 T2</dd></div><div><dt>숙소</dt><dd>선월드 체크아웃</dd></div><div><dt>교통</dt><dd>호텔 → 서우두 T2(디디) → 인천 T2(OZ334)</dd></div></dl>
     </details>
   </div>
   <details class="story-fold" data-week-only><summary><span>거리 계산 기준과 출처</span></summary>
@@ -643,26 +676,25 @@
           </ol><p class="activity-route-tip">첫날에는 왕푸징 남북 전 구간을 돌 필요 없이 APM까지만 왕복하는 동선이 편합니다.</p><p class="activity-route-links"><a href="https://english.beijing.gov.cn/travellinginbeijing/commercialareas/202603/t20260320_4562382.html">베이징시 왕푸징 거리 안내</a> · <a href="https://english.beijing.gov.cn/travellinginbeijing/shopping/shoppingcenters/202006/t20200623_1931052.html?v=jt">APM 위치·주소</a></p></section>
         </td>
       </tr>
-      <tr id="day-13-stop-4" data-route-kind="food" data-location="" data-schedule-area="wangfujing">
+      <tr id="day-13-stop-4" data-route-kind="food" data-location="siji">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-13T19:00:00+08:00">19:00</time>–<time datetime="2026-12-13T20:15:00+08:00">20:15</time></span><small class="daily-zone">베이징</small><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간 15분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>왕푸징 저녁</strong><p>먼저 APM 6층 <a href="food.html#waipojia">외파가</a>에서 실내 가정식을 고려하세요. 대기가 길면 같은 층 <a href="food.html#lamb-skewers">헌지우이치엔 양꼬치</a>나 바로 앉을 수 있는 곳으로 바꿔요.</p>
-          <section class="activity-route"><h5>추천 동선</h5><ol>
-            <li><span class="trip-phrase activity-stop"><strong>베이징 APM</strong> <span class="activity-stop-translation">(<span lang="en">Beijing apm</span> · <span class="phrase-text" lang="zh-Hans">北京apm</span>)</span></span><p>당일 층 안내에서 식당을 확인합니다. 외파가 대기가 길면 같은 쇼핑몰에서 바로 착석할 수 있는 식당으로 바꿉니다.</p></li>
-            <li><span class="trip-phrase activity-stop"><strong>외파가</strong> <span class="activity-stop-translation">(<span lang="en">Grandma’s Home</span> · <span class="phrase-text" lang="zh-Hans">外婆家</span>)</span></span><p>두 사람은 동파육에 채소, 밥처럼 나눠 먹기 쉬운 메뉴부터 고릅니다. 실내에서 앉아 먹는 식사를 우선합니다.</p></li>
-          </ol><p class="activity-route-tip">입점층과 대기 시간은 당일 쇼핑몰 안내를 기준으로 보세요.</p><p class="activity-route-links"><a href="food.html?area=wangfujing#places">왕푸징 식당 후보</a> · <a href="shopping.html#wangfujing-tech">왕푸징 로봇·전자제품 매장</a></p></section>
-        </td>
+        <td class="daily-action"><strong>쓰지민푸 덩스커우점 저녁</strong><p>짐을 두고 가까운 <a href="food.html#siji-minfu">쓰지민푸(사계민복) 왕푸징 덩스커우점</a>부터 가세요. 도착일 대기는 확인할 수 없습니다. 입구에서 2인 대기 시간을 물어보고 30분이 넘으면 실내에서 바로 앉을 수 있는 <a href="food.html#waipojia">외파가 APM점</a>을 우선하세요. 같은 쇼핑몰의 <a href="food.html#lamb-skewers">헌지우이치엔 양꼬치</a>도 대안입니다.</p><section class="activity-route"><h5>식당과 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>쓰지민푸 덩스커우점</strong> <span class="activity-stop-translation">(<span lang="en">Siji Minfu Dengshikou</span> · <span class="phrase-text" lang="zh-Hans">四季民福烤鸭店(王府井灯市口店)</span>)</span></span><p>덩스커우 서가 32번지 둥화호텔 1층입니다. 첫날 오리구이를 먹으면 15일에는 같은 주문을 반복할 필요 없이 황팅이나 왕푸징 실내식당을 고릅니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>오리구이 반 마리</strong> <span class="activity-stop-translation">(<span lang="en">Half a Peking Duck</span> · <span class="phrase-text" lang="zh-Hans">半只北京烤鸭</span>)</span></span><p>두 분이면 반 마리 가능 여부부터 물어보세요.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>밀전병·파채·오리 소스</strong> <span class="activity-stop-translation">(<span lang="en">Pancakes, Shredded Scallions and Duck Sauce</span> · <span class="phrase-text" lang="zh-Hans">荷叶饼、葱丝、甜面酱</span>)</span></span><p>오리와 함께 나오는 구성을 확인하고, 채소 한 접시를 곁들여도 좋습니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>홍소육·채소·밥</strong> <span class="activity-stop-translation">(<span lang="en">Red-Braised Pork, Vegetables and Rice</span> · <span class="phrase-text" lang="zh-Hans">红烧肉、青菜、米饭</span>)</span></span><p>외파가로 자리를 옮겼을 때 메뉴에서 가능한 조합을 골라 두 사람이 나눠 먹습니다.</p></li>
+          </ol><p class="activity-route-links"><a href="https://gs.ctrip.com/html5/you/foods/Beijing1/245592.html">쓰지민푸 덩스커우점 주소·메뉴</a> · <a href="https://uri.amap.com/search?keyword=四季民福烤鸭店王府井灯市口店&amp;city=北京">고덕지도</a></p></section></td>
       </tr>
       <tr id="day-13-stop-5" data-route-kind="sight" data-location="houhai">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-13T20:15:00+08:00">20:15</time>–<time datetime="2026-12-13T22:00:00+08:00">22:00</time></span><small class="daily-zone">베이징</small><span class="daily-status">선택</span><small class="daily-duration"> <span>1시간 45분</span> 이동·복귀 포함</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="관람" title="관람">📍</span></td>
-        <td class="daily-action"><strong>스차하이 허우하이 야경</strong><span class="daily-mode">여유가 있을 때만 · 택시 또는 디디 + 도보</span><p>저녁이 길어지거나 피곤하면 왕푸징에서 호텔로 바로 돌아와요. 야경을 보러 가면 호숫가를 짧게 걷고 선월드로 돌아옵니다.</p>
-          <section class="activity-route"><h5>야경 산책</h5><ol>
-            <li><span class="trip-phrase activity-stop"><strong>옌다이셰제</strong> <span class="activity-stop-translation">(<span class="phrase-text" lang="zh-Hans">烟袋斜街</span>)</span></span><p>골목을 따라 인딩차오 쪽으로 걸어요.</p></li>
-            <li><span class="trip-phrase activity-stop"><strong>인딩차오</strong> <span class="activity-stop-translation">(<span class="phrase-text" lang="zh-Hans">银锭桥</span>)</span></span><p>첸하이와 허우하이 사이에 놓인 돌다리에서 양쪽 물길을 봅니다.</p></li>
-            <li><span class="trip-phrase activity-stop"><strong>허우하이</strong> <span class="activity-stop-translation">(<span class="phrase-text" lang="zh-Hans">后海</span>)</span></span><p>호숫가를 잠깐 걷고 큰길로 나와 호텔로 돌아옵니다.</p></li>
-          </ol><p class="activity-route-links"><a href="https://english.beijing.gov.cn/travellinginbeijing/hotroutes/202406/t20240627_3730281.html">베이징시 스차하이 산책 코스</a></p></section>
-        </td>
+        <td class="daily-action"><strong>스차하이 또는 난뤄구샹</strong><span class="daily-mode">선택 · 디디 왕복, 산책은 한 구역만</span><p>저녁이 일찍 끝나고 다리가 괜찮을 때만 나갑니다. 호수 야경과 카페를 원하면 스차하이, 후퉁과 실내 커피를 원하면 난뤄구샹을 고르세요. 탕팡 두 지점 모두 늦은 시간 영업과 실내 좌석을 당일 확인합니다.</p><section class="activity-route"><h5>저녁 뒤 짧은 코스 두 가지</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>스차하이</strong> <span class="activity-stop-translation">(<span lang="en">Shichahai</span> · <span class="phrase-text" lang="zh-Hans">什刹海</span>)</span></span><p>디디로 스차하이역 큰길 근처까지 갑니다. 옌다이셰제(Yandai Xiejie, 烟袋斜街)에서 인딩차오(Yinding Bridge, 银锭桥)까지 보고 바로 돌아오면 호수 한 바퀴를 돌 필요가 없습니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>탕팡 커피 스차하이점</strong> <span class="activity-stop-translation">(<span lang="en">Tangfang Coffee Shichahai</span> · <span class="phrase-text" lang="zh-Hans">糖房咖啡(什刹海店)</span>)</span></span><p>인딩차오 옆 첸하이 동쪽 22번지 칭윈러우 3·4층입니다. 계단이 힘들면 입구에서 이동 방법을 먼저 물어보고 호숫가만 봐도 됩니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>난뤄구샹</strong> <span class="activity-stop-translation">(<span lang="en">Nanluoguxiang</span> · <span class="phrase-text" lang="zh-Hans">南锣鼓巷</span>)</span></span><p>이쪽을 고르면 탕팡 커피 난뤄점이 가까운 골목 북쪽을 기준으로 택시 하차 장소를 잡습니다. 골목 끝까지 걸을 필요는 없습니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>탕팡 커피 난뤄점</strong> <span class="activity-stop-translation">(<span lang="en">Tangfang Coffee Nanluo</span> · <span class="phrase-text" lang="zh-Hans">糖房咖啡(南锣鼓巷店)</span>)</span></span><p>난뤄구샹 24번지. 주문은 따뜻한 라테(Hot Latte, 热拿铁)와 케이크(Cake, 蛋糕)처럼 고르면 됩니다. 실제 메뉴와 좌석은 현장에서 확인하세요.</p></li>
+          </ol><p class="activity-route-links"><a href="https://r.visitbeijing.com.cn/index.php/food/52">탕팡 지점 안내</a> · <a href="https://uri.amap.com/search?keyword=糖房咖啡什刹海店&amp;city=北京">스차하이점 지도</a> · <a href="https://uri.amap.com/search?keyword=糖房咖啡南锣鼓巷店&amp;city=北京">난뤄점 지도</a></p></section></td>
       </tr>
     </tbody>
   </table>
@@ -676,7 +708,7 @@
       <tr id="day-14-stop-1" data-route-kind="food" data-location="" data-schedule-area="sunworld">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T06:50:00+08:00">06:50</time>–<time datetime="2026-12-14T07:25:00+08:00">07:25</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>35분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>아침·출발 준비</strong><p>출발이 이르니 전날 살 수 있는 간단한 아침을 준비하세요. 여권 두 개, 바우처, 장갑, 물만 가볍게 챙기고 <a href="weather.html#weather">무톈위 기온과 돌풍</a>을 확인해요.</p></td>
+        <td class="daily-action"><strong>전날 준비한 아침</strong><p>07:25 택시 출발에 맞춰 전날 저녁에 빵·요거트와 물을 사 두고 방에서 먹습니다. 시간에 여유가 있고 문이 열려 있으면 호텔 건너편 <a href="food.html#meals-qingfeng">칭펑바오즈 덩스커우점</a>에서 바오쯔를 포장할 수 있습니다. <a href="stay.html#stay-breakfast">선월드 조식은 예약 포함 여부가 확인되지 않았습니다.</a> 여권 두 개와 투어 바우처도 챙기세요.</p></td>
       </tr>
       <tr id="day-14-stop-2" data-route-kind="move" data-location="wangjing">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T07:25:00+08:00">07:25</time>–<time datetime="2026-12-14T08:15:00+08:00">08:15</time></span><span class="daily-status">목표</span><small class="daily-duration"> <span>50분</span> 배정</small></td>
@@ -719,17 +751,20 @@
       <tr id="day-14-stop-5" data-route-kind="food" data-location="" data-schedule-area="wall">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T13:00:00+08:00">13:00</time>–<time datetime="2026-12-14T13:45:00+08:00">13:45</time></span><span class="daily-status">예시</span><small class="daily-duration"> <span>45분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>투어 중 점심</strong><p>가이드가 안내하는 식당가 이용. 판매처 기준 별도 비용 1인 50~100위안, 두 사람 합계 100~200위안입니다.</p></td>
+        <td class="daily-action"><strong>투어 중 점심 · 가이드가 안내</strong><p>SUNNYTOUR 가이드가 안내하는 식당가에서 앉아서 먹습니다. 매장명은 공개 안내에서 확인되지 않습니다. 판매처 안내 별도 비용은 1인 50~100위안, 두 사람 100~200위안입니다. <a href="https://experiences.myrealtrip.com/products/3886776">투어 점심 안내</a></p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>토마토 달걀볶음</strong> <span class="activity-stop-translation">(<span lang="en">Tomato and Scrambled Eggs</span> · <span class="phrase-text" lang="zh-Hans">番茄炒蛋</span>)</span></span><p>가이드가 안내한 식당에 있으면 밥과 나눠 먹기 좋은 메뉴입니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>흰밥</strong> <span class="activity-stop-translation">(<span lang="en">Steamed Rice</span> · <span class="phrase-text" lang="zh-Hans">米饭</span>)</span></span><p>두 공기를 기본으로 생각하고 반찬은 현장 메뉴에서 고르세요.</p></li>
+          </ol></section></td>
       </tr>
       <tr id="day-14-wall-to-summer" data-route-kind="move" data-location="summer">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T13:45:00+08:00">13:45</time>–<time datetime="2026-12-14T15:10:00+08:00">15:10</time></span><span class="daily-status">예시</span><small class="daily-duration"> <span>1시간 25분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="교통" title="교통">🚌</span></td>
         <td class="daily-action"><strong>무톈위 → 이화원</strong><span class="daily-mode">SUNNYTOUR 전용 차량 · 약 71.1 km</span><p>가이드가 지정한 시간에 차량으로 돌아옵니다.</p></td>
       </tr>
-      <tr id="day-14-stop-6" data-route-kind="sight" data-location="summer">
-        <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T15:10:00+08:00">15:10</time>–<time datetime="2026-12-14T17:10:00+08:00">17:10</time></span><span class="daily-status">예시</span><small class="daily-duration"> <span>2시간</span> 배정</small></td>
+      <tr id="day-14-stop-6" data-route-kind="sight" data-location="summer" data-walk-route="kunming">
+        <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T15:10:00+08:00">15:10</time>–<time datetime="2026-12-14T15:50:00+08:00">15:50</time></span><span class="daily-status">예시</span><small class="daily-duration"> <span>40분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="관람" title="관람">📍</span></td>
-        <td class="daily-action"><strong>이화원 정원과 호수</strong><p>일부 전각의 월요일 운영 여부를 가이드에게 확인합니다.</p>
+        <td class="daily-action"><strong>이화원 입장</strong><p>SUNNYTOUR 차량이 어느 문에 서는지와 차량 복귀 시각을 가이드에게 확인하세요. 지도는 동궁문을 이용할 때의 추천 경로입니다.</p>
           <section class="activity-route"><h5>입구별 추천 동선</h5>
             <p class="activity-route-lead">가이드가 안내하는 하차문에 맞춰 아래에서 한 코스만 선택하세요.</p>
             <ol>
@@ -739,15 +774,31 @@
             </ol><p class="activity-route-tip">세 문 중 당일 하차한 문 기준으로 한 코스만 선택하세요. 월요일에는 불향각·쑤저우제 등 유료 내부 구역의 정기 휴관을 고려해 야외 길을 잡았습니다.</p><p class="activity-route-links"><a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/summerpalace/tips/202301/t20230111_2896584.html">이화원 공식 문별 동선</a> · <a href="https://korean.beijing.gov.cn/specials/parktours/guidevisitors/summerpalace/index.html">이화원 개방 시간·월요일 휴관</a> · <a href="https://summerpalace.net.cn/guide_map.html">이화원 지도·화장실</a></p></section>
         </td>
       </tr>
+      <tr id="day-14-kunming-lake" data-route-kind="sight" data-location="summer" data-schedule-place="이화원 북쪽 호숫가" data-walk-route="kunming">
+        <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T15:50:00+08:00">15:50</time>–<time datetime="2026-12-14T17:10:00+08:00">17:10</time></span><span class="daily-status">예시</span><small class="daily-duration"><span>1시간 20분</span> 배정</small></td>
+        <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="관람" title="관람">📍</span></td>
+        <td class="daily-action"><strong>쿤밍호 산책</strong><span class="daily-mode">동궁문 기준 · 호숫가 산책과 휴식</span><p>이화원 투어 안의 예시 시간입니다. 지도 1~4번이 동궁문에서 호숫가까지 가는 순서입니다. 걷는 길은 현장 표지를 따르고, 물가에서 쉰 뒤 가이드가 정한 집결지로 돌아옵니다.</p>
+          <section class="activity-route"><h5>동궁문에서 쿤밍호까지</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>동궁문</strong> <span class="activity-stop-translation">(<span lang="en">East Palace Gate</span> · <span class="phrase-text" lang="zh-Hans">东宫门</span>)</span></span><p>검표를 마치고 인수전 쪽으로 직진합니다. 집결 장소와 시각을 먼저 확인하세요.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>인수전</strong> <span class="activity-stop-translation">(<span lang="en">Hall of Benevolence and Longevity</span> · <span class="phrase-text" lang="zh-Hans">仁寿殿</span>)</span></span><p>전각 앞에서 외관을 보고, 덕화원 쪽 야외 통로를 따라 낙수당 방면으로 이동합니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>낙수당 앞</strong> <span class="activity-stop-translation">(<span lang="en">Hall of Happiness and Longevity</span> · <span class="phrase-text" lang="zh-Hans">乐寿堂</span>)</span></span><p>호숫가 앞마당 쪽에서 물을 처음 가까이 봅니다. 다리가 불편하면 여기에서 충분히 보고 돌아가도 됩니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>쿤밍호 · 요월문 앞</strong> <span class="activity-stop-translation">(<span lang="en">Kunming Lake · Inviting Moon Gate</span> · <span class="phrase-text" lang="zh-Hans">昆明湖 · 邀月门</span>)</span></span><p>요월문은 장랑 동쪽 초입입니다. 문 주변 호숫가에서 사진을 찍고 쉬세요. 장랑 끝까지 갈 필요는 없습니다.</p></li>
+          </ol><p class="activity-route-tip">신건궁문(新建宫门, New Palace Gate)에 내리면 동쪽 제방의 청동 소(铜牛, Bronze Ox) 쪽에서 호수와 십칠공교(十七孔桥, Seventeen-Arch Bridge)를 봅니다. 북궁문(北宫门, North Palace Gate)이라면 가이드에게 계단이 적은 호숫가 접근로를 확인하세요.</p><p class="activity-route-links"><a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/summerpalace/tips/202301/t20230111_2896584.html">베이징시 입구별 동선</a> · <a href="https://summerpalace.net.cn/guide_map.html">이화원 공식 지도</a></p></section>
+        </td>
+      </tr>
       <tr id="day-14-summer-to-city" data-route-kind="move" data-location="sunworld">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T17:10:00+08:00">17:10</time>–<time datetime="2026-12-14T18:30:00+08:00">18:30</time></span><span class="daily-status">예시</span><small class="daily-duration"> <span>1시간 20분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="교통" title="교통">🚌</span></td>
         <td class="daily-action"><strong>이화원 → 시내 하차지</strong><span class="daily-mode">시내 복귀 · 호텔까지 기준 · 약 20.6 km</span><p>가이드가 안내하는 하차지에서 내리고, 왕푸징까지 거리가 남으면 디디나 일반 택시로 이어서 이동합니다.</p><p>굿즈를 사고 싶다면 가이드에게 이화원 이후 개별 이동이 가능한지 확인하세요. 북경대 서문 옆 매장에 18:30 전에 갈 수 있으면 <a href="shopping.html#campus-goods">서문 사진 → 굿즈숍 → 우다오커우 저녁</a>을 선택할 수 있어요.</p></td>
       </tr>
-      <tr id="day-14-stop-7" data-route-kind="food" data-location="" data-schedule-area="sunworld">
+      <tr id="day-14-stop-7" data-route-kind="food" data-location="" data-schedule-area="wangfujing" data-schedule-place="왕푸징 APM 5층">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-14T19:00:00+08:00">19:00</time>–<time datetime="2026-12-14T20:30:00+08:00">20:30</time></span><span class="daily-status">예시</span><small class="daily-duration"> <span>1시간 30분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>숙소 근처 저녁</strong><p>시내 하차 후 오래 돌아다니지 말고 숙소 근처에서 앉아 저녁을 먹어요. 늦으면 복귀해서 짐을 두고 간단하게 드세요. <a href="food.html#food-plan">날짜별 식사와 쉬는 시간</a></p></td>
+        <td class="daily-action"><strong>동라이순 APM점 저녁</strong><p>시내에 돌아오면 왕푸징 APM 5층 <a href="food.html#meals-donglaishun">동라이순 왕푸징 APM점</a>에서 양고기 훠궈를 먹습니다. 두 분이면 양고기와 채소 위주로 주문하세요. 늦게 하차하거나 다리가 불편하면 호텔에 돌아가 프런트에 식사나 객실 주문이 가능한지 물어보세요.</p><p><strong>특별 저녁 대안</strong> 투어 뒤 시내 복귀 시각과 좌석이 맞으면 <a href="food.html#cafe-zi">카페 쯔</a>에서 광둥식 요리를 먹을 수 있습니다.</p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>얇게 썬 양고기 훠궈</strong> <span class="activity-stop-translation">(<span lang="en">Sliced Lamb Hot Pot</span> · <span class="phrase-text" lang="zh-Hans">涮羊肉</span>)</span></span><p>양고기 한 접시부터 주문하고 양이 부족하면 추가합니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>참깨 소스</strong> <span class="activity-stop-translation">(<span lang="en">Sesame Paste Dip</span> · <span class="phrase-text" lang="zh-Hans">麻酱蘸料</span>)</span></span><p>양고기를 건져 찍어 먹습니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>배추·두부</strong> <span class="activity-stop-translation">(<span lang="en">Napa Cabbage and Tofu</span> · <span class="phrase-text" lang="zh-Hans">白菜、豆腐</span>)</span></span><p>고기와 함께 익혀 두 분이 나눠 먹기 좋습니다.</p></li>
+          </ol></section></td>
       </tr>
     </tbody>
   </table>
@@ -761,12 +812,14 @@
       <tr id="day-15-stop-1" data-route-kind="food" data-location="" data-schedule-area="sunworld">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-15T08:00:00+08:00">08:00</time>–<time datetime="2026-12-15T08:25:00+08:00">08:25</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>25분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>아침과 여권 확인</strong><p>예약에 사용한 여권 원본 두 개와 자금성 주문 내역을 챙깁니다.</p>
+        <td class="daily-action"><strong>칭펑바오즈 아침 · 여권 확인</strong><p><a href="food.html#meals-qingfeng">칭펑바오즈 덩스커우점</a>에서 찐만두와 따뜻한 음료로 간단하게 먹습니다. 08:25 출발이 우선이므로 줄이 길면 포장하거나 전날 준비한 아침으로 바꾸세요. <a href="stay.html#stay-breakfast">선월드 조식은 예약 포함 여부가 확인되지 않았습니다.</a> 두 사람의 여권 원본과 자금성 주문 내역을 챙깁니다.</p>
           <section class="activity-route"><h5>추천 동선</h5><ol>
             <li><span class="trip-phrase activity-stop"><strong>선월드 호텔 왕푸징</strong> <span class="activity-stop-translation">(<span lang="en">Sunworld Hotel Wangfujing</span> · <span class="phrase-text" lang="zh-Hans">北京王府井天伦松鹤大饭店</span>)</span></span><p>호텔 안이나 가까운 실내에서 아침을 먹고 화장실을 다녀옵니다. 08:25에 출발하므로 식당 대기가 생기면 호텔 쪽에서 간단히 해결하세요.</p></li>
             <li><span class="trip-phrase activity-stop"><strong>고궁박물원</strong> <span class="activity-stop-translation">(<span lang="en">The Palace Museum</span> · <span class="phrase-text" lang="zh-Hans">故宫博物院</span>)</span></span><p>예약에 사용한 여권 원본을 각자 챙기고, 오전권과 보물관 주문 화면을 오프라인에서도 볼 수 있게 저장합니다.</p></li>
           </ol><p class="activity-route-tip">큰 가방은 호텔 방에 두고 여권, 휴대전화, 물만 가까운 곳에 챙기면 검색대와 궁궐 안 걷기가 편합니다.</p><p class="activity-route-links"><a href="attractions.html#palace-reservation-result">15일 예약 확인</a></p></section>
-        </td>
+        <section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>찐빵·따뜻한 두유</strong> <span class="activity-stop-translation">(<span lang="en">Steamed Buns and Hot Soy Milk</span> · <span class="phrase-text" lang="zh-Hans">包子、热豆浆</span>)</span></span><p>칭펑바오즈에서 고기 또는 채소 소를 고르고 두유 판매 여부를 확인하세요.</p></li>
+          </ol></section></td>
       </tr>
       <tr id="day-15-hotel-to-square" data-route-kind="move" data-location="square">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-15T08:25:00+08:00">08:25</time>–<time datetime="2026-12-15T09:15:00+08:00">09:15</time></span><span class="daily-status">목표</span><small class="daily-duration"> <span>50분</span> 배정</small></td>
@@ -814,24 +867,29 @@
             </ol><p class="activity-route-tip">한꺼번에 오래 서지 말고 태화전 외관과 보물관 전시실 1~2곳을 우선하세요. 보물관·출구 방향은 당일 일방통행 표지를 따릅니다.</p><p class="activity-route-links"><a href="https://intl.dpm.org.cn/Uploads/Picture/2022/12/20/s63a1689ac4b66.png">박물원 공식 반나절 동선</a> · <a href="https://intl.dpm.org.cn/galleries/details/319.html">보물관 공식 안내</a> · <a href="https://www.dpm.org.cn/Visit.html">고궁박물원 관람·편의시설</a></p></section>
         </td>
       </tr>
-      <tr id="day-15-stop-4" data-route-kind="food" data-location="" data-schedule-area="shenwu">
+      <tr id="day-15-stop-4" data-route-kind="food" data-location="" data-schedule-place="경산공원 동문 인근">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-15T13:45:00+08:00">13:45</time>–<time datetime="2026-12-15T14:45:00+08:00">14:45</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>신무문 근처 점심</strong><p>북쪽 출구에서 걸어갈 수 있는 식당을 골라 따뜻한 곳에서 쉽니다.</p></td>
+        <td class="daily-action"><strong>첸산야오 가든 레스토랑 점심</strong><p>신무문에서 나온 뒤 경산공원 동문 쪽 <a href="food.html#meals-qianshan">첸산야오 가든 레스토랑</a>에서 중식 점심을 잡았습니다. 식사 후에는 가까운 경산공원 동문을 이용하세요. 걷기를 줄이려면 고궁 안에서 경운문 식당이 열려 있을 때 퇴장 전 간단히 먹고, 신무문 밖 <a href="https://r.visitbeijing.com.cn/leisure/287">고궁 각루 카페</a>에서 쉬는 편이 편합니다.</p><p><strong>왕푸징 복귀 시 대안</strong> 경산공원 대신 바로 숙소 쪽으로 돌아가면 <a href="food.html#waipojia">외파가 왕푸징 APM점</a>에서 홍소육과 채소를 먹을 수 있습니다.</p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>오늘의 채소 요리</strong> <span class="activity-stop-translation">(<span lang="en">Seasonal Vegetable Dish</span> · <span class="phrase-text" lang="zh-Hans">时令蔬菜</span>)</span></span><p>첸산야오에서는 당일 메뉴에 있는 채소 요리와 따뜻한 메인 하나를 먼저 물어보세요.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>베이징식 자장면</strong> <span class="activity-stop-translation">(<span lang="en">Beijing Noodles with Fermented Soybean Sauce</span> · <span class="phrase-text" lang="zh-Hans">老北京炸酱面</span>)</span></span><p>고궁 안 경운문 식당에서 먹는 대안을 선택했다면, 당일 판매 시 주문합니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>따뜻한 커피</strong> <span class="activity-stop-translation">(<span lang="en">Hot Coffee</span> · <span class="phrase-text" lang="zh-Hans">热咖啡</span>)</span></span><p>신무문 밖 고궁 각루 카페에서 앉아 쉬고 싶을 때 주문합니다.</p></li>
+          </ol></section></td>
       </tr>
       <tr id="day-15-palace-to-park" data-route-kind="move" data-location="jingshan">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-15T14:45:00+08:00">14:45</time>–<time datetime="2026-12-15T15:00:00+08:00">15:00</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>15분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="교통" title="교통">🚌</span></td>
-        <td class="daily-action"><strong>자금성 신무문 일대 → 경산공원 남문</strong><span class="daily-mode">도보 · 약 0.2 km</span><p><span class="trip-phrase"><span class="phrase-names">신무문 <span lang="en">Gate of Divine Prowess</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">神武门</span>) <button class="phrase-copy" type="button" aria-label="신무문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>에서 경산공원 쪽으로 표시된 횡단 통로를 이용합니다.</p></td>
+        <td class="daily-action"><strong>자금성 또는 점심 식당 → 경산공원</strong><span class="daily-mode">신무문 앞이면 남문 · 첸산야오에서 먹었으면 동문</span><p>아래 도보 안내는 신무문에서 바로 남문으로 갈 때의 동선입니다.</p><p><span class="trip-phrase"><span class="phrase-names">신무문 <span lang="en">Gate of Divine Prowess</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">神武门</span>) <button class="phrase-copy" type="button" aria-label="신무문 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>에서 경산공원 쪽으로 표시된 횡단 통로를 이용합니다.</p></td>
       </tr>
-      <tr id="day-15-stop-5" data-route-kind="sight" data-location="jingshan">
+      <tr id="day-15-stop-5" data-route-kind="sight" data-location="jingshan" data-walk-route="jingshan">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-15T15:00:00+08:00">15:00</time>–<time datetime="2026-12-15T16:00:00+08:00">16:00</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="관람" title="관람">📍</span></td>
-        <td class="daily-action"><strong>경산공원</strong><p>계단이 부담되면 정상은 생략하고 아래쪽만 걸어요. 이미 충분히 걸었다면 공원도 선택으로 두고 호텔이나 카페에서 쉬어요.</p>
+        <td class="daily-action"><strong>경산공원</strong><p>남문에서 기망루 앞마당까지만 걸어도 됩니다. 점심을 첸산야오에서 먹었다면 동문으로 들어가세요. 만춘정 정상은 계단과 다리 상태를 보고 선택합니다.</p>
           <section class="activity-route"><h5>추천 동선</h5><ol>
-            <li><span class="trip-phrase activity-stop"><strong>경산공원 남문</strong> <span class="activity-stop-translation">(<span lang="en">Jingshan Park South Gate</span> · <span class="phrase-text" lang="zh-Hans">景山公园南门</span>)</span></span><p>신무문 맞은편 남문으로 들어갑니다. 횡단은 지정 통로를 이용합니다.</p></li>
-            <li><span class="trip-phrase activity-stop"><strong>기망루</strong> <span class="activity-stop-translation">(<span lang="en">Qiwang Tower</span> · <span class="phrase-text" lang="zh-Hans">绮望楼</span>)</span></span><p>산기슭 평지 위주로 15~25분 걷고 돌아오는 짧은 코스입니다.</p></li>
-            <li><span class="trip-phrase activity-stop"><strong>만춘정</strong> <span class="activity-stop-translation">(<span lang="en">Wanchun Pavilion</span> · <span class="phrase-text" lang="zh-Hans">万春亭</span>)</span></span><p>다리 상태가 괜찮을 때만 정상 계단으로 올라갑니다. 자금성 전망을 보고 남문 쪽으로 내려오며 30~50분을 배정합니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>경산공원 남문</strong> <span class="activity-stop-translation">(<span lang="en">Jingshan Park South Gate</span> · <span class="phrase-text" lang="zh-Hans">景山公园南门</span>)</span></span><p>자금성 신무문 맞은편이라 공원으로 바로 갈 때 편합니다. 지정 횡단 통로로 건너 남문에서 기망루 앞마당까지 걸어요.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>기망루</strong> <span class="activity-stop-translation">(<span lang="en">Qiwang Tower</span> · <span class="phrase-text" lang="zh-Hans">绮望楼</span>)</span></span><p>기망루 앞마당까지 산기슭 평지 위주로 걷고 같은 문으로 돌아옵니다. 사진과 휴식을 포함해 15~25분을 잡습니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>만춘정</strong> <span class="activity-stop-translation">(<span lang="en">Wanchun Pavilion</span> · <span class="phrase-text" lang="zh-Hans">万春亭</span>)</span></span><p>다리 상태가 괜찮을 때만 지도 점선의 계단 구간으로 정상 전망대까지 올라갑니다. 오르내리는 시간과 사진을 포함해 30~50분을 잡습니다.</p></li>
+          <li><span class="trip-phrase activity-stop"><strong>경산공원 동문</strong> <span class="activity-stop-translation">(<span lang="en">Jingshan Park East Gate</span> · <span class="phrase-text" lang="zh-Hans">景山公园东门</span>)</span></span><p>첸산야오에서 점심을 먹었다면 동문 입장이 편합니다. 지도 점선의 산기슭 길로 기망루까지 갈 수 있습니다.</p></li>
           </ol><p class="activity-route-tip">자금성에서 이미 많이 걸었다면 기망루 주변까지만 보거나 왕푸징에서 따뜻한 음료를 마시며 쉬어도 됩니다.</p><p class="activity-route-links"><a href="https://english.beijing.gov.cn/travellinginbeijing/parks/202603/t20260320_4562541.html">경산공원 공식 운영 안내</a></p></section>
         </td>
       </tr>
@@ -854,7 +912,10 @@
       <tr id="day-15-stop-7" data-route-kind="food" data-location="" data-schedule-area="wangfujing">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-15T17:30:00+08:00">17:30</time>–<time datetime="2026-12-15T19:00:00+08:00">19:00</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간 30분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>왕푸징 저녁</strong><p>베이징 오리구이는 이 날 저녁 <a href="food.html#siji-minfu">사계민복</a>을 우선으로 두세요. 서서 기다리기 힘들면 좌석이 확인된 <a href="food.html#dadong">다둥</a>이나 숙소 근처 식당으로 바꿔요.</p></td>
+        <td class="daily-action"><strong>왕푸징 저녁</strong><p>첫날 오리구이를 못 먹었다면 숙소에서 쉰 뒤 <a href="food.html#siji-minfu">사계민복 왕푸징 덩스커우점</a>에서 베이징 오리구이를 먹습니다. 두 분이면 반 마리와 전병 구성부터 물어보세요. 대기가 길면 당일 좌석을 확인할 수 있는 <a href="food.html#dadong">다둥 왕푸징 시웨점</a>으로 바꿉니다.</p><p><strong>첫날에 오리구이를 먹었다면</strong> 베이징 페닌슐라의 <a href="food.html#huang-ting">황팅</a>에서 광둥식 요리를 먹거나 왕푸징의 실내 식당을 이용하세요.</p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>오리구이 반 마리</strong> <span class="activity-stop-translation">(<span lang="en">Half a Peking Duck</span> · <span class="phrase-text" lang="zh-Hans">半只北京烤鸭</span>)</span></span><p>두 분이면 반 마리 가능 여부부터 물어보세요.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>밀전병·파채·오리 소스</strong> <span class="activity-stop-translation">(<span lang="en">Pancakes, Shredded Scallions and Duck Sauce</span> · <span class="phrase-text" lang="zh-Hans">荷叶饼、葱丝、甜面酱</span>)</span></span><p>오리와 함께 나오는 구성을 확인하고, 채소 한 접시를 곁들여도 좋습니다.</p></li>
+          </ol></section></td>
       </tr>
     </tbody>
   </table>
@@ -868,20 +929,22 @@
       <tr id="day-16-stop-1" data-route-kind="food" data-location="" data-schedule-area="sunworld">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-16T08:30:00+08:00">08:30</time>–<time datetime="2026-12-16T09:15:00+08:00">09:15</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>45분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>숙소 근처 아침</strong><p>천단공원 관람 전에 식사합니다.</p></td>
+        <td class="daily-action"><strong>칭펑바오즈 덩스커우점 아침</strong><p>숙소 건너편 <a href="food.html#meals-qingfeng">칭펑바오즈 덩스커우점</a>에서 바오쯔를 먹고 09:15에 출발합니다. 젠빙이 먹고 싶으면 같은 덩스커우 대가의 <a href="food.html#meals-dengshikou-jianbing">향소계단관병</a>에서 포장하는 대안도 있습니다.</p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>찐빵·따뜻한 두유</strong> <span class="activity-stop-translation">(<span lang="en">Steamed Buns and Hot Soy Milk</span> · <span class="phrase-text" lang="zh-Hans">包子、热豆浆</span>)</span></span><p>칭펑바오즈에서 고기 또는 채소 소를 고르고 두유 판매 여부를 확인하세요.</p></li>
+          </ol></section></td>
       </tr>
       <tr id="day-16-stop-2" data-route-kind="move" data-location="tiantan">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-16T09:15:00+08:00">09:15</time>–<time datetime="2026-12-16T10:00:00+08:00">10:00</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>45분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="교통" title="교통">🚌</span></td>
         <td class="daily-action"><strong>호텔 → 천단공원 동문</strong><span class="daily-mode">5호선 + 도보 · 약 4.5 km</span><p>호텔에서 <span class="trip-phrase"><span class="phrase-names">덩스커우역 <span lang="en">Dengshikou</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">灯市口</span>) <button class="phrase-copy" type="button" aria-label="덩스커우역 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>까지 걷습니다. 5호선 쑹자좡 방면으로 <span class="trip-phrase"><span class="phrase-names">톈탄둥먼역 <span lang="en">Tiantandongmen</span></span> <span class="phrase-chinese">(<span class="phrase-text" lang="zh-Hans">天坛东门</span>) <button class="phrase-copy" type="button" aria-label="톈탄둥먼역 중국어 복사" title="중국어 복사"><svg class="copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><svg class="copy-done" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button></span></span>에서 A출구로 나와 동문으로 갑니다.</p></td>
       </tr>
-      <tr id="day-16-stop-3" data-route-kind="sight" data-location="temple">
+      <tr id="day-16-stop-3" data-route-kind="sight" data-location="temple" data-walk-route="temple">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-16T10:00:00+08:00">10:00</time>–<time datetime="2026-12-16T11:50:00+08:00">11:50</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간 50분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="관람" title="관람">📍</span></td>
-        <td class="daily-action"><strong>천단공원 기년전</strong><span class="daily-mode">동문 ↔ 기년전 도보 · 약 2.3 km</span><p>기년전을 중심으로 보고 여유가 있으면 회음벽이나 원구단을 추가합니다. <a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/index.html">운영 안내</a></p>
+        <td class="daily-action"><strong>천단공원 기년전</strong><span class="daily-mode">동문 → 장랑 → 기년전 → 동문 복귀</span><p>자금성을 방문한 다음 날 오전입니다. 덩스커우에서 5호선으로 동문에 와서 기년전을 먼저 봅니다. 점선의 단폐교는 선택입니다. <a href="https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/index.html">운영 안내</a></p>
           <section class="activity-route"><h5>추천 동선</h5>
             <ol>
-            <li><span class="trip-phrase activity-stop"><strong>천단공원 동문</strong> <span class="activity-stop-translation">(<span lang="en">Temple of Heaven East Gate</span> · <span class="phrase-text" lang="zh-Hans">天坛公园东门</span>)</span></span><p>10:00 입장 목표입니다. 실내·제단까지 보려면 기년전이 포함된 표인지 먼저 확인합니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>천단공원 동문</strong> <span class="activity-stop-translation">(<span lang="en">Temple of Heaven East Gate</span> · <span class="phrase-text" lang="zh-Hans">天坛公园东门</span>)</span></span><p>10:00 입장 목표입니다. 기년전에 들어가는 표가 필요합니다. 겨울 통합권 28위안 기준이며 여권을 지참하세요.</p></li>
             <li><span class="trip-phrase activity-stop"><strong>장랑</strong> <span class="activity-stop-translation">(<span lang="en">Long Corridor</span> · <span class="phrase-text" lang="zh-Hans">长廊</span>)</span></span><p>기년전으로 가는 길에 10~15분 첫 휴식을 둡니다. 한 사람이 앉아 있는 동안 다른 사람이 표지나 화장실을 찾기 좋습니다.</p></li>
             <li><span class="trip-phrase activity-stop"><strong>기년전</strong> <span class="activity-stop-translation">(<span lang="en">Hall of Prayer for Good Harvests</span> · <span class="phrase-text" lang="zh-Hans">祈年殿</span>)</span></span><p>30~40분 배정 예시. 정면 전망과 전각 주변을 먼저 봅니다. 이후 20~30분 여유를 두고 동문으로 돌아옵니다.</p></li>
             <li><span class="trip-phrase activity-stop"><strong>단폐교</strong> <span class="activity-stop-translation">(<span lang="en">Danbi Bridge</span> · <span class="phrase-text" lang="zh-Hans">丹陛桥</span>)</span></span><p>다리 상태가 괜찮고 11:50 출발에 맞출 수 있으면 기년전 남쪽 단폐교 초입만 봅니다.</p></li>
@@ -896,7 +959,10 @@
       <tr id="day-16-qianmen-lunch" data-route-kind="food" data-location="qianmen">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-16T12:30:00+08:00">12:30</time>–<time datetime="2026-12-16T13:30:00+08:00">13:30</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>전문대가 주변 점심</strong><p>실내에서 앉아 먹기 좋은 <a href="food.html#fangzhuan">베이징식 자장면</a>이나 <a href="food.html#duyichu">두이추 샤오마이</a> 중 한 곳을 골라요. 북경대에 가는 경우엔 기존대로 천단공원 근처에서 먼저 먹어요.</p></td>
+        <td class="daily-action"><strong>팡좐창 69호 첸먼점 점심</strong><p>다스란 1796의 <a href="food.html#fangzhuan">팡좐창 69호 자장면 첸먼점</a>을 첫 선택으로 잡습니다. 대기하면 <a href="food.html#duyichu">두이추 첸먼점</a>에서 샤오마이를 먹고 실내에서 쉬세요. 북경대 방문 승인으로 첸먼을 건너뛰면 <a href="food.html#food-pick-fortune">충원먼 자장몐 다왕 본점</a>에서 식사한 뒤 택시로 북경대에 갑니다. 캠퍼스 이동 여유를 먼저 확인하세요.</p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>베이징식 자장면</strong> <span class="activity-stop-translation">(<span lang="en">Beijing Noodles with Fermented Soybean Sauce</span> · <span class="phrase-text" lang="zh-Hans">老北京炸酱面</span>)</span></span><p>팡좐창 69호에서 한 사람 한 그릇을 기본으로 보고, 소스는 조금씩 비벼 간을 맞춥니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>샤오마이</strong> <span class="activity-stop-translation">(<span lang="en">Steamed Shaomai Dumplings</span> · <span class="phrase-text" lang="zh-Hans">烧麦</span>)</span></span><p>자장면집 대기가 길면 두이추에서 주문할 대안입니다.</p></li>
+          </ol></section></td>
       </tr>
       <tr id="day-16-stop-5" data-route-kind="sight" data-location="dashilan">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-16T13:30:00+08:00">13:30</time>–<time datetime="2026-12-16T15:10:00+08:00">15:10</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간 40분</span> 배정</small></td>
@@ -939,7 +1005,10 @@
       <tr id="day-16-day16-dinner" data-route-kind="food" data-location="" data-schedule-place="왕푸징 또는 싼리툰 · 당일 선택">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-16T19:00:00+08:00">19:00</time>–<time datetime="2026-12-16T20:30:00+08:00">20:30</time></span><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간 30분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>왕푸징 또는 싼리툰 저녁</strong><p>싼리툰에 갔다면 그곳에서 먹고, 야외 일정을 줄였다면 숙소 근처에서 식사합니다.</p></td>
+        <td class="daily-action"><strong>진장샤오 또는 타오타오쥐 저녁</strong><p>기본은 왕푸징 백화대루 6층 <a href="food.html#dish-disanxian">진장샤오 왕푸징점</a>입니다. 꿔바로우와 지삼선을 두 사람이 나눠 먹기 좋습니다. 오후에 싼리툰까지 갔다면 타이쿠리 서구 5층 <a href="food.html#meals-taotaoju">타오타오쥐 타이쿠리점</a>에서 하가우·샤오마이 같은 광둥식 딤섬을 드세요.</p><p><strong>왕푸징 저녁 대안</strong> 전날 오리구이를 못 먹었다면 <a href="food.html#siji-minfu">사계민복 덩스커우점</a>, 프렌치 저녁을 원하면 <a href="food.html#brasserie-1893">브라세리 1893</a>의 두 사람 좌석을 확인하세요.</p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>꿔바로우</strong> <span class="activity-stop-translation">(<span lang="en">Sweet-and-Sour Crispy Pork</span> · <span class="phrase-text" lang="zh-Hans">锅包肉</span>)</span></span><p>진장샤오에서 지삼선(Three Earth Delicacies, 地三鲜)을 곁들입니다.</p></li>
+            <li><span class="trip-phrase activity-stop"><strong>광둥식 딤섬</strong> <span class="activity-stop-translation">(<span lang="en">Cantonese Dim Sum</span> · <span class="phrase-text" lang="zh-Hans">广式点心</span>)</span></span><p>싼리툰 타오타오쥐에 가면 새우 하가우(Shrimp Dumplings, 虾饺) 판매 여부를 물어보세요.</p></li>
+          </ol></section></td>
       </tr>
     </tbody>
   </table>
@@ -953,7 +1022,9 @@
       <tr id="day-17-stop-1" data-route-kind="food" data-location="" data-schedule-area="sunworld">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-17T08:00:00+08:00">08:00</time>–<time datetime="2026-12-17T09:00:00+08:00">09:00</time></span><small class="daily-zone">베이징</small><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="식사" title="식사">🍽️</span></td>
-        <td class="daily-action"><strong>아침과 짐 정리</strong><p>여권과 충전기를 확인하고, 숙소에 짐을 두더라도 10:20까지 돌아올 수 있게 움직입니다.</p></td>
+        <td class="daily-action"><strong>칭펑바오즈 아침 · 짐 정리</strong><p><a href="food.html#meals-qingfeng">칭펑바오즈 덩스커우점</a>에서 아침을 먹고 여권과 충전기를 확인합니다. 줄이 길면 포장하고, 후퉁에 들르더라도 10:20까지 호텔에 돌아와 11:15 공항 출발을 준비하세요.</p><section class="activity-route"><h5>두 사람 추천 주문</h5><ol>
+            <li><span class="trip-phrase activity-stop"><strong>찐빵·따뜻한 두유</strong> <span class="activity-stop-translation">(<span lang="en">Steamed Buns and Hot Soy Milk</span> · <span class="phrase-text" lang="zh-Hans">包子、热豆浆</span>)</span></span><p>칭펑바오즈에서 고기 또는 채소 소를 고르고 두유 판매 여부를 확인하세요.</p></li>
+          </ol></section></td>
       </tr>
       <tr id="day-17-stop-2" data-route-kind="sight" data-location="dongsi">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-17T09:00:00+08:00">09:00</time>–<time datetime="2026-12-17T10:20:00+08:00">10:20</time></span><small class="daily-zone">베이징</small><span class="daily-status">선택</span><small class="daily-duration"> <span>1시간 20분</span> 배정</small></td>
@@ -993,7 +1064,7 @@
       <tr id="day-17-pek-gate" data-route-kind="check" data-location="" data-schedule-place="서우두공항 T2 탑승구">
         <td class="daily-when"><span class="daily-clock"><time datetime="2026-12-17T14:30:00+08:00">14:30</time>–<time datetime="2026-12-17T15:35:00+08:00">15:35</time></span><small class="daily-zone">베이징</small><span class="daily-status">예정</span><small class="daily-duration"> <span>1시간 5분</span> 배정</small></td>
         <td class="daily-kind"><span class="daily-kind-emoji" role="img" aria-label="수속" title="수속">🛂</span></td>
-        <td class="daily-action"><strong>탑승구 대기·탑승</strong><p>15:35는 비행기 출발 시각입니다. 탑승 개시와 마감은 탑승권을 따릅니다. 시간이 남으면 출국장 안에서 점심을 먹습니다.</p></td>
+        <td class="daily-action"><strong>탑승구 대기·탑승</strong><p>15:35는 출발 시각입니다. 탑승 개시와 마감은 탑승권을 따릅니다. 공항 도착과 짐 위탁이 빨라 보안검색 전 시간이 충분하면 <a href="https://www.bcia.com.cn/jcsy_cy_xq/10379/10379_b8d8f01ace6149f5968d5a87de0d3195.html">T2 공용구역 3층 북측 중식당</a>을 이용할 수 있습니다. 이미 검색을 마쳤다면 탑승구 근처에서 간단히 드세요.</p></td>
       </tr>
       <tr id="day-17-stop-6" data-route-kind="move" data-location="airport">
         <td class="daily-when"><span class="daily-clock daily-clock-flight"><span><time datetime="2026-12-17T15:35:00+08:00">15:35</time> <small>베이징</small></span><span><time datetime="2026-12-17T18:35:00+09:00">18:35</time> <small>한국</small></span></span><span class="daily-status daily-status-fixed">항공편</span><small class="daily-duration"> <span>2시간</span> 예정 비행</small></td>

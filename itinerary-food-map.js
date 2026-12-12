@@ -119,8 +119,9 @@
         count.textContent = '식당 후보 숨김';
         empty.textContent = '식당 후보 함께 보기를 켜면 여행 동선과 함께 표시돼요.';
       } else if (!groups.length) {
-        count.textContent = `12.${selectedDay} · 추가 식당 후보 없음`;
-        empty.textContent = selectedDay === 14 ? '투어 중 점심과 숙소 근처 저녁은 기존 일정을 따르세요.' : '출국일 아침과 공항 이동은 기존 일정을 따르세요.';
+        count.textContent = `12.${selectedDay} · 지도에 등록된 식당 핀 없음`;
+        empty.textContent = '';
+        empty.append(safeLink('일정에서 이날 식당 보기', '#itinerary-meals'));
       } else {
         count.textContent = `${selectedDay ? `12.${selectedDay} · ` : '전체 · '}${selectedRecords().length}개 음식 · ${groups.length}곳 표시`;
         empty.textContent = '주황색은 식당 후보예요. 같은 끼니의 후보는 한 곳만 고르세요.';
@@ -172,6 +173,10 @@
         if (![0, 13, 14, 15, 16, 17].includes(next)) return;
         selectedDay = next;
         paint(false);
+      },
+      setMapVisibility(visible) {
+        if (visible) layer.addTo(map);
+        else layer.remove();
       },
       getBounds() { return layer.getBounds(); },
       refresh() { paint(true); },

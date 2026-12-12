@@ -257,6 +257,7 @@ if (panels.length) {
   const timetable = document.getElementById('trip-calendar');
   const timetableTitle = timetable?.querySelector('#schedule-title');
   const timetableColumns = timetable?.querySelectorAll('[data-timetable-column]') ?? [];
+  const mealDays = timetable?.querySelectorAll('[data-meals-day]') ?? [];
   const timetableViews = timetable?.querySelectorAll('[data-timetable-select]') ?? [];
   const weeklyContent = document.querySelectorAll('[data-week-only]');
   const dailyContent = document.querySelectorAll('[data-day-only]');
@@ -271,6 +272,7 @@ if (panels.length) {
       timetable.dataset.timetableView = active;
       timetableTitle.textContent = fullTrip ? '5일 시간표' : `12월 ${active}일 시간표`;
       for (const column of timetableColumns) column.hidden = !fullTrip && column.dataset.timetableColumn !== active;
+      for (const day of mealDays) day.hidden = !fullTrip && day.dataset.mealsDay !== active;
       for (const button of timetableViews) button.setAttribute('aria-pressed', String(button.dataset.timetableSelect === active));
     }
     for (const item of weeklyContent) item.hidden = !fullTrip;

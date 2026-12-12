@@ -11,6 +11,8 @@ const points = {
   palace: ['자금성 오문', 39.91272, 116.39071],
   jingshan: ['경산공원', 39.92441, 116.39038],
   temple: ['천단공원 기년전', 39.88225, 116.40662],
+  siji: ['쓰지민푸 왕푸징 덩스커우점', 39.91701, 116.402622],
+  nanluo: ['난뤄구샹 북쪽 · 선택', 39.93966, 116.40385],
   qianmen: ['첸먼역 · 전문대가', 39.89868, 116.39250],
 };
 const routes = {
@@ -38,7 +40,7 @@ const dailyPoints = {
   dashilan: ['다스란 상점거리 서쪽', 39.89438, 116.38856],
   dongsi: ['둥쓰쓰탸오 후퉁 입구 · 선택', 39.92588, 116.41112],
 };
-const optionalStops = { 13: ['houhai'] };
+const optionalStops = { 13: ['siji', 'houhai', 'nanluo'] };
 
 const mainDay = document.querySelector('[data-route-day]');
 const day = mainDay ? Number(mainDay.dataset.routeDay) : 0;
@@ -307,6 +309,63 @@ if (mapElement && window.L) {
   mapElement.append(list);
 }
 
+const parkWalks = {
+  kunming: {
+    title: '쿤밍호 도보 지도',
+    legend: '동궁문에서 호숫가까지 · 주요 지점',
+    stops: [
+      ['동궁문', '东宫门', [39.996676, 116.275597]],
+      ['인수전 앞', '仁寿殿', [39.996564, 116.274507]],
+      ['낙수당 앞', '乐寿堂', [39.997119, 116.272604]],
+      ['쿤밍호 · 요월문 앞', '昆明湖 邀月门', [39.99720, 116.27197]],
+    ],
+    paths: [
+      [[39.996676, 116.275597], [39.996564, 116.274507], [39.996746, 116.274481],
+        [39.996711, 116.274134], [39.996976, 116.274094], [39.996914, 116.27352],
+        [39.997307, 116.273447], [39.997239, 116.272585], [39.997119, 116.272604],
+        [39.997099, 116.271979], [39.99720, 116.27197]],
+    ],
+  },
+  jingshan: {
+    title: '경산공원 도보 지도',
+    legend: '실선 남문 · 점선 정상/동문',
+    stops: [
+      ['경산공원 남문', '景山公园南门', [39.92208, 116.39051]],
+      ['기망루 앞마당', '绮望楼', [39.92234, 116.39050]],
+      ['만춘정 · 계단', '万春亭', [39.92351, 116.39051]],
+      ['경산공원 동문', '景山公园东门', [39.92441, 116.39283]],
+    ],
+    paths: [
+      [[39.92208, 116.39051], [39.92234, 116.39050]],
+      [[39.92234, 116.39050], [39.922331, 116.390103], [39.922559, 116.388403],
+        [39.922999, 116.388446], [39.923189, 116.388609], [39.923203, 116.388809],
+        [39.923288, 116.389045], [39.923401, 116.389537], [39.92342, 116.390033],
+        [39.92353, 116.390388], [39.92351, 116.39051]],
+      [[39.92234, 116.39050], [39.922384, 116.390969], [39.922468, 116.391404],
+        [39.92267, 116.392274], [39.92279, 116.392572], [39.923098, 116.392877],
+        [39.923606, 116.392893], [39.923829, 116.392726], [39.92441, 116.39283]],
+    ],
+  },
+  temple: {
+    title: '천단공원 도보 지도',
+    legend: '실선 기년전 · 점선 단폐교',
+    stops: [
+      ['천단공원 동문', '天坛公园东门', [39.882488, 116.413605]],
+      ['장랑', '长廊', [39.882416, 116.409178]],
+      ['기년전', '祈年殿', [39.882254, 116.406623]],
+      ['단폐교 · 선택', '丹陛桥', [39.87999, 116.406751]],
+    ],
+    paths: [
+      [[39.882488, 116.413605], [39.882455, 116.413239], [39.882394, 116.411287],
+        [39.882361, 116.410235], [39.88245, 116.410224], [39.882459, 116.409175],
+        [39.882432, 116.408265], [39.881986, 116.408288], [39.881966, 116.407607],
+        [39.881957, 116.407087], [39.88218, 116.406888], [39.882254, 116.406623]],
+      [[39.882254, 116.406623], [39.88218, 116.406888], [39.881957, 116.407087],
+        [39.881721, 116.406645], [39.881058, 116.406686], [39.87999, 116.406751]],
+    ],
+  },
+};
+
 function createScheduleMap() {
   const element = document.getElementById('scheduleRouteMap');
   if (!element) return;
@@ -317,6 +376,9 @@ function createScheduleMap() {
   const activitySlots = new Map([...calendar.querySelectorAll('.slot-block')].map(slot => [slot.hash.slice(1), slot]));
   const sources = calendar.querySelector('[data-timetable-source]');
   const copyButton = sources.querySelector('.phrase-copy');
+  const walkControls = calendar.querySelector('[data-walk-controls]');
+  const mapTitle = calendar.querySelector('#schedule-map-title');
+  const diningPanel = calendar.querySelector('[data-dining-preview-panel]');
   let activeActivity;
   if (!window.L) {
     const link = newNode('a', '방문지 목록은 상단 동선 지도에서 보기');
@@ -327,6 +389,8 @@ function createScheduleMap() {
   let preview;
   let previewRoute;
   let previewDining;
+  let walkLayer;
+  let activeWalk;
   const previewPins = new Map();
   let selectedDay = Number(calendar.dataset.timetableView);
 
@@ -373,19 +437,74 @@ function createScheduleMap() {
 
   function fitPreview() {
     if (!preview || !element.offsetWidth) return;
+    if (activeWalk) {
+      preview.fitBounds(walkLayer.getBounds(), { padding: [24, 25], maxZoom: 18, animate: false });
+      return;
+    }
     const bounds = previewRoute.getBounds();
     const diningBounds = previewDining?.getBounds();
     if (diningBounds?.isValid()) bounds.extend(diningBounds);
     if (bounds.isValid()) preview.fitBounds(bounds, { padding: [30, 30], maxZoom: 16, animate: false });
   }
 
+  function showWalk(walk) {
+    const wasWalking = Boolean(activeWalk);
+    activeWalk = walk;
+    if (!preview) return;
+    preview.closePopup();
+    walkLayer.clearLayers();
+    previewDining?.setMapVisibility(!walk);
+    diningPanel.hidden = Boolean(walk);
+    walkControls.hidden = !walk;
+    mapTitle.textContent = walk?.title ?? '동선 지도';
+    element.setAttribute('aria-label', mapTitle.textContent);
+    if (Boolean(walk) !== wasWalking) {
+      preview.attributionControl[walk ? 'addAttribution' : 'removeAttribution'](parkAttribution);
+    }
+    if (!walk) {
+      previewRoute.addTo(preview);
+      fitPreview();
+      return;
+    }
+
+    previewRoute.remove();
+    walkControls.querySelector('span').textContent = walk.legend;
+    for (const [index, path] of walk.paths.entries()) {
+      L.polyline(path, { color: '#182520', weight: 7, opacity: .8, interactive: false }).addTo(walkLayer);
+      L.polyline(path, {
+        color: index ? '#ffd09a' : '#b8ead3',
+        weight: 4,
+        dashArray: index ? '5 8' : null,
+        interactive: false,
+      }).addTo(walkLayer);
+    }
+    for (const [index, [name, chinese, coordinates]] of walk.stops.entries()) {
+      const pin = newNode('span', String(index + 1));
+      pin.className = 'beijing-pin';
+      const link = newNode('a', name);
+      link.href = `https://uri.amap.com/search?keyword=${encodeURIComponent(chinese)}&city=北京`;
+      L.marker(coordinates, {
+        title: name,
+        icon: L.divIcon({ className: 'schedule-map-pin', html: pin, iconSize: [23, 23], popupAnchor: [0, -11] }),
+      }).bindTooltip(name).bindPopup(link).addTo(walkLayer);
+    }
+    fitPreview();
+  }
+
+  const parkAttribution = '도보 지점 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+  walkControls.querySelector('button').addEventListener('click', () => showWalk(undefined));
+
   function initialize() {
     if (preview || !window.L || !element.offsetWidth) return;
     preview = L.map(element, { scrollWheelZoom: false, dragging: !matchMedia('(pointer: coarse)').matches });
     satelliteTiles('schedule-map-tiles').addTo(preview);
     previewRoute = L.featureGroup().addTo(preview);
-    previewDining = window.BeijingDiningMap?.create(preview, { panel: document.querySelector('[data-dining-preview-panel]'), onChange: fitPreview });
+    walkLayer = L.featureGroup().addTo(preview);
+    previewDining = window.BeijingDiningMap?.create(preview, { panel: diningPanel, onChange: fitPreview });
+    const walk = activeWalk;
+    activeWalk = undefined;
     render();
+    if (walk) showWalk(walk);
   }
 
   if ('IntersectionObserver' in window) {
@@ -402,6 +521,7 @@ function createScheduleMap() {
   const update = (event) => {
     if (selectedDay === event.detail) return;
     selectedDay = event.detail;
+    if (activeWalk) showWalk(undefined);
     render();
     showDayActivity(selectedDay);
   };
@@ -462,6 +582,9 @@ function createScheduleMap() {
 
     sidebar.scrollTop = 0;
     initialize();
+    const walk = parkWalks[row.dataset.walkRoute];
+    if (walk !== activeWalk) showWalk(walk);
+    if (walk) return;
     const marker = previewPins.get(row.dataset.location || row.dataset.scheduleArea);
     if (!marker) {
       preview?.closePopup();
@@ -473,7 +596,7 @@ function createScheduleMap() {
 
   calendar.addEventListener('click', (event) => {
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const slot = event.target.closest('.timetable-grid .slot-block');
+    const slot = event.target.closest('.timetable-grid .slot-block, [data-meal-activity]');
     if (!slot) return;
     const row = document.getElementById(slot.hash.slice(1));
     if (!row) return;
