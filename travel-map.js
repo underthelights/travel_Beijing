@@ -12,6 +12,9 @@ const points = {
   jingshan: ['경산공원', 39.92441, 116.39038],
   temple: ['천단공원 기년전', 39.88225, 116.40662],
   siji: ['쓰지민푸 왕푸징 덩스커우점', 39.91701, 116.402622],
+  donglaishun: ['동라이순 · 베이징 APM 5층', 39.913742, 116.405983],
+  huangting: ['황팅 · 베이징 페닌슐라 지하 2층', 39.913706, 116.410293],
+  taotaoju: ['타오타오쥐 · 싼리툰 타이쿠리 서구 5층', 39.933313, 116.446715],
   nanluo: ['난뤄구샹 북쪽 · 선택', 39.93966, 116.40385],
   qianmen: ['첸먼역 · 전문대가', 39.89868, 116.39250],
 };
@@ -40,7 +43,12 @@ const dailyPoints = {
   dashilan: ['다스란 상점거리 서쪽', 39.89438, 116.38856],
   dongsi: ['둥쓰쓰탸오 후퉁 입구 · 선택', 39.92588, 116.41112],
 };
-const optionalStops = { 13: ['siji', 'houhai', 'nanluo'] };
+const additionalStops = {
+  13: ['siji', 'houhai', 'nanluo'],
+  14: ['donglaishun'],
+  15: ['huangting'],
+  16: ['taotaoju'],
+};
 
 const mainDay = document.querySelector('[data-route-day]');
 const day = mainDay ? Number(mainDay.dataset.routeDay) : 0;
@@ -165,7 +173,7 @@ function initializeMap() {
         }).addTo(routeLayer);
       }
 
-      const pins = itineraryAtlas && selectedDay ? [...ids, ...(optionalStops[routeDay] ?? [])] : ids;
+      const pins = itineraryAtlas && selectedDay ? [...ids, ...(additionalStops[routeDay] ?? [])] : ids;
       for (const id of pins) {
         if (!stops.has(id)) {
           const number = selectedDay ? stops.size + 1 : routeDay - 12;
@@ -408,7 +416,7 @@ function createScheduleMap() {
 
     const panel = selectedDay ? document.getElementById(`plan-${selectedDay}`) : sources;
     const pinSize = selectedDay ? 25 : 13;
-    const optionalIds = selectedDay ? optionalStops[selectedDay] ?? [] : Object.values(optionalStops).flat();
+    const optionalIds = selectedDay ? additionalStops[selectedDay] ?? [] : Object.values(additionalStops).flat();
     for (const id of new Set([...ids, ...optionalIds])) {
       const coords = mapPoints[id];
       const name = coords[0];
@@ -421,7 +429,7 @@ function createScheduleMap() {
       const popup = newNode('div', '');
       popup.append(newNode('strong', name));
       const rows = [...panel.querySelectorAll('.daily-table tr[data-location]')].filter(row => row.dataset.location === id);
-      const row = rows.find(item => ['sight', 'stay'].includes(item.dataset.routeKind)) ?? rows[0];
+      const row = rows.find(item => ['sight', 'stay', 'food'].includes(item.dataset.routeKind)) ?? rows[0];
       if (row) {
         const button = newNode('button', '일정 안내 보기');
         button.type = 'button';
