@@ -17,6 +17,9 @@ const points = {
   taotaoju: ['타오타오쥐 · 싼리툰 타이쿠리 서구 5층', 39.933313, 116.446715],
   nanluo: ['난뤄구샹 북쪽 · 선택', 39.93966, 116.40385],
   qianmen: ['첸먼역 · 전문대가', 39.89868, 116.39250],
+  qianshan: ['첸산야오 가든 · 경산화원호텔', 39.925827, 116.393819],
+  jingshanEast: ['경산공원 동문', 39.92441, 116.392903],
+  fangzhuan: ['팡좐창 69호 · 첸먼 다스란 1796점', 39.894679, 116.390561],
 };
 const routes = {
   13: ['#356c65', ['airport', 'sunworld', 'wangfujing']],
@@ -28,7 +31,7 @@ const routes = {
 const dailyRoutes = {
   13: ['airport', 'sunworld', 'wangfujing'],
   14: ['sunworld', 'wangjing', 'wall', 'summer', 'sunworld'],
-  15: ['sunworld', 'square', 'palace', 'shenwu', 'jingshan', 'sunworld'],
+  15: ['sunworld', 'square', 'palace', 'shenwu', 'qianshan', 'jingshanEast', 'sunworld'],
   16: ['sunworld', 'dengshikou', 'tiantan', 'temple', 'tiantan', 'chongwen', 'qianmen', 'dashilan', 'sunworld'],
   17: ['sunworld', 'dongsi', 'sunworld', 'airport'],
 };
@@ -47,7 +50,7 @@ const additionalStops = {
   13: ['siji', 'houhai', 'nanluo'],
   14: ['donglaishun'],
   15: ['huangting'],
-  16: ['taotaoju'],
+  16: ['fangzhuan', 'taotaoju'],
 };
 
 const mainDay = document.querySelector('[data-route-day]');
@@ -317,7 +320,32 @@ if (mapElement && window.L) {
   mapElement.append(list);
 }
 
+const lunchAlley = [
+  [39.92651, 116.39333], [39.926527, 116.393933], [39.926168, 116.393948],
+  mapPoints.qianshan.slice(1),
+];
+
 const parkWalks = {
+  jingshanLunch: {
+    title: '신무문 → 점심 → 경산공원 동문',
+    legend: '1–3번 순서 · 도보 약 1.4 km',
+    legs: [
+      ['1 → 2 신무문 → 첸산야오', '약 1.0 km · 18~25분'],
+      ['2 → 3 첸산야오 → 경산공원 동문', '약 400 m · 7~10분'],
+    ],
+    stops: [
+      ['자금성 신무문', '神武门', [39.92103, 116.39056]],
+      ['첸산야오 · 경산화원호텔', '景山花园酒店(三眼井胡同)', mapPoints.qianshan.slice(1), 'https://www.amap.com/place/B0FFFW31AF'],
+      ['경산공원 동문', '景山公园东门', mapPoints.jingshanEast.slice(1)],
+    ],
+    paths: [
+      [[39.92103, 116.39056], [39.921777, 116.390535], [39.921881, 116.393264],
+        [39.922128, 116.393264], [39.922164, 116.393558], [39.92334, 116.39342],
+        [39.9244, 116.39337], [39.92629, 116.39336], ...lunchAlley],
+      [...lunchAlley.slice().reverse(), [39.92629, 116.39336], [39.924505, 116.39339],
+        [39.924505, 116.3932], mapPoints.jingshanEast.slice(1)],
+    ],
+  },
   kunming: {
     title: '쿤밍호 도보 지도',
     legend: '동궁문에서 호숫가까지 · 주요 지점',
@@ -385,6 +413,7 @@ function createScheduleMap() {
   const sources = calendar.querySelector('[data-timetable-source]');
   const copyButton = sources.querySelector('.phrase-copy');
   const walkControls = calendar.querySelector('[data-walk-controls]');
+  const walkLegs = calendar.querySelector('[data-walk-legs]');
   const mapTitle = calendar.querySelector('#schedule-map-title');
   const diningPanel = calendar.querySelector('[data-dining-preview-panel]');
   let activeActivity;
@@ -464,6 +493,8 @@ function createScheduleMap() {
     previewDining?.setMapVisibility(!walk);
     diningPanel.hidden = Boolean(walk);
     walkControls.hidden = !walk;
+    walkLegs.hidden = !walk?.legs;
+    walkLegs.replaceChildren();
     mapTitle.textContent = walk?.title ?? '동선 지도';
     element.setAttribute('aria-label', mapTitle.textContent);
     if (Boolean(walk) !== wasWalking) {
@@ -477,20 +508,25 @@ function createScheduleMap() {
 
     previewRoute.remove();
     walkControls.querySelector('span').textContent = walk.legend;
+    for (const [endpoints, duration] of walk.legs ?? []) {
+      const item = newNode('li', '');
+      item.append(newNode('span', endpoints), newNode('strong', duration));
+      walkLegs.append(item);
+    }
     for (const [index, path] of walk.paths.entries()) {
       L.polyline(path, { color: '#182520', weight: 7, opacity: .8, interactive: false }).addTo(walkLayer);
       L.polyline(path, {
         color: index ? '#ffd09a' : '#b8ead3',
         weight: 4,
-        dashArray: index ? '5 8' : null,
+        dashArray: index && !walk.legs ? '5 8' : null,
         interactive: false,
       }).addTo(walkLayer);
     }
-    for (const [index, [name, chinese, coordinates]] of walk.stops.entries()) {
+    for (const [index, [name, chinese, coordinates, mapLink]] of walk.stops.entries()) {
       const pin = newNode('span', String(index + 1));
       pin.className = 'beijing-pin';
       const link = newNode('a', name);
-      link.href = `https://uri.amap.com/search?keyword=${encodeURIComponent(chinese)}&city=北京`;
+      link.href = mapLink ?? `https://uri.amap.com/search?keyword=${encodeURIComponent(chinese)}&city=北京`;
       L.marker(coordinates, {
         title: name,
         icon: L.divIcon({ className: 'schedule-map-pin', html: pin, iconSize: [23, 23], popupAnchor: [0, -11] }),
