@@ -66,10 +66,10 @@ const guidePlaces = {
     title: '왕징 투어 집결지',
     chinese: '望京港旅大厦',
     access: '핀은 왕징역 기준. 실제 집결지는 왕징항여빌딩 지하 1층 SUNNY COFFEE입니다.',
-    admission: '08:15 도착 목표 · 08:30 출발. 바우처와 두 사람 여권 원본을 지참하세요.',
-    walk: '가이드 확인 → 차량 탑승 → 무톈위 → 이화원.',
+    admission: '08:15 도착 목표 · 08:20 집합 · 08:30 출발. 빵·시리얼·우유 제공.',
+    walk: '왕징역 H출구에서 우측 약 300m → 지하 1층 SUNNY COFFEE → 오전 무톈위 → 오후 이화원.',
     food: ['wangjingDuck'],
-    source: ['booking.html#sunny-tour', '투어 바우처 안내'],
+    source: ['booking.html#sunny-meeting', '집결지 주소·길찾기 사진'],
   },
   wall: {
     title: '무톈위 만리장성',
